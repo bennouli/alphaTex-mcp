@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.metrics/
+.scratch/
+.claude/
+target/

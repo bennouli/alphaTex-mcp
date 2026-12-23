@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "lib": ["es2023"],
+    "module": "nodenext",
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true,
+    // alphaTab 1.9.0's own alphaTab.d.ts does not compile: it needs the DOM types
+    // and has one class that contradicts its interface. Our code is still checked in full.
+    "skipLibCheck": true,
+    // Tests import the built modules as #dist/... (see vitest.config.ts). Their types come from the sources.
+    "paths": { "#dist/*": ["./src/*"] },
+    "noEmit": true
+  },
+  "include": ["src", "tests", "vitest.config.ts"]
+}

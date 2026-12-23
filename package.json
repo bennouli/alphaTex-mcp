@@ -1,0 +1,58 @@
+{
+  "name": "alphatex-mcp",
+  "version": "0.0.0",
+  "private": true,
+  "description": "MCP server that helps AI models write valid alphaTex, the text notation of alphaTab.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "alphatex",
+    "alphatab",
+    "tablature",
+    "music-notation"
+  ],
+  "homepage": "https://github.com/bennouli/alphaTex-mcp#readme",
+  "bugs": "https://github.com/bennouli/alphaTex-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bennouli/alphaTex-mcp.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "alphatex-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist/**/*.js",
+    "content",
+    "fonts",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "prepack": "npm run build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "coverage": "c8 --reporter=lcov --reporter=text vitest run",
+    "test:oracle": "vitest run --config vitest.oracle.config.ts",
+    "test:package": "vitest run --config vitest.package.config.ts"
+  },
+  "dependencies": {
+    "@coderline/alphatab": "1.9.0",
+    "@coderline/alphatab-language-server": "1.9.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "@resvg/resvg-wasm": "2.6.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "22.20.8",
+    "c8": "12.0.0",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
