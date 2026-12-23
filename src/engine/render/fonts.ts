@@ -1,0 +1,110 @@
+/**
+ * The fonts that the images are drawn with. System fonts stay off, so that a score looks the same
+ * on every machine. Without a text font all text and every fret number of a tab would vanish
+ * without an error, so the six Noto files are part of the package.
+ */
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+/** Noto Sans and Noto Serif, each regular, bold and italic: the families that the layout names. */
+const bundled = ['NotoSans-Regular.otf', 'NotoSans-Bold.otf', 'NotoSans-Italic.otf', 'NotoSerif-Regular.otf', 'NotoSerif-Bold.otf', 'NotoSerif-Italic.otf'];
+
+/** The files lie beside dist/ in the package, three levels above this module. */
+const bundledFolder = fileURLToPath(new URL('../../../fonts/', import.meta.url));
+
+/** Bravura, the font of the music symbols, comes with alphaTab. */
+const musicFont = createRequire(import.meta.url).resolve('@coderline/alphatab/font/Bravura.otf');
+
+/** The kinds of font file that resvg reads. */
+const fontFile = /\.(otf|ttf|ttc)$/i;
+
+/**
+ * The code points that the music font and the six bundled text fonts map to a glyph, as ranges
+ * from first to last. resvg falls back to any loaded font that has a character, so a character
+ * that one of the seven files has is drawn. A test holds this table to the font files.
+ */
+export const coveredRanges: readonly (readonly [number, number])[] = [
+  [0x0000, 0x0000], [0x000d, 0x000d], [0x0020, 0x007e], [0x00a0, 0x0377], [0x037a, 0x037f], [0x0384, 0x038a], [0x038c, 0x038c], [0x038e, 0x03a1],
+  [0x03a3, 0x03e1], [0x03f0, 0x052f], [0x10fb, 0x10fb], [0x1ab0, 0x1ac0], [0x1ac5, 0x1ac5], [0x1ac7, 0x1ace], [0x1c80, 0x1c88], [0x1d00, 0x1df9],
+  [0x1dfb, 0x1f15], [0x1f18, 0x1f1d], [0x1f20, 0x1f45], [0x1f48, 0x1f4d], [0x1f50, 0x1f57], [0x1f59, 0x1f59], [0x1f5b, 0x1f5b], [0x1f5d, 0x1f5d],
+  [0x1f5f, 0x1f7d], [0x1f80, 0x1fb4], [0x1fb6, 0x1fc4], [0x1fc6, 0x1fd3], [0x1fd6, 0x1fdb], [0x1fdd, 0x1fef], [0x1ff2, 0x1ff4], [0x1ff6, 0x1ffe],
+  [0x2000, 0x2064], [0x2066, 0x2071], [0x2074, 0x208e], [0x2090, 0x209c], [0x20a0, 0x20c0], [0x20f0, 0x20f0], [0x2100, 0x215f], [0x2183, 0x2184],
+  [0x2189, 0x2189], [0x2212, 0x2212], [0x25cc, 0x25cc], [0x2669, 0x266f], [0x2c60, 0x2c7f], [0x2de0, 0x2e5d], [0xa640, 0xa69f], [0xa700, 0xa7ca],
+  [0xa7d0, 0xa7d1], [0xa7d3, 0xa7d3], [0xa7d5, 0xa7d9], [0xa7f2, 0xa7ff], [0xa92e, 0xa92e], [0xab30, 0xab6b], [0xe000, 0xe00d], [0xe010, 0xe024],
+  [0xe030, 0xe039], [0xe040, 0xe04d], [0xe050, 0xe0fc], [0xe100, 0xe10a], [0xe110, 0xe11d], [0xe120, 0xe147], [0xe150, 0xe1cb], [0xe1d0, 0xe1e7],
+  [0xe1f0, 0xe203], [0xe210, 0xe234], [0xe240, 0xe251], [0xe260, 0xe26d], [0xe270, 0xe27b], [0xe280, 0xe285], [0xe290, 0xe29c], [0xe2a0, 0xe2a5],
+  [0xe2b0, 0xe2b7], [0xe2c0, 0xe2fb], [0xe300, 0xe319], [0xe31c, 0xe335], [0xe340, 0xe367], [0xe370, 0xe387], [0xe390, 0xe3ad], [0xe3b0, 0xe3dd],
+  [0xe3e0, 0xe3f3], [0xe420, 0xe435], [0xe440, 0xe447], [0xe450, 0xe457], [0xe460, 0xe461], [0xe470, 0xe48f], [0xe4a0, 0xe4bd], [0xe4c0, 0xe4d6],
+  [0xe4e0, 0xe4f6], [0xe500, 0xe505], [0xe510, 0xe549], [0xe550, 0xe555], [0xe560, 0xe589], [0xe590, 0xe5a8], [0xe5b0, 0xe5c8], [0xe5d0, 0xe60b],
+  [0xe610, 0xe62a], [0xe630, 0xe63b], [0xe640, 0xe64b], [0xe650, 0xe677], [0xe680, 0xe69d], [0xe6a0, 0xe6b2], [0xe6c0, 0xe6c8], [0xe6d0, 0xe6e4],
+  [0xe6f0, 0xe6fc], [0xe700, 0xe701], [0xe710, 0xe71a], [0xe720, 0xe72a], [0xe730, 0xe734], [0xe740, 0xe748], [0xe750, 0xe75a], [0xe760, 0xe767],
+  [0xe770, 0xe80e], [0xe810, 0xe821], [0xe830, 0xe849], [0xe850, 0xe85a], [0xe860, 0xe86b], [0xe870, 0xe87c], [0xe880, 0xe88a], [0xe890, 0xe89a],
+  [0xe8a0, 0xe8d6], [0xe8e0, 0xe8e7], [0xe8f0, 0xe8f8], [0xe900, 0xe90b], [0xe910, 0xe94c], [0xe950, 0xe961], [0xe970, 0xe9a1], [0xe9b0, 0xe9c5],
+  [0xe9d0, 0xe9d9], [0xe9e0, 0xe9e5], [0xe9f0, 0xe9f8], [0xea00, 0xea10], [0xea20, 0xea2a], [0xea30, 0xea41], [0xea50, 0xeb03], [0xeb10, 0xeb50],
+  [0xeb60, 0xebb0], [0xebc0, 0xebd5], [0xebe0, 0xebf6], [0xec00, 0xec23], [0xec30, 0xec3e], [0xec40, 0xec46], [0xec50, 0xec5a], [0xec60, 0xec64],
+  [0xec80, 0xec86], [0xec90, 0xec98], [0xeca0, 0xecb7], [0xecc0, 0xecc2], [0xecd0, 0xecdd], [0xece0, 0xeceb], [0xecf0, 0xecfb], [0xed00, 0xed03],
+  [0xed10, 0xed2e], [0xed30, 0xed38], [0xed40, 0xed47], [0xed50, 0xed5e], [0xed60, 0xed66], [0xed70, 0xed70], [0xed80, 0xed8f], [0xeda0, 0xedf1],
+  [0xee00, 0xee3f], [0xf400, 0xf5fa], [0xfb00, 0xfb06], [0xfe00, 0xfe00], [0xfe20, 0xfe2f], [0xfeff, 0xfeff], [0xfffc, 0xfffd], [0x10780, 0x10785],
+  [0x10787, 0x107b0], [0x107b2, 0x107ba], [0x1d100, 0x1d126], [0x1d129, 0x1d1e8], [0x1df00, 0x1df1e],
+];
+
+function isIn(ranges: readonly (readonly [number, number])[], code: number): boolean {
+  return ranges.some(([first, last]) => code >= first && code <= last);
+}
+
+/**
+ * Characters that have no glyph and need none, as ranges: the control characters, with the line
+ * break and the tab, and the selectors that pick a form of the character before them.
+ */
+const invisibleRanges = [[0x0000, 0x001f], [0x007f, 0x009f], [0xfe00, 0xfe0f]] as const;
+
+/**
+ * The characters of these texts that none of the bundled fonts can draw, each once, in the order
+ * they are written. The image shows an empty box in their place.
+ */
+export function missingCharacters(texts: readonly string[]): string[] {
+  const written = new Set(texts.flatMap((text) => [...text]));
+  return [...written].filter((character) => {
+    // A character of a string always has a code point.
+    const code = character.codePointAt(0) as number;
+    return !isIn(invisibleRanges, code) && !isIn(coveredRanges, code);
+  });
+}
+
+/** The fonts handed to resvg, as the bytes of their files. */
+export interface Fonts {
+  readonly buffers: readonly Uint8Array[];
+  /** How many of them come from the extra folder. */
+  readonly extra: number;
+}
+
+/** The font files directly in a folder, by name. Folders inside it are not searched. */
+function fontFilesIn(folder: string): string[] {
+  return readdirSync(folder)
+    .filter((name) => fontFile.test(name))
+    .sort()
+    .map((name) => join(folder, name))
+    .filter((path) => statSync(path).isFile());
+}
+
+function read(fontDir: string | null): Fonts {
+  const extra = fontDir === null ? [] : fontFilesIn(fontDir);
+  const paths = [musicFont, ...bundled.map((name) => join(bundledFolder, name)), ...extra];
+  return { buffers: paths.map((path) => new Uint8Array(readFileSync(path))), extra: extra.length };
+}
+
+const loaded = new Map<string | null, Fonts>();
+
+/**
+ * The music font, the bundled fonts and the font files of the extra folder. Each folder is read once.
+ * @param fontDir The folder that ALPHATEX_MCP_FONT_DIR names, or null.
+ */
+export function loadFonts(fontDir: string | null): Fonts {
+  const known = loaded.get(fontDir);
+  if (known) return known;
+  const fonts = read(fontDir);
+  loaded.set(fontDir, fonts);
+  return fonts;
+}
