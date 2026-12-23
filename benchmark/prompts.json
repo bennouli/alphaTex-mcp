@@ -1,0 +1,302 @@
+[
+  {
+    "id": "guitar-01",
+    "group": "guitar",
+    "prompt": "Write me a heavy riff in E minor for one distorted electric guitar, as tab. 4 bars in 4/4. Mostly palm-muted eighth notes on the low E string, with a hammer-on in every bar and a slide into the last chord.",
+    "tracks": 1,
+    "bars": 4,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-02",
+    "group": "guitar",
+    "prompt": "I need an 8-bar blues solo in A for electric guitar, as tab, in 4/4. Use mostly eighth-note triplets, at least two full-tone string bends, and some vibrato on the long notes at the ends of the phrases.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-03",
+    "group": "guitar",
+    "prompt": "Please write a short fingerpicking piece in C major for solo acoustic guitar, as tab: 8 bars in 3/4. I want two independent voices: a bass note that rings through the whole bar, and a melody in eighth notes above it.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-04",
+    "group": "guitar",
+    "prompt": "Tab for one clean electric guitar, 8 bars in 6/8. Broken chords in eighth notes, one chord per bar: Am, F, C, G, and then the same four chords again with a slightly different picking pattern. Write the chord names above the bars.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["6/8"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-05",
+    "group": "guitar",
+    "prompt": "A strumming part in G major for one steel-string acoustic guitar, as tab, in 4/4. Write out 8 bars: the first 4 bars stand between repeat signs and are played twice, the other 4 bars are a different progression. The strumming rhythm should have dotted quarter notes in it.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-06",
+    "group": "guitar",
+    "prompt": "Write a study in E minor for one classical guitar, as tab, 12 bars long. The first 8 bars are in 4/4, the last 4 bars change to 3/4. Mix single notes and chords, and end on a full E minor chord.",
+    "tracks": 1,
+    "bars": 12,
+    "timeSignatures": ["4/4", "3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-07",
+    "group": "guitar",
+    "prompt": "Give me a fast shred lick for one distorted electric guitar, as tab: 4 bars in 4/4, mostly sixteenth notes. Every bar should have one beat with a quintuplet, five even notes in the time of one quarter. Add some pull-offs and a slide, and finish on a long bent note.",
+    "tracks": 1,
+    "bars": 4,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "guitar-08",
+    "group": "guitar",
+    "prompt": "A cheerful country tune in G for one acoustic guitar, as tab, in 4/4. It starts with a pickup of one quarter note, and after the pickup there are 8 full bars. Use hammer-ons, a few slides and some dotted rhythms.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": true,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "bass-01",
+    "group": "bass",
+    "prompt": "Write a funk bass line in E for electric bass, as tab: 4 bars in 4/4. Sixteenth-note rhythms with rests, a few dead notes, and a slide at the end of bar 4.",
+    "tracks": 1,
+    "bars": 4,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "bass-02",
+    "group": "bass",
+    "prompt": "I would like a walking bass line over a 12-bar jazz blues in F, for upright bass, in 4/4. Quarter notes most of the time, with an eighth-note triplet on the last beat of bars 4, 8 and 12.",
+    "tracks": 1,
+    "bars": 12,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "bass-03",
+    "group": "bass",
+    "prompt": "A slow, dark bass groove in D minor for electric bass, as tab, 8 bars in 6/8. Use dotted quarter notes and eighth notes, and put repeat signs around the whole thing so that it plays twice.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["6/8"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "drums-01",
+    "group": "drums",
+    "prompt": "Write a straight rock beat for drum kit, 8 bars in 4/4: kick, snare and closed hi-hat in eighth notes, a fill in bar 4 and a bigger fill in bar 8, and a crash cymbal on the first beat of bars 1 and 5.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "drums-02",
+    "group": "drums",
+    "prompt": "A slow blues shuffle for drum kit, 4 bars in 4/4. The ride cymbal plays the first and the third note of every eighth-note triplet, the snare is on 2 and 4, the kick on 1 and 3. Bar 4 ends with a fill in triplets.",
+    "tracks": 1,
+    "bars": 4,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "drums-03",
+    "group": "drums",
+    "prompt": "Please write a jazz waltz groove for drum kit: 8 bars in 3/4. Ride cymbal pattern on top, hi-hat with the foot on beat 2, a light kick on 1, and a few snare comments that change from bar to bar.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "drums-04",
+    "group": "drums",
+    "prompt": "A funk groove for drum kit, 8 bars in 4/4, written in two voices the way drummers read it: the hands (hi-hat in sixteenth notes and snare) in one voice, the feet (kick drum) in the other. Open the hi-hat now and then, and play a fill in bar 8.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "drums-05",
+    "group": "drums",
+    "prompt": "A progressive rock drum part for one drum kit, 8 bars in total: 4 bars of 4/4, then 2 bars of 7/8, then 2 bars back in 4/4. Keep the hi-hat in eighth notes all the way and end with a crash.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4", "7/8", "4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "pitched-01",
+    "group": "pitched",
+    "prompt": "Write a gentle piano piece in C major, 8 bars in 4/4. One piano, both hands: a simple melody in the right hand and broken chords in eighth notes in the left hand.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "pitched-02",
+    "group": "pitched",
+    "prompt": "A sad waltz in A minor for solo piano, both hands, 3/4. Write out 16 bars and put repeat signs around the first 8. Give the melody some dotted quarter notes, and let the left hand play the usual bass note and two chords.",
+    "tracks": 1,
+    "bars": 16,
+    "timeSignatures": ["3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "pitched-03",
+    "group": "pitched",
+    "prompt": "A folk tune in G major for solo violin, in 3/4. Start with a pickup of one quarter note, then 8 full bars. Mostly quarter and eighth notes, a few of them tied or slurred, ending on a long G.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["3/4"],
+    "pickupAllowed": true,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "pitched-04",
+    "group": "pitched",
+    "prompt": "Write 8 bars in 4/4 for solo flute, in D major, light and quick. Mix eighth-note triplets with sixteenth-note runs, play some of the notes staccato, and finish with a long trill or a held note.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "pitched-05",
+    "group": "pitched",
+    "prompt": "I need a trumpet fanfare in B flat major: one trumpet, 8 bars in 4/4. Dotted eighth plus sixteenth rhythms, some triplets, rests between the calls, and a loud high note held at the end.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "pitched-06",
+    "group": "pitched",
+    "prompt": "A calm piece for solo cello in D minor, 12 bars long: 4 bars in 3/4, then 4 bars in 6/8, then 4 bars in 3/4 again. Long notes in the outer parts, flowing eighth notes in the middle.",
+    "tracks": 1,
+    "bars": 12,
+    "timeSignatures": ["3/4", "6/8", "3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "several-01",
+    "group": "several",
+    "prompt": "Write 8 bars in 4/4 for a rock trio in A minor: one distorted electric guitar with a riff that has a few bends, one electric bass that follows the riff, and a drum kit. Guitar and bass as tab.",
+    "tracks": 3,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "several-02",
+    "group": "several",
+    "prompt": "A minuet-like piece in G major for string quartet, 8 bars in 3/4: first violin, second violin, viola and cello, each with its own part. The first violin has the melody, with some dotted rhythms.",
+    "tracks": 4,
+    "bars": 8,
+    "timeSignatures": ["3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "several-03",
+    "group": "several",
+    "prompt": "Two electric guitars playing a twin lead in E minor, as tab, 4 bars in 4/4. The second guitar plays the same line as the first, a third lower. Include a bar of eighth-note triplets and a bend at the end.",
+    "tracks": 2,
+    "bars": 4,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "several-04",
+    "group": "several",
+    "prompt": "A quiet piece in F major for flute and piano, 8 bars in 6/8. The flute has the melody, the piano (one part, both hands) accompanies with broken chords.",
+    "tracks": 2,
+    "bars": 8,
+    "timeSignatures": ["6/8"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "several-05",
+    "group": "several",
+    "prompt": "Write a 12-bar blues in B flat for a jazz trio, in 4/4: piano (one part, both hands), upright bass and drum kit. The bass walks in quarter notes, the drums play a swing pattern on the ride cymbal, and the piano plays short chords with rests between them.",
+    "tracks": 3,
+    "bars": 12,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "lyrics-01",
+    "group": "lyrics",
+    "prompt": "Make up a little children's song about a snail: one singing voice, C major, 8 bars in 3/4, with your own words written under the notes, one syllable for each note.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["3/4"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "lyrics-02",
+    "group": "lyrics",
+    "prompt": "Write the verse of a folk song in D major for a singer and one acoustic guitar. 4/4, a pickup of two eighth notes and then 8 full bars. The voice has lyrics under its notes, the guitar plays a simple picking pattern.",
+    "tracks": 2,
+    "bars": 8,
+    "timeSignatures": ["4/4"],
+    "pickupAllowed": true,
+    "freeTimeAllowed": false
+  },
+  {
+    "id": "lyrics-03",
+    "group": "lyrics",
+    "prompt": "The first verse of a slow ballad for one singing voice in G major: 8 bars in 6/8, with your own lyrics under the melody and the chord names above it. The song starts on the first beat of a full bar. Use some dotted quarter notes and a few ties.",
+    "tracks": 1,
+    "bars": 8,
+    "timeSignatures": ["6/8"],
+    "pickupAllowed": false,
+    "freeTimeAllowed": false
+  }
+]

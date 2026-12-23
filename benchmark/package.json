@@ -1,0 +1,17 @@
+{
+  "name": "alphatex-mcp-benchmark",
+  "private": true,
+  "description": "Measures whether the server helps models write valid alphaTex. Not part of the alphatex-mcp package.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "c8 --include=src --reporter=lcov --reporter=text vitest run",
+    "typecheck": "tsc -p tsconfig.json",
+    "isolation": "node src/isolation.ts",
+    "trials": "node src/run.ts",
+    "report": "node src/report.ts"
+  }
+}
