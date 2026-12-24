@@ -122,6 +122,6 @@ describe('a folder of extra fonts', () => {
   });
 
   it('that does not exist is an error that names it', () => {
-    expect(() => loadFonts('/nowhere/alphatex-fonts')).toThrow('/nowhere/alphatex-fonts');
+    expect(() => loadFonts('/nowhere/alphatex-fonts')).toThrow(join('/nowhere/alphatex-fonts'));
   });
 });

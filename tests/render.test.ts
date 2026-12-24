@@ -469,7 +469,7 @@ describe('text that the bundled fonts cannot draw', () => {
     const failure = await refusal(titled, { fontDir: '/nowhere/alphatex-fonts' });
     expect(failure.code).toBe('render-failed');
     expect(failure.message).toContain('The score could not be drawn. ');
-    expect(failure.message).toContain('/nowhere/alphatex-fonts');
+    expect(failure.message).toContain(join('/nowhere/alphatex-fonts'));
   });
 });
 
