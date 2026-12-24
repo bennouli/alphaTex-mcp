@@ -48,8 +48,8 @@ export const MAX_LIST_ENTRIES = 10;
 /** How many items a sentence names from a list of the score, such as the tracks that play. The rest are counted. */
 export const MAX_NAMED_ITEMS = 5;
 
-/** Most characters one answer of alphatex_reference holds. A longer answer stops at an entry boundary. */
-export const MAX_REFERENCE_LENGTH = 20_000;
+/** Most characters one answer of alphatex_reference holds: the basics and the longest guide together. A longer answer stops at an entry boundary. */
+export const MAX_REFERENCE_LENGTH = 25_000;
 
 /** Most hits a search of the reference lists. */
 export const MAX_SEARCH_HITS = 10;

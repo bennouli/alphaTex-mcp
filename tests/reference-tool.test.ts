@@ -57,7 +57,7 @@ describe('alphatex_reference over stdio', () => {
     const { tools } = await client.listTools();
     const tool = tools.find((found) => found.name === 'alphatex_reference');
     expect(tool?.description).toBe(
-      'Look up alphaTex syntax (alphaTab 1.9.0). Call it with no arguments before you write your first score: you get the basics and the list of topics. Pass topics to read about tags and properties (\\ts, tu) or the guides (basics, durations, percussion, instruments, examples), for example the topics a validation problem names under "see". Pass search to find a construct by a word. One call returns at most 20,000 characters.',
+      'Look up alphaTex syntax (alphaTab 1.9.0). Call it with no arguments before you write your first score: you get the basics and the list of topics. Pass topics to read about tags and properties (\\ts, tu) or the guides (basics, durations, percussion, instruments, examples), for example the topics a validation problem names under "see". Pass search to find a construct by a word. One call returns at most 25,000 characters.',
     );
     expect(tool?.annotations).toEqual({ readOnlyHint: true });
     expect(tool?.outputSchema).toBeUndefined();
@@ -196,7 +196,7 @@ describe('alphatex_reference over stdio', () => {
     expect(answer.text).toBe((await reference(client, { topics: [t`\capo`] })).text + '\n\n' + (await reference(client, { search: 'anacrusis' })).text);
   });
 
-  it('a reply over 20,000 characters stops at an entry boundary and names the topics left out', async () => {
+  it('a reply over 25,000 characters stops at an entry boundary and names the topics left out', async () => {
     const asked = ['basics', 'durations', 'percussion', 'instruments', 'examples', t`\ts`];
     const answer = await reference(client, { topics: asked });
     expect(answer.isError).toBe(false);
@@ -207,7 +207,7 @@ describe('alphatex_reference over stdio', () => {
     // As many whole entries as fit, in the order asked, then the line that names the rest.
     const shown = single.filter((_, at) => single.slice(0, at + 1).join('\n\n').length + 150 <= MAX_REFERENCE_LENGTH).length;
     expect(shown).toBeGreaterThan(0);
-    expect(answer.text).toBe([...single.slice(0, shown), 'Not shown, because one reply holds at most 20,000 characters: ' + asked.slice(shown).join(', ') + '. Ask for them in another call.'].join('\n\n'));
+    expect(answer.text).toBe([...single.slice(0, shown), 'Not shown, because one reply holds at most 25,000 characters: ' + asked.slice(shown).join(', ') + '. Ask for them in another call.'].join('\n\n'));
   });
 
   it('refuses arguments beyond its bounds with a tool error, before the engine is asked', async () => {
@@ -323,7 +323,7 @@ describe('the reference and the checker', () => {
     const asked = [...new Set(index.flatMap((entry) => [entry.topic, entry.topic.replace(/^\\/, '')]))];
     const longest = Math.max(...asked.map((topic) => foundText(findTopic(index, topic)).length), ...index.map((entry) => entryText(entry).length));
     expect(asked.length).toBeGreaterThan(index.length / 2);
-    const notShown = 'Not shown, because one reply holds at most 20,000 characters: . Ask for them in another call.'.length + MAX_TOPICS * (MAX_TOPIC_LENGTH + 2);
+    const notShown = 'Not shown, because one reply holds at most 25,000 characters: . Ask for them in another call.'.length + MAX_TOPICS * (MAX_TOPIC_LENGTH + 2);
     const hits = Math.max(...['a', 'e', 't', 'the', 'bar', 'note', 'beat'].map((word) => searchText('x'.repeat(MAX_TOPIC_LENGTH), searchEntries(index, word)).length));
     expect(longest + notShown + hits + 4).toBeLessThanOrEqual(MAX_REFERENCE_LENGTH);
   });

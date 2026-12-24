@@ -32,7 +32,7 @@ The order, in a complete score:
 
 - Fretted: `fret.string`. `3.6` is fret 3 on string 6. String 1 sounds highest: on a guitar string 6 is the low E and `0.1` the open high E. A dead note is `x.3`, with a lower-case x.
 - Pitched: note name, accidental, octave. `C4` is middle C; `F#3` and `Bb3` carry an accidental. `c4` is the same note as `C4`.
-- Percussion: a drum number, such as `36` kick, `38` snare, `42` closed hi-hat. See the topic percussion.
+- Percussion: a drum number, such as `36` kick, `38` snare, `42` closed hi-hat. Before you write drums, always read the topic percussion too: it has rolls, flams, sticking, toms, swing, and hands and feet. A drum roll is not a row of notes but one note with slashes: `38{tp 1}` is a double stroke, RR or LL.
 
 The first note decides the kind of its staff. A note of another kind on the same staff is an error: start another `\staff` or `\track` for it.
 

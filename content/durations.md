@@ -10,7 +10,7 @@
 - As a range: `:8` sets the duration of all beats after it, until the next `:` or the next beat with a duration of its own.
 - A beat without a duration takes that of the beat before it. A score starts with quarters.
 - The duration carries on over bar lines, and also into the next voice, staff and track. Give the first beat after `\voice`, `\staff` and `\track` its own duration.
-- A drum number takes no dot and duration: `36.4` is fret 36 on string 4. Use `:4 36`, or a chord of one: `(36).4`. A drum name takes one: `KickHit.4`.
+- A drum number takes no dot and duration: `36.4` is fret 36 on string 4. Use `:4 36`, or a chord of one: `(36).4`. A drum name takes one: `SnareHit.4`.
 
 ## Dots
 

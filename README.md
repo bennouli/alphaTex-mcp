@@ -91,7 +91,7 @@ Search "tuplet", hits: 4.
 durations (guide): Duration values, dots, tuplets, multipliers, ties, grace notes, and how a voice fills its bar
 tu (duration property): tu (simple:3|5|6|7|9|10|12) ; tu (numerator:number denominator:number) — Tuplet
 tu (beat property): tu (simple:3|5|6|7|9|10|12) ; tu (numerator:number denominator:number) — Tuplet
-percussion (guide): Drums: how to set up a percussion staff, how drum notes are written, the drum numbers and names alphaTab accepts, patterns
+percussion (guide): Drums: how drum notes are written, drum numbers, rolls (double stroke, buzz), flams, drags and other rudiments, sticking, hands and feet in two voices, swing, odd meters, practice sheets, patterns, drum names
 ```
 
 ### alphatex_render
@@ -147,8 +147,8 @@ A huge score that passes the first three limits might still exhaust the memory. 
 
 ## What has been verified
 
-- Run on Linux x64 with Node 24: the test suite, an install of the packed package into an empty folder, and Claude Code (headless, Claude Haiku 5.5), which read the reference, validated and drew a riff.
-- Not run: macOS, Windows, Node 22. The code has no native parts, and a CI workflow covers them, but it has not run yet.
+- Run in CI on Linux, macOS and Windows, each with Node 22 and 24: the test suite.
+- Run on Linux x64 with Node 24: an install of the packed package into an empty folder, and Claude Code (headless, Claude Haiku 5.5), which read the reference, validated and drew a riff.
 - Not tested: Claude Desktop. The default of one image per result is chosen for its documented limit.
 
 ## Benchmark

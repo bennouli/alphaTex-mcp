@@ -1,11 +1,14 @@
+import * as alphaTab from '@coderline/alphatab';
 import { documentation } from '@coderline/alphatab-language-server';
 import { describe, expect, it } from 'vitest';
 import { instrumentNames } from '#dist/engine/check/instruments.js';
 import { parse } from '#dist/engine/parse.js';
-import { referenceIndex } from '#dist/engine/reference/answer.js';
+import { referenceIndex, referenceText } from '#dist/engine/reference/answer.js';
 import { acceptedDrumRanges, drumList, drumNames } from '#dist/engine/reference/drums.js';
 import { entryText } from '#dist/engine/reference/format.js';
 import { instrumentList } from '#dist/engine/reference/own.js';
+import { searchEntries } from '#dist/engine/reference/lookup.js';
+import { layoutParts } from '#dist/engine/render/layout.js';
 import { MAX_REFERENCE_LENGTH } from '#dist/limits.js';
 import { guideTopics } from '#dist/shapes.js';
 import { all, checked } from './support/checked.js';
@@ -19,6 +22,26 @@ const drums = t`\track ("D") { instrument percussion } `;
 const named = drums + t`\articulation (defaults) `;
 type Read = NonNullable<Claim['facts']>[number][1];
 
+/** What alphaTab draws for a score, as SVG. Two texts that give the same picture give the same SVG. */
+function drawingOf(alphatex: string): string {
+  const score = scoreOf(alphatex);
+  return layoutParts(score, { trackIndexes: [0], startBar: 1, barCount: score.masterBars.length }).map((part) => part.svg).join('');
+}
+
+/** When the strokes sound, in ticks of 960 to a quarter. */
+function strokesOf(score: alphaTab.model.Score): number[] {
+  const file = new alphaTab.midi.MidiFile();
+  const settings = new alphaTab.Settings();
+  new alphaTab.midi.MidiFileGenerator(score, settings, new alphaTab.midi.AlphaSynthMidiFileHandler(file)).generate();
+  return file.events.filter((event) => event.type === alphaTab.midi.MidiEventType.NoteOn).map((event) => event.tick);
+}
+
+/** Where a drum stands: 0 is the top line of the staff, 8 the bottom line, and every step down adds 1. */
+function placeOf(drum: number): number {
+  const track = scoreOf(drums + ':1 ' + drum + ' |').tracks[0];
+  return track?.percussionArticulations.find((articulation) => articulation.id === drum)?.staffLine ?? NaN;
+}
+
 /** The cells of the rows of the tables of a guide, without the heading rows. */
 function rowsOf(guide: string): string[][] {
   const rows = guide.split('\n').filter((line) => line.startsWith('| ') && !line.startsWith('|---'));
@@ -27,7 +50,7 @@ function rowsOf(guide: string): string[][] {
 
 describe('every guide', () => {
   /** A guide with fewer examples than this has lost some. */
-  const fewest: Record<string, number> = { basics: 4, durations: 7, percussion: 5, instruments: 2, examples: 8 };
+  const fewest: Record<string, number> = { basics: 4, durations: 7, percussion: 8, instruments: 2, examples: 8 };
 
   it.each(guideTopics)('%s: every example is a complete score, valid and without a warning', (topic) => {
     const guide = guideText(topic);
@@ -51,6 +74,13 @@ describe('every guide', () => {
   it.each(guideTopics)('%s: is read in one reply, whole', (topic) => {
     const entry = referenceIndex().find((found) => found.topic === topic);
     expect(entry && entryText(entry).length).toBeLessThanOrEqual(MAX_REFERENCE_LENGTH);
+  });
+
+  it.each(guideTopics.filter((topic) => topic !== 'basics'))('%s: comes whole in one reply together with the basics', (topic) => {
+    const text = referenceText({ kind: 'topics', topics: ['basics', topic], search: null });
+    expect(text).toContain(guideText('basics'));
+    expect(text).toContain(guideText(topic));
+    expect(text).not.toContain('Not shown');
   });
 
   it('only the basics list mistakes as wrong and right forms; they are proven there', () => {
@@ -115,13 +145,13 @@ describe('durations', () => {
       ],
     },
     {
-      says: 'A drum number takes no dot and duration: `36.4` is fret 36 on string 4. Use `:4 36`, or a chord of one: `(36).4`. A drum name takes one: `KickHit.4`.',
-      valid: [drums + ':4 36 (36).4 r.2 |', named + 'KickHit.4 r.4 r.2 |'],
+      says: 'A drum number takes no dot and duration: `36.4` is fret 36 on string 4. Use `:4 36`, or a chord of one: `(36).4`. A drum name takes one: `SnareHit.4`.',
+      valid: [drums + ':4 36 (36).4 r.2 |', named + 'SnareHit.4 r.4 r.2 |'],
       problems: [[drums + '36.4 r.4 r.2 |', 'AT218']],
       facts: [
         ['36.4 r.4 r.2 |', (score) => [notesOf(score)[0]?.fret, pitchesOf(score)[0]], [36, 86]],
         [drums + ':4 36 (36).4 r.2 |', (score) => [drumsOf(score), beatsOf(score).map((beat) => beat.duration)], [[36, 36], [4, 4, 2]]],
-        [named + 'KickHit.4 r.4 r.2 |', (score) => [drumsOf(score), beatsOf(score).map((beat) => beat.duration)], [[35], [4, 4, 2]]],
+        [named + 'SnareHit.4 r.4 r.2 |', (score) => [drumsOf(score), beatsOf(score).map((beat) => beat.duration)], [[38], [4, 4, 2]]],
       ],
     },
     {
@@ -320,9 +350,9 @@ describe('percussion', () => {
       ],
     },
     {
-      says: 'With `\\articulation (defaults)` before the first note, a drum can also be written by name. A name ignores letter case and takes a dot and duration: `KickHit.4`. Names and numbers mix: `(KickHit 42).8`.',
-      valid: [named + 'KickHit.4 kickhit.4 KICKHIT.4 (KickHit 42).8 36.8 |'.replace('36.8', 'r.8')],
-      facts: [[named + 'KickHit.4 kickhit.4 KICKHIT.4 (KickHit 42).8 r.8 |', (score) => [drumsOf(score), beatsOf(score).map((beat) => beat.duration)], [[35, 35, 35, 35, 42], [4, 4, 4, 8, 8]]]],
+      says: 'With `\\articulation (defaults)` before the first note, a drum can also be written by name. A name ignores letter case and takes a dot and duration: `SnareHit.4`. Names and numbers mix: `(KickHit2 42).8`.',
+      valid: [named + 'SnareHit.4 snarehit.4 SNAREHIT.4 (KickHit2 42).8 r.8 |'],
+      facts: [[named + 'SnareHit.4 snarehit.4 SNAREHIT.4 (KickHit2 42).8 r.8 |', (score) => [drumsOf(score), beatsOf(score).map((beat) => beat.duration)], [[38, 38, 38, 36, 42], [4, 4, 4, 8, 8]]]],
     },
     {
       says: 'Without `\\articulation (defaults)` a name is an error on a staff with `instrument percussion`.',
@@ -337,10 +367,228 @@ describe('percussion', () => {
       ],
       valid: [named + 'SnareHit.1 |'],
     },
+    {
+      says: '`\\hideDynamics` among the score tags takes it away. It hides every dynamic mark, so leave it out of a score that has some.',
+      valid: [t`\hideDynamics ` + drums + ':4 38{dy p} 38 38 38{dy f} |'],
+      facts: [[t`\hideDynamics ` + drums + ':1 38 |', (score) => score.stylesheet.hideDynamics, true]],
+    },
+    {
+      says: 'A fill down five toms is `50 48 47 45 43`. 45 and 41 look the same on the staff, so use only one of them in a score.',
+      valid: [drums + ':16 50 48 47 45 43 r r r :2 r |'],
+    },
+    {
+      says: 'and say in `\\subtitle` which stands for what',
+      valid: [t`\subtitle ("48 = open tone, 37 = slap") ` + drums + ':4 48 45 37 48 |'],
+    },
+    {
+      says: '`tp` writes the slashes: `38{tp 1}` has one, `38{tp 2}` two, `38{tp 3}` three.',
+      valid: [drums + ':4 38{tp 1} 38{tp 2} 38{tp 3} 38 |'],
+      facts: [[drums + ':4 38{tp 1} 38{tp 2} 38{tp 3} 38 |', (score) => beatsOf(score).map((beat) => beat.tremoloPicking?.marks), [1, 2, 3, undefined]]],
+    },
+    {
+      says: 'the slash makes it two strokes, RR or LL. The roll ends with a single stroke without a slash, mostly accented. Eighths with a slash are played as sixteenths, sixteenths with a slash as thirty-seconds.',
+      facts: [
+        [drums + ':8 38{tp 1} r :4 r :2 r |', strokesOf, [0, 240]],
+        [drums + ':16 38{tp 1} r r r :4 r :2 r |', strokesOf, [0, 120]],
+      ],
+    },
+    {
+      says: '`38{tp (3 buzzRoll)}` draws a z on the stem. With 0 instead of 3 it is drawn the same but makes no sound.',
+      valid: [drums + ':1 38{tp (3 buzzRoll)} |'],
+      facts: [
+        [drums + ':4 38{tp (3 buzzRoll)} r r r |', (score) => [beatsOf(score)[0]?.tremoloPicking?.style, strokesOf(score).length], [alphaTab.model.TremoloPickingStyle.BuzzRoll, 8]],
+        [drums + ':4 38{tp (0 buzzRoll)} r r r |', strokesOf, []],
+      ],
+    },
+    {
+      says: 'a half or whole note with three slashes, `:2 38{tp 3}`. Tie it to go on over a bar line, with the slashes on both notes: `38{t tp 3}`.',
+      valid: [drums + ':2 r :2 38{tp 3} | :2 38{t tp 3} r |'],
+      facts: [[drums + ':2 r :2 38{tp 3} | :2 38{t tp 3} r |', (score) => [notesOf(score)[1]?.isTieDestination, beatsOf(score)[2]?.tremoloPicking?.marks], [true, 3]]],
+    },
+    {
+      says: 'Grace notes, `{gr}`, stand before the main note and take no time in the bar: do not count them.',
+      valid: [drums + ':4 38{gr} 38 38 38 38 |'],
+    },
+    {
+      says: 'Flam: one grace note, `:4 38{gr} 38`. Drag: two, `38{gr} 38{gr} 38`. Ruff of four strokes: three.',
+      valid: [drums + ':4 38{gr} 38 38{gr} 38{gr} 38 38{gr} 38{gr} 38{gr} 38 r |'],
+      facts: [[drums + ':4 38{gr} 38 38{gr} 38{gr} 38 38{gr} 38{gr} 38{gr} 38 r |', (score) => beatsOf(score).map((beat) => beat.graceType !== alphaTab.model.GraceType.None), [true, false, true, true, false, true, true, true, false, false]]],
+    },
+    {
+      says: 'The main note may be a chord: `38{gr} (36 38 49)`.',
+      valid: [drums + ':4 38{gr} (36 38 49) r r r |'],
+    },
+    {
+      says: 'write the grace note ahead of the `{tu 3}`: `:8 38{gr} :8{tu 3} 38 38 38`. A grace note inside the tuplet breaks its bracket.',
+      valid: [drums + ':8 38{gr} :8{tu 3} 38 38 38 :4 r :2 r |'],
+      // A grace note that is part of the tuplet stands in a bracket of its own and splits that of the notes.
+      facts: [
+        [drums + ':8 38{gr} :8{tu 3} 38 38 38 :4 r :2 r |', (score) => beatsOf(score).slice(0, 4).map((beat) => beat.tupletNumerator), [-1, 3, 3, 3]],
+        [drums + ':8{tu 3} 38{gr} 38 38 38 :4 r :2 r |', (score) => beatsOf(score).slice(0, 4).map((beat) => beat.tupletNumerator), [3, 3, 3, 3]],
+      ],
+    },
+    {
+      says: 'Sticking goes under the notes with `{lyrics "R"}` on each beat. Text with `{txt "R"}` stands above the staff, where it meets section names and accents. Counting works the same way: `:16 38{lyrics "1"} 38{lyrics "e"} 38{lyrics "+"} 38{lyrics "a"}`.',
+      valid: [drums + ':4 38{lyrics "R"} 38{txt "R"} 38 :16 38{lyrics "1"} 38{lyrics "e"} 38{lyrics "+"} 38{lyrics "a"} |'],
+      facts: [[drums + ':4 38{lyrics "R"} 38{txt "R"} r r |', (score) => [beatsOf(score)[0]?.lyrics, beatsOf(score)[1]?.text], [['R'], 'R']]],
+    },
+    {
+      says: 'The tag `\\lyrics ("R L R R L R L L")` deals out one word per beat. A grace note takes a word too, a rest none.',
+      valid: [drums + t`\lyrics ("R L R R L R L L") :8 38*8 |`],
+      facts: [[drums + t`\lyrics ("l R L R") :4 38{gr} 38 r 38 38 |`, (score) => beatsOf(score).map((beat) => beat.lyrics?.[0] ?? null), ['l', 'R', null, 'L', 'R']]],
+    },
+    {
+      says: 'A crescendo is `{cre}` on every beat it covers, a decrescendo `{dec}`. On one beat alone it is a tiny hairpin. Write the dynamics at both ends: `38{dy p cre} 38{cre} 38{cre} 38{dy f}`.',
+      valid: [drums + ':4 38{dy p cre} 38{cre} 38{cre} 38{dy f} | 38{dec} 38{dec} 38{dec} 38{dy p} |'],
+      facts: [[drums + ':4 38{dy p cre} 38 38 38 |', (score) => beatsOf(score).map((beat) => beat.crescendo !== alphaTab.model.CrescendoType.None), [true, false, false, false]]],
+    },
+    {
+      says: '`{hac}` is a stronger accent than `{ac}`. In a chord the ghost note and the accent stand at their drum: `(38{g} 42)`.',
+      valid: [drums + ':4 38{hac} 38{ac} (38{g} 42) (38{ac} 42) |'],
+      facts: [[drums + ':4 38{hac} 38{ac} r r |', (score) => notesOf(score).map((note) => note.accentuated), [alphaTab.model.AccentuationType.Heavy, alphaTab.model.AccentuationType.Normal]]],
+    },
+    {
+      says: 'write a note up to the next one instead of a short note and rests: `:4 36 38`, not `:8 36 r 38 r`. Within a beat `:8 38{d} :16 38`, not `:16 38 r r 38`. Do not fill a grid of sixteenths with rests: hi-hat eighths stay eighths, and only the beat with a stroke in between is split, `:8 42 42 :16 42 38 :8 42`.',
+      valid: [drums + ':8 42 42 :16 42 38 :8 42 :2 r |'],
+      facts: [
+        [drums + ':4 36 38 r r | :8 36 r 38 r :2 r |', strokesOf, [0, 960, 3840, 4800]],
+        [drums + ':8 38{d} :16 38 :4 r :2 r | :16 38 r r 38 :4 r :2 r |', strokesOf, [0, 720, 3840, 4560]],
+      ],
+    },
+    {
+      says: 'Combine rests: `:4 r`, not `:8 r r`.',
+      valid: [drums + ':4 r :8 r r :2 38 |'],
+    },
+    {
+      says: 'put `\\tf (triplet8th)` at the start of the bar. alphaTab prints the swing sign and plays the eighths long and short. It holds until `\\tf (none)`. `\\tf (triplet16th)` swings sixteenths.',
+      valid: [drums + t`\tf (triplet8th) :8 42*8 | 42*8 | \tf (none) 42*8 | \tf (triplet16th) :16 42*16 |`],
+      facts: [
+        [drums + t`\tf (triplet8th) :8 42 42 :4 r :2 r | :8 42 42 :4 r :2 r | \tf (none) :8 42 42 :4 r :2 r |`, strokesOf, [0, 640, 3840, 4480, 7680, 8160]],
+        [drums + t`\tf (triplet16th) :16 42 42 :8 r :4 r :2 r |`, strokesOf, [0, 320]],
+      ],
+    },
+    {
+      says: 'When it is silent, write `:4{tu 3} 51 :8{tu 3} 51` and not a rest in the middle.',
+      valid: [drums + ':4{tu 3} 51 :8{tu 3} 51 :4 r :2 r |'],
+      facts: [[drums + ':4{tu 3} 51 :8{tu 3} 51 :4 r :2 r | :8{tu 3} 51 r 51 :4 r :2 r |', strokesOf, [0, 640, 3840, 4480]]],
+    },
+    {
+      says: 'One voice is enough while the kick falls together with the hands or fills their gaps: `:8 (36 42) 42 (38 42) 42`.',
+      valid: [drums + ':8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |'],
+    },
+    {
+      says: 'The first `\\voice` holds the hands with stems up, the second `\\voice` the feet, 36 and 44, with stems down.',
+      valid: [drums + t`\voice :8 51*8 | \voice :4 36 44 36 44 |`],
+      facts: [[drums + t`\voice :8 51*8 | \voice :4 36 44 36 44 |`, (score) => [beatsOf(score).length, beatsOf(score, 0, 0, 1).length], [8, 4]]],
+    },
+    {
+      says: 'Give rests of the feet a place below the hands: `r{restDisplayPitch D4}`.',
+      valid: [drums + t`\voice :8 51*8 | \voice :4 r{restDisplayPitch D4} 44 r{restDisplayPitch D4} 44 |`],
+    },
+    {
+      says: '`\\beaming (8 2 2 3)` after `\\ts (7 8)` groups the eighths 2+2+3.',
+      valid: [drums + t`\ts (7 8) \beaming (8 2 2 3) :8 42*7 |`],
+      facts: [[drums + t`\ts (7 8) \beaming (8 2 2 3) :8 42*7 |`, (score) => score.masterBars[0]?.beamingRules?.groups.get(8), [2, 2, 3]]],
+    },
+    {
+      says: 'A bar that repeats the one before it is `\\simile (simple) |`, with no notes in it. alphaTab draws the repeat sign and plays the bar again. For a passage use `\\ro` and `\\rc (2)`.',
+      valid: [drums + t`\ro :4 36 38 36 38 | \simile (simple) | \rc (2) 36 38 36 38 |`],
+      facts: [[drums + t`:4 36 r r 38 | \simile (simple) | r.1 |`, strokesOf, [0, 2880, 3840, 6720]]],
+    },
+    {
+      says: '`\\staffDisplay (score) { clefVisibility false tsVisibility false barNumber hide }` before the first bar and `\\barLineRight (none)` in every bar. The pattern is still a bar, so give it a `\\ts` that it fills',
+      valid: [drums + t`\staffDisplay (score) { clefVisibility false tsVisibility false barNumber hide } \ts (2 4) \barLineRight (none) :4 38 38 | \barLineRight (none) 38 38 |`],
+      problems: [[drums + t`\ts (2 4) \barLineRight (none) :4 38 38 38 |`, 'bar-too-long']],
+    },
+    {
+      says: 'Two names mislead: `KickHit` is 35, the lower kick, and `KickHit2` is 36. `HighFloorTomHit` is 50, the highest tom and no floor tom.',
+      valid: [named + 'KickHit.4 KickHit2.4 HighFloorTomHit.2 |'],
+      facts: [[named + 'KickHit.4 KickHit2.4 HighFloorTomHit.2 |', drumsOf, [35, 36, 50]]],
+    },
   ];
 
   it.each(claims)('$says', (claim) => {
     prove(guide, claim);
+  });
+
+  it('the drums stand on the staff as the guide says: toms in order, 41 with 45, 35 below 36, hand percussion far off', () => {
+    const toms = [50, 48, 47, 45, 43].map(placeOf);
+    expect(toms).toEqual([...new Set(toms)].sort((a, b) => a - b));
+    expect(placeOf(41)).toBe(placeOf(45));
+    expect(placeOf(35)).toBe(placeOf(36) + 1);
+    expect([97, 98].map(placeOf)).toEqual([49, 57].map(placeOf));
+    // The congas in the order of their distance: the slap and the open tones first.
+    expect([110, 63, 64, 62].map(placeOf)).toEqual([110, 63, 64, 62].map(placeOf).sort((a, b) => a - b));
+    // Congas, bongos, claves and shaker: more than a ledger line away from the lines, which are 0 to 8.
+    for (const drum of [60, 61, 62, 63, 64, 75, 82]) expect(placeOf(drum) < -3 || placeOf(drum) > 10, String(drum)).toBe(true);
+  });
+
+  it('the bars of the practice sheet hold the rolls they are named after, as the table counts them', () => {
+    const sheet = examplesOf(guide).find((example) => example.includes('17 stroke')) || '';
+    const rolls = staffOf(scoreOf(sheet)).bars.map((bar) => {
+      const beats = bar.voices[0]?.beats || [];
+      const hands = beats.map((beat) => beat.lyrics?.[0] || '');
+      const slashed = beats.filter((beat) => beat.tremoloPicking?.marks === 1);
+      // The words count the strokes that the slashes stand for, and the hands take turns.
+      expect(hands.map((word) => word.length)).toEqual(beats.map((beat) => (slashed.includes(beat) ? 2 : 1)));
+      expect(hands.every((word, at) => at === 0 || word[0] !== hands[at - 1]?.[0])).toBe(true);
+      expect(beats.every((beat) => slashed.includes(beat) !== (beat.notes[0]?.accentuated || 0) > 0)).toBe(true);
+      return [bar.masterBar.section?.text, hands.join('').length, slashed.length, beats.length - slashed.length];
+    });
+    expect(rolls).toEqual([
+      ['5 stroke', 5, 2, 1],
+      ['6 stroke', 6, 2, 2],
+      ['7 stroke', 7, 3, 1],
+      ['9 stroke', 9, 4, 1],
+      ['10 stroke', 10, 4, 2],
+      ['11 stroke', 11, 5, 1],
+      ['13 stroke', 13, 6, 1],
+      ['15 stroke', 15, 7, 1],
+      ['17 stroke', 17, 8, 1],
+    ]);
+  });
+
+  it('the sheet of rudiments has the sticking of each rudiment, with small letters on the grace notes', () => {
+    const sheet = examplesOf(guide).find((example) => example.includes('ratamacue')) || '';
+    const rudiments = staffOf(scoreOf(sheet)).bars.map((bar) => {
+      const beats = bar.voices[0]?.beats || [];
+      for (const beat of beats) expect(beat.graceType !== alphaTab.model.GraceType.None).toBe(/[lr]/.test(beat.lyrics?.[0] || ''));
+      return [bar.masterBar.section?.text, beats.map((beat) => (beat.lyrics?.[0] || '') + ((beat.notes[0]?.accentuated || 0) > 0 ? '>' : '')).join('')];
+    });
+    expect(rudiments).toEqual([
+      ['Flam', 'lRrL'],
+      ['Flam accent', 'lR>LRrL>RL'],
+      ['Flam tap', 'lR>RrL>L'],
+      ['Flamacue', 'lRL>RLlR'],
+      ['Drag', 'llRrrL'],
+      ['Single drag tap', 'llRL>rrLR>'],
+      ['Single ratamacue', 'llRLRL>rrLRLR>'],
+      ['Single paradiddle', 'R>LRRL>RLL'],
+    ]);
+  });
+
+  it('a grouping of beams stays in force after a new time signature, and 7/8 is 4+3 without one', () => {
+    expect(guide).toContain('alphaTab\'s own grouping is 4+3. The grouping stays in force after a change of the time signature too and then beams the new bars wrongly, so write a new one with the new signature:');
+    const seven = (beaming: string) => drawingOf(drums + t`\ts (7 8) ` + beaming + ':8 42*7 |');
+    expect(seven('')).toBe(seven(t`\beaming (8 4 3) `));
+    expect(seven('')).not.toBe(seven(t`\beaming (8 2 2 3) `));
+    const change = (beaming: string) => drawingOf(drums + t`\ts (7 8) \beaming (8 2 2 3) :8 42*7 | \ts (4 4) ` + beaming + '42*8 |');
+    expect(change('')).not.toBe(change(t`\beaming (8 2 2 2 2) `));
+  });
+
+  it('alphaTab prints a dynamic mark that nobody wrote, and draws the second voice in another colour', () => {
+    expect(guide).toContain('alphaTab prints an *f* under the first note even when the score names no dynamics.');
+    expect(guide).toContain('alphaTab draws the second voice in grey.');
+    expect(drawingOf(drums + ':1 38 |')).toBe(drawingOf(drums + ':1 38{dy f} |'));
+    expect(drawingOf(drums + ':1 38 |')).not.toBe(drawingOf(t`\hideDynamics ` + drums + ':1 38 |'));
+    const { mainGlyphColor, secondaryGlyphColor } = new alphaTab.Settings().display.resources;
+    expect([mainGlyphColor.a, secondaryGlyphColor.a]).toEqual([255, 100]);
+  });
+
+  it('a search for the words of a drummer finds the guide', () => {
+    for (const word of ['double stroke', 'roll', 'buzz roll', 'press roll', 'flam', 'drag', 'ruff', 'sticking', 'cross-stick', 'choke', 'floor tom', 'swing', 'shuffle', 'crescendo', 'practice sheet', 'bossa nova', 'ratamacue', 'paradiddle', 'rudiment']) {
+      expect(searchEntries(referenceIndex(), word).map((entry) => entry.topic), word).toContain('percussion');
+    }
   });
 
   it('the numbers the guide calls drums are exactly those alphaTab reads, and every other number makes it fail', () => {
@@ -359,11 +607,12 @@ describe('percussion', () => {
   });
 
   it('the table of the drum kit gives every drum the number that alphaTab knows under that name', () => {
-    const kit = rowsOf(guide).filter(([number = '']) => /^\d/.test(number));
+    const kit = rowsOf(guide).filter(([number = '']) => /^[\d, ]+$/.test(number));
     expect(kit).toEqual([
-      ['35, 36', 'kick'],
+      ['36', 'kick'],
+      ['35', 'second kick, drawn lower than 36'],
       ['38', 'snare'],
-      ['37', 'side stick'],
+      ['37', 'side stick, also called cross-stick'],
       ['91', 'rim shot'],
       ['42', 'hi-hat, closed'],
       ['46', 'hi-hat, open'],
@@ -371,20 +620,21 @@ describe('percussion', () => {
       ['44', 'hi-hat, pedal'],
       ['49', 'crash, high'],
       ['57', 'crash, medium'],
+      ['97, 98', 'the same two crashes, choked'],
       ['51', 'ride'],
       ['53', 'ride bell'],
       ['52', 'china'],
       ['55', 'splash'],
-      ['48, 47, 45, 43', 'toms: high, mid, low, very low'],
-      ['50, 41', 'floor toms: high, low'],
+      ['50, 48, 47, 45, 43', 'toms, from the highest to the lowest'],
+      ['41', 'low floor tom, drawn in the same place as 45'],
       ['56', 'cowbell'],
       ['54', 'tambourine'],
       ['39', 'hand clap'],
     ]);
     const numbers = kit.flatMap(([cell = '']) => cell.split(', ').map(Number));
     expect(numbers.map((number) => namesOf(number).at(-1))).toEqual([
-      'kickhit',
       'kickhit2',
+      'kickhit',
       'snarehit',
       'snaresidestick',
       'snarerimshot',
@@ -394,15 +644,17 @@ describe('percussion', () => {
       'pedalhihathit',
       'crashhighhit',
       'crashmediumhit',
+      'crashhighchoke',
+      'crashmediumchoke',
       'ridemiddle',
       'ridebell',
       'chinahit',
       'splashhit',
+      'highfloortomhit',
       'hightomhit',
       'midtomhit',
       'lowtomhit',
       'verylowtomhit',
-      'highfloortomhit',
       'lowfloortomhit',
       'cowbellmediumhit',
       'tambourinehit',

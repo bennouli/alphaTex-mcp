@@ -82,7 +82,7 @@ describe('the texts a model reads before it calls a tool', () => {
 
   it('the description of alphatex_reference is the one of the specification, with the alphaTab version, the guides and the cap of the server', () => {
     expect(referenceDescription).toBe(
-      'Look up alphaTex syntax (alphaTab 1.9.0). Call it with no arguments before you write your first score: you get the basics and the list of topics. Pass topics to read about tags and properties (\\ts, tu) or the guides (basics, durations, percussion, instruments, examples), for example the topics a validation problem names under "see". Pass search to find a construct by a word. One call returns at most 20,000 characters.',
+      'Look up alphaTex syntax (alphaTab 1.9.0). Call it with no arguments before you write your first score: you get the basics and the list of topics. Pass topics to read about tags and properties (\\ts, tu) or the guides (basics, durations, percussion, instruments, examples), for example the topics a validation problem names under "see". Pass search to find a construct by a word. One call returns at most 25,000 characters.',
     );
   });
 });

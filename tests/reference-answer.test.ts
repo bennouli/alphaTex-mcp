@@ -28,13 +28,13 @@ describe('the answer to a reference request', () => {
     );
   });
 
-  it('stops at 20,000 characters at an entry boundary, names what is left out and still shows the hits', () => {
-    const big = [entry('one', 'beat-property', { body: 'x'.repeat(12_000) }), entry('two', 'beat-property', { body: 'y'.repeat(12_000) }), entry('three', 'note-property')];
+  it('stops at 25,000 characters at an entry boundary, names what is left out and still shows the hits', () => {
+    const big = [entry('one', 'beat-property', { body: 'x'.repeat(15_000) }), entry('two', 'beat-property', { body: 'y'.repeat(15_000) }), entry('three', 'note-property')];
     const reply = replyTo(big, { kind: 'topics', topics: ['one', 'two', 'three'], search: 'three' });
     expect(reply).toBe(
-      [entryText(big[0]!), 'Not shown, because one reply holds at most 20,000 characters: two, three. Ask for them in another call.', 'Search "three", hits: 1.\nthree (note property): three — About three'].join('\n\n'),
+      [entryText(big[0]!), 'Not shown, because one reply holds at most 25,000 characters: two, three. Ask for them in another call.', 'Search "three", hits: 1.\nthree (note property): three — About three'].join('\n\n'),
     );
-    expect(reply.length).toBeLessThanOrEqual(20_000);
+    expect(reply.length).toBeLessThanOrEqual(25_000);
   });
 
   it('resources: the basics alone, and everything without a cap', () => {

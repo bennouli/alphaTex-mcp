@@ -245,8 +245,8 @@ const claims: readonly Claim[] = [
     facts: [[':4 C4 F#3 Bb3 c4 |', (score) => pitchesOf(score), [60, 54, 58, 60]]],
   },
   {
-    says: 'Percussion: a drum number, such as `36` kick, `38` snare, `42` closed hi-hat. See the topic percussion.',
-    valid: [drums + ':4 36 38 42 r |'],
+    says: 'Percussion: a drum number, such as `36` kick, `38` snare, `42` closed hi-hat. Before you write drums, always read the topic percussion too: it has rolls, flams, sticking, toms, swing, and hands and feet. A drum roll is not a row of notes but one note with slashes: `38{tp 1}` is a double stroke, RR or LL.',
+    valid: [drums + ':4 36 38 42 r |', drums + ':4 38{tp 1} r r r |'],
     facts: [[drums + ':4 36 38 42 r |', (score) => [staffOf(score).isPercussion, drumsOf(score)], [true, [36, 38, 42]]]],
   },
   {
