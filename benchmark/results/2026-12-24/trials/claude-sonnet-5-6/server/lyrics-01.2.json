@@ -1,0 +1,66 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:45:52.226Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "I wrote \"Little Snail\", an 8-bar song for one voice in C major and 3/4, with one syllable under each note. It passes validation with no errors or warnings.\n\n> *Little snail, slow and small,*\n> *creeping up the garden wall.*\n> *Home is always on your back,*\n> *so you never need to pack!*\n\n- **Range:** the tune stays between middle C and the C above, which suits children's voices.\n- **Shape:** it moves mostly by step or small skips. It jumps to the high C on \"Home\" and settles on low C at \"pack!\"\n- **Sound:** playback uses a choir \"aah\" voice at 100 beats per minute, moderately loud.\n\n```alphatex\n\\title (\"Little Snail\")\n\\tempo (100)\n\\track (\"Voice\") { instrument choiraahs }\n\\staff {score}\n\\ts (3 4) E4.4{dy mf lyrics \"Lit-\"} E4.4{lyrics \"tle\"} G4.4{lyrics \"snail,\"} |\nF4.4{lyrics \"slow\"} E4.4{lyrics \"and\"} D4.4{lyrics \"small,\"} |\nE4.4{lyrics \"creep-\"} F4.4{lyrics \"ing\"} G4.8{lyrics \"up\"} G4.8{lyrics \"the\"} |\nA4.4{lyrics \"gar-\"} F4.4{lyrics \"den\"} G4.4{lyrics \"wall.\"} |\nC5.4{lyrics \"Home\"} G4.4{lyrics \"is\"} A4.8{lyrics \"al-\"} A4.8{lyrics \"ways\"} |\nG4.4{lyrics \"on\"} E4.4{lyrics \"your\"} D4.4{lyrics \"back,\"} |\nE4.4{lyrics \"so\"} G4.4{lyrics \"you\"} F4.8{lyrics \"nev-\"} E4.8{lyrics \"er\"} |\nD4.4{lyrics \"need\"} D4.4{lyrics \"to\"} C4.4{lyrics \"pack!\"} |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 7,
+      "seconds": 37.017,
+      "costUsd": 0.1086546,
+      "tokens": {
+        "input": 14,
+        "cacheWrite": 14653,
+        "cacheRead": 65346,
+        "output": 4348
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

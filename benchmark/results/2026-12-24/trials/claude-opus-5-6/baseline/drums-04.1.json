@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:14:26.231Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar funk groove at 98 BPM. The hands (hi-hat, snare, toms) are in voice 1 and the kick is in voice 2.\n\n- **Backbeat:** accented snare on 2 and 4, with soft ghost notes in between.\n- **Open hi-hat:** on the \"and\" of 4 in bars 2, 4, 6 and 7, and on the \"and\" of 2 in bars 4 and 5. The next sixteenth is always closed, which gives the short \"tss\" sound.\n- **Bar 5:** a crash on beat 1 and a busier kick start the second half.\n- **Bar 8:** two beats of groove, then a fill on beats 3 and 4 from the snare down the toms, with the kick holding quarter notes underneath.\n\nI haven't rendered or played it back. To practise, start around 70 BPM and keep the ghost notes much quieter than the backbeats.\n\n```alphatex\n\\title \"Funk Groove\"\n\\subtitle \"Drum Kit\"\n\\tempo 98\n.\n\\track \"Drums\" \"Dr.\"\n\\staff {score}\n\\instrument percussion\n\\voice\n\\ts 4 4\n\\section \"Groove\"\n:16 42 42 42 42 (42 38{ac}) 42 42 (42 38{g}) 42 (42 38{g}) 42 42 (42 38{ac}) 42 42 42 |\n:16 42 42 42 42 (42 38{ac}) 42 42 42 42 (42 38{g}) 42 (42 38{g}) (42 38{ac}) 42 46 42 |\n:16 42 42 42 42 (42 38{ac}) 42 42 (42 38{g}) 42 (42 38{g}) 42 42 (42 38{ac}) 42 42 42 |\n:16 42 42 42 42 (42 38{ac}) 42 46 42 42 (42 38{g}) 42 42 (42 38{ac}) 42 46 42 |\n\\section \"Variation\"\n:16 49{ac} 42 42 42 (42 38{ac}) 42 46 42 42 (42 38{g}) 42 42 (42 38{ac}) 42 42 (42 38{g}) |\n:16 42 42 42 42 (42 38{ac}) 42 42 42 42 (42 38{g}) 42 (42 38{g}) (42 38{ac}) 42 46 42 |\n:16 42 42 42 42 (42 38{ac}) 42 42 (42 38{g}) 42 (42 38{g}) 42 42 (42 38{ac}) 42 46 42 |\n\\section \"Fill\"\n:16 42 42 42 42 (42 38{ac}) 42 42 (42 38{g}) 38{ac} 38{g} 38 48 48{ac} 47 43{ac} 43 |\n\\voice\n36.8 36.8 r.4 r.8 36.8 r.16 36.16 r.8 |\n36.4 r.8 r.16 36.16 r.8 36.8 r.8 36.8 |\n36.8 36.8 r.4 r.8 36.8 r.16 36.16 r.8 |\n36.8 36.8 r.8 36.8 r.8 36.8 r.8 36.8 |\n36.8{d} 36.16 r.8 36.8 r.8 36.8 r.16 36.16 r.8 |\n36.4 r.8 r.16 36.16 r.8 36.8 r.8 36.8 |\n36.8 36.8 r.4 r.8 36.8 r.8 36.8 |\n36.8 36.8 r.4 36.4 36.4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 26.723,
+      "costUsd": 0.07195199999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 723,
+        "cacheRead": 0,
+        "output": 3308
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

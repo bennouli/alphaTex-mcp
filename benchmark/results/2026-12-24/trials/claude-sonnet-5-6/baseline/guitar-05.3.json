@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-05",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:53:55.045Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar part in standard tuning, at a relaxed 92 BPM.\n\n| Bars | Chords | Strum rhythm | Count |\n|---|---|---|---|\n| 1–4 (played twice) | G, D, Em7, Cadd9 | dotted quarter, dotted quarter, quarter | **1**, **& of 2**, **4** (down, up, down) |\n| 5–8 | Am7, G/B, C, Dsus4 to D | dotted quarter, eighth, dotted quarter, eighth | **1**, **& of 2**, **3**, **& of 4** (down, up, down, up) |\n\n**Playing tips**\n- Keep your hand moving down and up in steady eighth notes, and miss the strings between the written strums. The stroke directions will then fall into place.\n- Upstrokes only need the top three or four strings, and they are written that way.\n- In bars 1–4, keep your ring finger and pinky on the 3rd fret of the top two strings for G, Em7 and Cadd9.\n- Bar 8 ends on D, which leads back to G if you want to start again.\n\n```alphatex\n\\title \"Strumming in G\"\n\\tempo 92\n.\n\\track \"Acoustic Guitar\"\n\\instrument 25\n\\tuning E4 B3 G3 D3 A2 E2\n\\ts 4 4\n\\ks G\n\n// Bars 1-4, played twice\n\\ro (3.6 2.5 0.4 0.3 3.2 3.1).4{d sd txt \"G\"} (0.3 3.2 3.1).4{d su} (3.6 2.5 0.4 0.3 3.2 3.1).4{sd} |\n(0.4 2.3 3.2 2.1).4{d sd txt \"D\"} (2.3 3.2 2.1).4{d su} (0.4 2.3 3.2 2.1).4{sd} |\n(0.6 2.5 2.4 0.3 3.2 3.1).4{d sd txt \"Em7\"} (0.3 3.2 3.1).4{d su} (0.6 2.5 2.4 0.3 3.2 3.1).4{sd} |\n\\rc 2 (3.5 2.4 0.3 3.2 3.1).4{d sd txt \"Cadd9\"} (0.3 3.2 3.1).4{d su} (3.5 2.4 0.3 3.2 3.1).4{sd} |\n\n// Bars 5-8, new progression\n(0.5 2.4 0.3 1.2 0.1).4{d sd txt \"Am7\"} (0.3 1.2 0.1).8{su} (0.5 2.4 0.3 1.2 0.1).4{d sd} (0.3 1.2 0.1).8{su} |\n(2.5 0.4 0.3 3.2 3.1).4{d sd txt \"G/B\"} (0.3 3.2 3.1).8{su} (2.5 0.4 0.3 3.2 3.1).4{d sd} (0.3 3.2 3.1).8{su} |\n(3.5 2.4 0.3 1.2 0.1).4{d sd txt \"C\"} (0.3 1.2 0.1).8{su} (3.5 2.4 0.3 1.2 0.1).4{d sd} (0.3 1.2 0.1).8{su} |\n(0.4 2.3 3.2 3.1).4{d sd txt \"Dsus4\"} (2.3 3.2 2.1).8{su txt \"D\"} (0.4 2.3 3.2 2.1).4{d sd} (2.3 3.2 2.1).8{su}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 19.207,
+      "costUsd": 0.032478,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 726,
+        "cacheRead": 0,
+        "output": 2957
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

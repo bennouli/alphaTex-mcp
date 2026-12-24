@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:08:02.230Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a bright G-major tune with a quarter-note pickup, eight full bars, hammer-ons, two slides, and dotted quarters.\n\n- **Pickup:** a single quarter note (D).\n- **Bars 2 and 5-6:** hammer-ons.\n- **Bar 3:** slides.\n- **Bars 4, 5, and 7:** dotted quarters.\n- **Bar 8:** a half-note landing on G to finish.\n\n```alphatex\n\\title \"Cheerful Country Tune\"\n\\subtitle \"Acoustic Guitar, Key of G\"\n\\tempo 120\n\\track \"Acoustic Guitar\"\n\\staff {tabs}\n\\ts 4 4\n:4 3.2 |\n:4 {d} 0.3 :8 2.3{h} :4 0.2 :4 0.1 |\n:8 2.1 3.1{h} :4 {d} 3.2 :8 1.2 :4 0.2 |\n:8 3.1 5.1{sl} :8 7.1 :8 5.1 :8 3.1 :2 0.1 |\n:4 {d} 0.1 :8 0.2 :4 3.2 :4 0.2 |\n:8 3.2 5.2{h} :4 {d} 3.2 :8 0.2 :4 0.1 |\n:4 3.1 :8 5.1{h} :8 3.1 :4 0.2 :4 0.1 |\n:4 {d} 7.1 :8 5.1 :4 3.1 :4 0.1 |\n:2 3.1 :4 0.2 :4 0.3 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 32.306,
+      "costUsd": 0.0038268000000000004,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 733,
+        "cacheRead": 0,
+        "output": 7360
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

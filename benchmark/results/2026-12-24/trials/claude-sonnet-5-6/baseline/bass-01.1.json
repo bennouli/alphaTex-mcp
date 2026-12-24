@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:09:17.664Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Funk bass line in E** (standard tuning, about 100 BPM, straight 16ths)\n\n```\n    1 e & a 2 e & a 3 e & a 4 e & a  1 e & a 2 e & a 3 e & a 4 e & a\nG |--------------------------------|--------------------------------|\nD |------2---2-0-------------------|------2-x---0-2-----------------|\nA |------------------------0---1-2-|------------------------0---x---|\nE |0---x-----------0-x---3---------|0-----------------0-3-4---------|\n\n    1 e & a 2 e & a 3 e & a 4 e & a  1 e & a 2 e & a 3 e & a 4 e & a\nG |--------------------------------|--------------------------------|\nD |------2---2-0---------0-2---x---|----2-x---0---------------------|\nA |----------------x-2-------------|------------2---0-x-1-2---7\\----|\nE |0---x---------------------------|0-------------------------------|\n```\n\n`x` = dead note, `7\\` = slide down and off the note. Empty slots are rests unless a note is still ringing. In the alphaTex below, the exact durations are written out.\n\n**Playing tips**\n- Keep the notes short and release fretting-hand pressure during the rests.\n- Hit beat 1 of each bar hard, since it anchors the groove.\n- Pop the octave E (D string, 2nd fret) if you play slap style.\n- Let the last E ring briefly before sliding down.\n\n```alphatex\n\\title \"Funk in E\"\n\\tempo 100\n.\n\\track \"Electric Bass\"\n\\staff {tabs}\n\\instrument 33\n\\tuning G2 D2 A1 E1\n\\ts 4 4\n0.4.16 r.16 x.4.16 2.2.16 r.16 2.2.16 0.2.16 r.16 0.4.16 x.4.16 r.16 3.4.16 0.3.16 r.16 1.3.16 2.3.16 |\n0.4.16 r.16 r.16 2.2.16 x.2.16 r.16 0.2.16 2.2.16 r.16 0.4.16 3.4.16 4.4.16 0.3.8 x.3.16 r.16 |\n0.4.16 r.16 x.4.16 2.2.16 r.16 2.2.16 0.2.16 r.16 x.3.16 2.3.16 r.16 0.2.16 2.2.16 r.16 x.2.16 r.16 |\n0.4.16 r.16 2.2.16 x.2.16 r.16 0.2.16 2.3.16 r.16 0.3.16 x.3.16 1.3.16 2.3.16 r.16 7.3{sod}.8{d}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 18.805,
+      "costUsd": 0.031202,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 697,
+        "cacheRead": 0,
+        "output": 2841
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

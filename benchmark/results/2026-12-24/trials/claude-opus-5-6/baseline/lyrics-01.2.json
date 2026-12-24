@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:46:02.218Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# The Little Snail\n\nThe tune climbs gently as the snail goes up the wall, peaks on \"carrying\", then steps back down to C. It stays between C4 and A4, an easy range for small voices.\n\n> Slow-ly the lit-tle snail creeps up the wall,\n> car-ry-ing kitch-en and bed-room and all.\n\nEach syllable gets one quarter note, except \"wall\" and \"all\", which are held for a full bar. Sing it at an unhurried, swaying pace. If you'd like to accompany it, one chord per bar works: C, C, Dm, G, F, C, G, C.\n\n```alphatex\n\\title \"The Little Snail\"\n\\tempo 100\n.\n\\track \"Voice\"\n\\staff {score}\n\\tuning piano\n\\instrument 52\n\\lyrics \"Slow-ly the lit-tle snail creeps up the wall, car-ry-ing kitch-en and bed-room and all.\"\n\\clef G2\n\\ks C\n\\ts 3 4\nC4.4 D4.4 E4.4 |\nG4.4 G4.4 E4.4 |\nF4.4 E4.4 D4.4 |\nG4.2 {d} |\nA4.4 A4.4 F4.4 |\nG4.4 G4.4 E4.4 |\nF4.4 E4.4 D4.4 |\nC4.2 {d}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 14.133,
+      "costUsd": 0.035304,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 677,
+        "cacheRead": 0,
+        "output": 1494
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

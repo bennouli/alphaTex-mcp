@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:48:30.990Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Lamp in the Snow** is a slow verse in G major and 6/8, at about 48 dotted-quarter beats per minute. The melody runs from D4 to D5.\n\n> *Snow on the orchard and day wearing thin,*\n> *one little lamp till you find your way in.*\n\n| Bar | Chords | Lyrics |\n|---|---|---|\n| 1 | G | Snow on the |\n| 2 | Em | orchard and |\n| 3 | C | day wearing |\n| 4 | D | thin, |\n| 5 | G | one little |\n| 6 | Em | lamp till you |\n| 7 | Am, D | find your way |\n| 8 | G | in. |\n\nDotted quarters give the line its slow sway. Ties hold \"thin\" in bar 4, \"lamp\" in bar 6 and the final \"in\" in bar 8.\n\n```alphatex\n\\title \"Lamp in the Snow\"\n\\tempo 72\n\\track \"Voice\"\n\\staff {score}\n\\tuning piano\n\\instrument acousticgrandpiano\n\\ks G\n\\ts 6 8\nD4.4{d ch \"G\" lyrics \"Snow\"} G4.4{lyrics \"on\"} A4.8{lyrics \"the\"} |\nB4.4{d ch \"Em\" lyrics \"or-\"} G4.4{lyrics \"chard\"} E4.8{lyrics \"and\"} |\nC5.4{d ch \"C\" lyrics \"day\"} B4.4{lyrics \"wear-\"} A4.8{lyrics \"ing\"} |\nA4.4{d ch \"D\" lyrics \"thin,\"} A4{t}.8 r.4 |\nD5.4{d ch \"G\" lyrics \"one\"} B4.4{lyrics \"lit-\"} C5.8{lyrics \"tle\"} |\nB4.4{d ch \"Em\" lyrics \"lamp\"} B4{t}.8 G4.8{lyrics \"till\"} A4.8{lyrics \"you\"} |\nC5.4{ch \"Am\" lyrics \"find\"} B4.8{lyrics \"your\"} A4.4{d ch \"D\" lyrics \"way\"} |\nG4.4{d ch \"G\" lyrics \"in.\"} G4{t}.4 r.8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 34.362,
+      "costUsd": 0.049095999999999994,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 713,
+        "cacheRead": 0,
+        "output": 4624
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

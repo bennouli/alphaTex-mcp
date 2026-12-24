@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:30:34.888Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar jazz waltz at 150 bpm with swung eighths. The ride, snare and feet do the following:\n\n- **Ride:** the basic pattern is \"1, 2-and, 3\", with small variations to make room for the snare.\n- **Feet:** a soft kick on 1 and the hi-hat pedal on 2 in every bar, both marked *p*.\n- **Snare:** bar 1 has none, so the groove can settle. After that, the placement changes each bar:\n\n| Bar | Snare comment |\n|---|---|\n| 2 | ghost on the \"and\" of 2 |\n| 3 | ghost on the \"and\" of 1 |\n| 4 | full hit on the \"and\" of 3, leading into bar 5 |\n| 5 | ghost on 2, with the hi-hat |\n| 6 | full hit on the \"and\" of 1, ghost on the \"and\" of 3 |\n| 7 | full hit on the \"and\" of 2, ghost on 3 |\n| 8 | short fill: two ghosts into an accent on the \"and\" of 3 |\n\nKeep the ghost notes well under the ride and feather the kick so that it's felt more than heard. Bar 8 leads back to bar 1 if you want to loop it. I haven't rendered or played the score back here.\n\n```alphatex\n\\title \"Jazz Waltz Groove\"\n\\tempo 150\n\\track \"Drums\"\n\\staff {score}\n\\instrument percussion\n\\clef neutral\n\\voice\n\\ts 3 4\n\\tf t8\n51.4{dy mf} 51.8 51.8 51.4 |\n51.4 51.8 (51 38{g}).8 51.4 |\n51.8 (38{g}).8 51.8 51.8 51.4 |\n51.4 51.8 51.8 51.8 38.8 |\n51.4 (51 38{g}).8 51.8 51.4 |\n51.8 38.8 51.8 51.8 51.8 (38{g}).8 |\n51.4 51.8 (51 38).8 (51 38{g}).4 |\n51.4 51.8 (38{g}).8 (38{g}).8 (38{ac}).8\n\\voice\n36.4{dy p} 44.4 r.4 |\n36.4 44.4 r.4 |\n36.4 44.4 r.4 |\n36.4 44.4 r.4 |\n36.4 44.4 r.4 |\n36.4 44.4 r.4 |\n36.4 44.4 r.4 |\n36.4 44.4 r.4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 20.962,
+      "costUsd": 0.054504000000000004,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 707,
+        "cacheRead": 0,
+        "output": 2442
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

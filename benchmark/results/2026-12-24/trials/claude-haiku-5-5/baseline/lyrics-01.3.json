@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:16:44.487Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Slow Little Snail**\n\nSlow little snail,\ncreeping so slow,\nleaving a silver trail,\ncarry your home.\n\n```alphatex\n\\title \"Slow Little Snail\"\n\\tempo 100\n\\ts 3 4\n\\track \"Voice\"\n.\n:4 2.1 {txt \"Slow\"} 2.5 {txt \"lit\"} 2.8 {txt \"tle\"} |\n:2. 1.8 {txt \"snail\"} |\n:4 2.8 {txt \"creep\"} 2.6 {txt \"ing\"} 2.5 {txt \"so\"} |\n:2. 2.3 {txt \"slow\"} |\n:4 2.5 {txt \"leav\"} 2.6 {txt \"ing\"} 2.8 {txt \"a\"} |\n:4 2.10 {txt \"sil\"} 2.8 {txt \"ver\"} 2.6 {txt \"trail\"} |\n:4 2.8 {txt \"car\"} 2.6 {txt \"ry\"} 2.5 {txt \"your\"} |\n:2. 2.1 {txt \"home\"}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 30.18,
+      "costUsd": 0.0034844000000000003,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 701,
+        "cacheRead": 0,
+        "output": 6688
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

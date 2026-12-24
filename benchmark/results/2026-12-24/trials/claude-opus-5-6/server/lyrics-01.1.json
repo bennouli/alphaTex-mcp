@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-opus-5-6",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:28:47.963Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is \"The Little Snail\", a gentle waltz for one voice in C major, 8 bars in 3/4:\n\n> Slowly, so slowly, a snail wanders by,\n> carries her house on her back, snug and dry.\n\nThe range is small, from middle C up to A, so it suits young voices. Both lines begin with the same tune. The first pauses on D, like a question, and the second comes home to C. Each line ends with a rest for a breath. The score passed the notation check, and in the rendered sheet every note has its own syllable.\n\n```alphatex\n\\title (\"The Little Snail\")\n\\tempo (112)\n\\track (\"Voice\") { instrument choiraahs }\n\\staff {score}\n\\lyrics (\"Slow- ly, so slow- ly, a snail wan- ders by, car- ries her house on her back, snug and dry.\")\n\\clef (G2) \\ks (C) \\ts (3 4)\nC4.4 E4.4 G4.4 | A4.4 A4.4 F4.4 | G4.4 E4.4 C4.4 | D4.2 r.4 |\nC4.4 E4.4 G4.4 | A4.4 A4.4 F4.4 | G4.4 E4.4 D4.4 | C4.2 r.4 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 15.811,
+      "costUsd": 0.156335,
+      "tokens": {
+        "input": 6,
+        "cacheWrite": 14791,
+        "cacheRead": 18015,
+        "output": 1719
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

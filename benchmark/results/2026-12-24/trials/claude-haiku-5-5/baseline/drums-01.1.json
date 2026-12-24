@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:11:58.369Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This 8-bar straight rock beat uses kick on beats 1 and 3, snare on 2 and 4, and eighth-note closed hi-hats throughout. Bar 4 has a short tom fill that starts on the and of beat 3 and runs in sixteenths through beat 4. Bar 8 has a bigger fill that starts on beat 3 and runs in sixteenths through beat 4. Crashes sound on beat 1 of bars 1 and 5.\n\nDrum mapping (General MIDI): kick 36, snare 38, closed hi-hat 42, crash 49, high tom 50, hi-mid tom 48, low-mid tom 45, floor tom 41.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 100\n\\track \"Drums\"\n\\instrument percussion\n\\ts 4 4\n\\staff {score}\n(49.1 36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 |\n(36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 |\n(36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 |\n(36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 (50.1):8 (38.1):16 (50.1):16 (48.1):16 (45.1):16 |\n(49.1 36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 |\n(36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 |\n(36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 |\n(36.1 42.1):8 42.1:8 (38.1 42.1):8 42.1:8 (36.1 50.1):16 (50.1):16 (48.1):16 (48.1):16 (45.1):16 (45.1):16 (41.1):16 (38.1):16\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 19.235,
+      "costUsd": 0.0024671,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 742,
+        "cacheRead": 0,
+        "output": 4637
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

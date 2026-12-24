@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:20:08.599Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**\"Low the Lamp\"** is a quiet song about waiting up for someone on a snowy night. It is in G major, 6/8, at a slow dotted-quarter pulse of about 50 (written as 75 quarter notes per minute).\n\n> Low the lamp and long the night,\n> snow is falling on the lane;\n> still I keep your chair and wait\n> till you're home with me again.\n\n| Bars | Chords | Shape of the line |\n|---|---|---|\n| 1–2 | G, C | A gentle fall that settles on a dotted quarter at \"night\" |\n| 3–4 | Em, D | A rise, then a pause on the D chord |\n| 5–6 | C, G | The high point, E5, on \"keep\" |\n| 7–8 | Am, D, G | A stepwise descent home to G |\n\nThe ties are on \"lane,\" \"wait\" and the last syllable of \"again.\" Each of these words arrives an eighth early and holds through the second half of the bar. The melody spans F♯4 to E5.\n\n```alphatex\n\\title \"Low the Lamp\"\n\\tempo 75\n.\n\\track \"Voice\"\n\\staff {score}\n\\tuning piano\n\\ts 6 8\n\\ks G\n\nB4.4{ch \"G\" lyrics \"Low\"} A4.8{lyrics \"the\"} G4.4{lyrics \"lamp\"} A4.8{lyrics \"and\"} |\nC5.4{ch \"C\" lyrics \"long\"} B4.8{lyrics \"the\"} G4.4{d lyrics \"night,\"} |\nB4.4{ch \"Em\" lyrics \"snow\"} C5.8{lyrics \"is\"} D5.4{lyrics \"fall-\"} C5.8{lyrics \"ing\"} |\nA4.8{ch \"D\" lyrics \"on\"} B4.8{lyrics \"the\"} A4.8{lyrics \"lane;\"} A4{t}.4{d} |\nC5.4{ch \"C\" lyrics \"still\"} D5.8{lyrics \"I\"} E5.4{lyrics \"keep\"} D5.8{lyrics \"your\"} |\nB4.8{ch \"G\" lyrics \"chair\"} C5.8{lyrics \"and\"} D5.8{lyrics \"wait\"} D5{t}.4{d} |\nC5.4{ch \"Am\" lyrics \"till\"} B4.8{lyrics \"you're\"} A4.4{ch \"D\" lyrics \"home\"} F#4.8{lyrics \"with\"} |\nB4.8{ch \"G\" lyrics \"me\"} A4.8{lyrics \"a-\"} G4.8{lyrics \"gain.\"} G4{t}.4{d} |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 45.873,
+      "costUsd": 0.061036,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 713,
+        "cacheRead": 0,
+        "output": 5818
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

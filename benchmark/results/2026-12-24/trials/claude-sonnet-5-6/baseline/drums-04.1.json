@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:14:01.442Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar funk groove at 100 BPM. The hands are in voice 1 (stems up) and the kick is in voice 2 (stems down).\n\n- **Hands:** The hi-hat runs in straight sixteenths, with accented snare backbeats on 2 and 4 and soft ghost notes between them.\n- **Open hi-hat:** It opens on the \"&\" of 4 in bars 2, 4, 6 and 7, and also on the \"&\" of 2 in bar 4. Each opening closes on the next sixteenth.\n- **Kick:** Two syncopated patterns alternate, with a variation in bar 4.\n- **Fill:** Bar 8 keeps the groove for two beats, then moves from the snare down the toms.\n\n```alphatex\n\\title \"Sixteenth Street Funk\"\n\\tempo 100\n.\n\\track \"Drum Kit\" \"Drs.\"\n\\instrument percussion\n\\staff {score}\n\\clef neutral\n\\articulation KK 36\n\\articulation SN 38\n\\articulation HC 42\n\\articulation HO 46\n\\articulation T1 48\n\\articulation T2 45\n\\articulation FT 43\n\n// Voice 1: hands (hi-hat, snare, toms)\n\\voice\n// Bar 1\n:16 HC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) HC (HC SN{g}) HC HC (HC SN{ac}) HC HC (HC SN{g}) |\n// Bar 2\nHC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) HC (HC SN{g}) HC HC (HC SN{ac}) HC HO HC |\n// Bar 3\nHC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) HC (HC SN{g}) HC HC (HC SN{ac}) HC HC (HC SN{g}) |\n// Bar 4\nHC HC HC HC (HC SN{ac}) HC HO HC HC (HC SN{g}) HC HC (HC SN{ac}) HC HO HC |\n// Bar 5\nHC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) HC (HC SN{g}) HC HC (HC SN{ac}) HC HC (HC SN{g}) |\n// Bar 6\nHC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) HC (HC SN{g}) HC HC (HC SN{ac}) HC HO HC |\n// Bar 7\nHC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) HC (HC SN{g}) HC (HC SN{g}) (HC SN{ac}) HC HO HC |\n// Bar 8 (fill on beats 3 and 4)\nHC HC HC HC (HC SN{ac}) HC HC (HC SN{g}) SN{ac} SN{g} SN T1 T1{ac} T2 FT FT{ac} |\n\n// Voice 2: feet (kick)\n\\voice\n// Bar 1\nKK.8 KK.8 r.4 r.8 KK.8 r.16 KK.16 r.8 |\n// Bar 2\nKK.8{d} KK.16 r.4 r.8 KK.16 KK.16 r.4 |\n// Bar 3\nKK.8 KK.8 r.4 r.8 KK.8 r.16 KK.16 r.8 |\n// Bar 4\nKK.8 KK.8 r.8{d} KK.16 r.8 KK.8 r.4 |\n// Bar 5\nKK.8 KK.8 r.4 r.8 KK.8 r.16 KK.16 r.8 |\n// Bar 6\nKK.8{d} KK.16 r.4 r.8 KK.16 KK.16 r.4 |\n// Bar 7\nKK.8 KK.8 r.4 r.8 KK.8 r.16 KK.16 r.8 |\n// Bar 8\nKK.8{d} KK.16 r.4 KK.8 r.8 r.8 KK.8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 22.673,
+      "costUsd": 0.03895799999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 726,
+        "cacheRead": 0,
+        "output": 3605
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

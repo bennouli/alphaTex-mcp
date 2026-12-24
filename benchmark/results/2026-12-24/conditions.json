@@ -1,0 +1,7 @@
+{
+  "server": "cd44cef99ab0b9fc",
+  "alphaTab": "1.9.0",
+  "systemPrompt": "End your answer with the complete final score in alphaTex, the text notation of alphaTab, in one fenced code block.",
+  "maxTurns": 12,
+  "prompts": "191a0acc2e271b4a"
+}

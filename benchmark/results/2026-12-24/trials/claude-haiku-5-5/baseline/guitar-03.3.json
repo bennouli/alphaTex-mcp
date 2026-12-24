@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:52:02.095Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Eight bars in 3/4 in C major. The bass is a dotted half note on beat 1, let ring across the bar. The melody is six eighth notes per bar on voice 2, mostly on the top three strings.\n\n```alphatex\n\\title \"Quiet Hour\"\n\\subtitle \"Fingerpicking Study in C\"\n\\tempo 84\n\\ts 3 4\n\\track \"Guitar\"\n\\staff {tabs}\n.\n3.5:2. {lr} \\voice 2 3.1:8 0.1:8 5.1:8 3.1:8 1.2:8 0.1:8 |\n3.6:2. {lr} \\voice 2 0.1:8 3.1:8 5.1:8 7.1:8 5.1:8 3.1:8 |\n3.5:2. {lr} \\voice 2 8.1:8 7.1:8 5.1:8 3.1:8 1.2:8 0.1:8 |\n0.5:2. {lr} \\voice 2 5.1:8 3.1:8 0.2:8 0.1:8 3.1:8 5.1:8 |\n1.6:2. {lr} \\voice 2 1.1:8 3.1:8 5.1:8 8.1:8 5.1:8 3.1:8 |\n3.6:2. {lr} \\voice 2 3.1:8 5.1:8 3.1:8 0.2:8 0.1:8 3.1:8 |\n3.6:2. {lr} \\voice 2 5.1:8 3.1:8 1.2:8 0.2:8 3.1:8 0.1:8 |\n3.5:2. {lr} \\voice 2 1.2:8 0.1:8 3.1:8 5.1:8 3.1:8 8.1:8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.951,
+      "costUsd": 0.0026968,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 728,
+        "cacheRead": 0,
+        "output": 5102
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

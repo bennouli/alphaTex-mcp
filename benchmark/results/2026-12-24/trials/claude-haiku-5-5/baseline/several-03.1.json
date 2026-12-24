@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:23:42.160Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Twin Lead in E Minor**, 4 bars, 4/4. Guitar 1 leads in the upper register (E, G, A, B, D). Guitar 2 doubles it a diatonic third lower. Bar 3 is a bar of eighth-note triplets, and the line ends with a full-step bend on the final E.\n\n```alphatex\n\\title \"Twin Lead in E Minor\"\n\\ts 4 4\n\\tempo 110\n.\n\\track \"Lead Guitar 1\"\n\\staff {tabs}\n\\tuning e4 b3 g3 d3 a2 e2\n:4 12.1 15.1 17.1 15.1 |\n17.1 15.1 12.1 10.1 |\n:8{tu 3} 12.1 15.1 17.1 15.1 12.1 10.1 8.1 10.1 12.1 15.1 12.1 10.1 |\n:4 15.1 12.1 12.2 :2 12.1{b (0 4) (6 4) (12 0)} |\n\\track \"Lead Guitar 2\"\n\\staff {tabs}\n\\tuning e4 b3 g3 d3 a2 e2\n:4 8.1 12.1 14.1 12.1 |\n14.1 12.1 8.1 12.2 |\n:8{tu 3} 8.1 12.1 14.1 12.1 8.1 12.2 10.2 12.2 8.1 12.1 8.1 12.2 |\n:4 12.1 8.1 8.2 :2 8.1 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 49.203,
+      "costUsd": 0.0057193999999999995,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 726,
+        "cacheRead": 0,
+        "output": 11148
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

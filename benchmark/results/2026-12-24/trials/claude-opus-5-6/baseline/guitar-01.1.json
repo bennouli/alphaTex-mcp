@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-01",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:01:44.842Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a 4-bar riff in E minor for standard tuning at 140 BPM. The open low E chugs are palm-muted, and the accented fretted notes ring open.\n\n- **Bars 1-3:** Each has a 3-to-5 hammer-on (G to A) on the low E string. Bar 2 adds a chromatic Bb and bar 3 an F for a darker sound.\n- **Bar 4:** The hammer-on comes earlier, then a D5 power chord slides up two frets into the final E5.\n\nUse downstrokes on the chugs, and keep your palm close to the bridge so they stay tight. For the slide, pick only the D5 and hold pressure as you move to the E5.\n\n```alphatex\n\\title \"Heavy Riff in E Minor\"\n\\tempo 140\n.\n\\track \"Distorted Guitar\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 30\n\\ts 4 4\n\\ks eminor\n:8 0.6{pm} 0.6{pm} 0.6{pm} 3.6{h} 5.6 0.6{pm} 0.6{pm} 3.6 |\n0.6{pm} 0.6{pm} 0.6{pm} 3.6{h} 5.6 0.6{pm} 6.6 5.6 |\n0.6{pm} 0.6{pm} 0.6{pm} 3.6{h} 5.6 0.6{pm} 1.6 0.6{pm} |\n0.6{pm} 0.6{pm} 3.6{h} 5.6 0.6{pm} (5.5{sl} 7.4{sl}) (7.5 9.4).4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 13.932,
+      "costUsd": 0.036907999999999996,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 705,
+        "cacheRead": 0,
+        "output": 1563
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:30:16.678Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Gold Light** (slow ballad, G major, 6/8, 8 bars)\n\n| Bar | Chord | Lyric |\n|---|---|---|\n| 1 | G | Gold light |\n| 2 | Em | falls soft |\n| 3 | C | on the wa- |\n| 4 | D | ter shine- |\n| 5 | Em | -stars |\n| 6 | C | come to me |\n| 7 | D | here I rest |\n| 8 | G | home- |\n\n```alphatex\n\\title \"Gold Light\"\n\\subtitle \"Slow ballad\"\n\\tempo 60\n\\track \"Voice\"\n\\ts 6 8\n\\ks G\n.\n:4.{ch \"G\"} 3.1{lyrics \"Gold\"} :4. 7.1{lyrics \"light\"} |\n:4.{ch \"Em\"} 12.1{lyrics \"falls\"} :4. 10.1{lyrics \"soft\"} |\n:4{ch \"C\"} 8.1{lyrics \"on\"} :8 7.1{lyrics \"the\"} :4. 5.1{lyrics \"wa-\"} |\n:4.{ch \"D\"} 14.1{lyrics \"ter\"} :4. 10.1{tie}{lyrics \"shine\"} |\n:4.{ch \"Em\"} 10.1{lyrics \"-\"} :4. 7.1{lyrics \"stars\"} |\n:4.{ch \"C\"} 8.1{lyrics \"come\"} :4 5.1{lyrics \"to\"} :8 3.1{lyrics \"me\"} |\n:4{ch \"D\"} 14.1{lyrics \"here\"} :8 12.1{lyrics \"I\"} :4. 10.1{lyrics \"rest\"} |\n:4.{ch \"G\"} 3.1{tie}{lyrics \"home\"} :4. 3.1{lyrics \"-\"} ||\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 45.707,
+      "costUsd": 0.005304,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 734,
+        "cacheRead": 0,
+        "output": 10314
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:26:25.079Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Funk in E\n\nTempo is about 100 BPM. Each two characters is one sixteenth note.\n\n```\n     1 e & a 2 e & a 3 e & a 4 e & a   1 e & a 2 e & a 3 e & a 4 e & a\nG  |--------------------------------|--------------0---2-x-----------|\nD  |----------2---x-------------2-x-|----------2-------------2-0-----|\nA  |------------------------5-------|--------x---------------------2-|\nE  |0---x-0-----------0-3-4---------|0-----0-------------------------|\n\n     1 e & a 2 e & a 3 e & a 4 e & a   1 e & a 2 e & a 3 e & a 4 e & a\nG  |--------------------------------|----------0-x-2-----------------|\nD  |----------2-x-------------0-2---|------2-----------2-0-----------|\nA  |----------------0---1-2---------|------------------------x---7\\--|\nE  |0---x-0-------------------------|0-x-----------------------------|\n```\n\n`x` is a dead note and `7\\` is a slide down and off the note. In the ASCII tab, a dash can be a rest or a held note, so follow the alphaTex for exact rests.\n\n**Playing tips**\n- Cut each note short by lifting your fretting finger or touching the string, so the rests are clean.\n- Hit beat 1 of every bar hard, since that anchors the groove.\n- Keep your plucking hand moving in steady sixteenths, even through the rests.\n- The last note is an eighth, so let it ring briefly before sliding down.\n\n```alphatex\n\\title \"Funk in E\"\n\\tempo 100\n\\track \"Electric Bass\"\n\\staff {tabs}\n\\instrument 33\n\\tuning (G2 D2 A1 E1)\n.\n\\ts 4 4\n0.4.16 r.16 x.4.16 0.4.16 r.16 2.2.16 r.16 x.2.16 r.16 0.4.16 3.4.16 4.4.16 5.3.16 r.16 2.2.16 x.2.16 |\n0.4.16 r.16 r.16 0.4.16 x.3.16 2.2.16 r.16 0.1.16 r.16 2.1.16 x.1.16 r.16 2.2.16 0.2.16 r.16 2.3.16 |\n0.4.16 r.16 x.4.16 0.4.16 r.16 2.2.16 x.2.16 r.16 0.3.16 r.16 1.3.16 2.3.16 r.16 0.2.16 2.2.16 r.16 |\n0.4.16 x.4.16 r.16 2.2.16 r.16 0.1.16 x.1.16 2.1.16 r.16 2.2.16 0.2.16 r.16 x.3.16 r.16 7.3{sod}.8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 19.759,
+      "costUsd": 0.033242,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 697,
+        "cacheRead": 0,
+        "output": 3045
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

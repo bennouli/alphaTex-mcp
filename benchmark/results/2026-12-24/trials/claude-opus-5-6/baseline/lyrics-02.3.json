@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:18:42.575Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an original verse in D major at a gentle 92 bpm. The singer starts on the two-eighth-note pickup, and the guitar enters on the downbeat of bar 1.\n\n- **Form:** two four-bar phrases. The second phrase has its own two-eighth pickup at the end of bar 4.\n- **Chords, one per bar:** D, G, D, A, Bm, G, A7, D\n- **Vocal range:** C#4 to B4, with one syllable per note\n- **Guitar:** standard tuning, no capo. Steady eighth notes alternate the bass with the top three strings, and the last bar settles on a held D chord. Let the notes ring within each chord.\n\nLyrics:\n\n> When the mist lies on the river, and the heron leaves the shore,\n> I will walk the road you took last summer till I hear your song once more.\n\nI haven't rendered or played the score in alphaTab.\n\n```alphatex\n\\title \"The Heron Leaves the Shore\"\n\\subtitle \"Folk song in D major\"\n\\tempo 92\n.\n\\track \"Voice\" \"Vo.\"\n\\staff {score}\n\\tuning none\n\\instrument 53\n\\lyrics \"When the mist lies on the riv-er, and the her-on leaves the shore, I will walk the road you took last sum-mer till I hear your song once more.\"\n\\ac\n\\ts 4 4\n\\ks D\nD4.8 E4.8 |\nF#4.4{d} G4.8 A4.4 F#4.4 |\nB4.4 G4.4 r.4 G4.8 A4.8 |\nA4.4{d} F#4.8 D4.4 F#4.4 |\nE4.2 r.4 E4.8 F#4.8 |\nF#4.4{d} E4.8 D4.4 F#4.4 |\nG4.4 A4.4 B4.4 G4.4 |\nA4.4{d} G4.8 E4.4 C#4.4 |\nD4.4 E4.4 D4.2\n\n\\track \"Acoustic Guitar\" \"Gtr.\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 25\n\\chord \"D\" 2 3 2 0 x x\n\\chord \"G\" 3 0 0 0 2 3\n\\chord \"A\" 0 2 2 2 0 x\n\\chord \"Bm\" 2 3 4 4 2 x\n\\chord \"A7\" 0 2 0 2 0 x\n\\ks D\nr.4 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.1.8 0.5.8 2.3.8 3.2.8 2.3.8 |\n3.6.8{ch \"G\"} 0.3.8 0.2.8 3.1.8 0.4.8 0.3.8 0.2.8 0.3.8 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.1.8 0.5.8 2.3.8 3.2.8 2.3.8 |\n0.5.8{ch \"A\"} 2.3.8 2.2.8 0.1.8 2.4.8 2.3.8 2.2.8 2.3.8 |\n2.5.8{ch \"Bm\"} 4.3.8 3.2.8 2.1.8 4.4.8 4.3.8 3.2.8 4.3.8 |\n3.6.8{ch \"G\"} 0.3.8 0.2.8 3.1.8 0.4.8 0.3.8 0.2.8 0.3.8 |\n0.5.8{ch \"A7\"} 0.3.8 2.2.8 0.1.8 2.4.8 0.3.8 2.2.8 0.3.8 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.1.8 (0.4 2.3 3.2 2.1).2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 40.928,
+      "costUsd": 0.09984799999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 705,
+        "cacheRead": 0,
+        "output": 4710
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

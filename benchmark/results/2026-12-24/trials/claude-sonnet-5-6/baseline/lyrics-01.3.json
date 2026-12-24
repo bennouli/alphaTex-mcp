@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:17:15.049Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Little Snail** is a tiny question-and-answer song: someone asks the snail where it hides from the rain, and the snail answers.\n\n> Little snail, slow and small,\n> where do you hide when rain falls?\n> \"I don't need a house at all,\n> tucked inside my shell, that's all!\"\n\nThe tune stays between middle C and the A above it, so it is comfortable for young voices. It moves mostly by step and small skips. The question ends up in the air on G, and the answer comes home to C.\n\n```alphatex\n\\title \"Little Snail\"\n\\tempo 96\n.\n\\track \"Voice\"\n\\staff {score}\n\\tuning piano\n\\instrument \"Voice Oohs\"\n\\lyrics \"Lit-tle snail, slow and small, where do you hide when rain falls? \\\"I don't need a house at all, tucked in-side my shell, that's all!\\\"\"\n\\ks C\n\\ts 3 4\ng4.4 e4.4 e4.4 |\nf4.4 d4.4 d4.4 |\ne4.4 f4.8 g4.8 a4.4 |\ng4.4 a4.4 g4.4 |\ng4.4 e4.4 e4.8 e4.8 |\nf4.4 d4.4 d4.4 |\ng4.4 f4.8 e4.8 d4.4 |\ne4.4 d4.4 c4.4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 16.401,
+      "costUsd": 0.024058,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 681,
+        "cacheRead": 0,
+        "output": 2133
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

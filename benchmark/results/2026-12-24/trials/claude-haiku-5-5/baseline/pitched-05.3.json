@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:07:28.431Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar fanfare in B-flat major, 4/4, for solo trumpet. It opens with a dotted-eighth/sixteenth call, answers with a rest, uses triplet figures, and ends on a loud held high C.\n\n```alphatex\n\\title \"Fanfare in B-flat\"\n\\tempo 120\n\\track \"Trumpet\" \"Tpt.\"\n\\instrument trumpet\n\\ts 4 4\n\\ks Bb\n:4 6.1:8. 13.1:16 13.1:2 13.1:4 |\n18.1:8. 15.1:16 13.1:4 10.1:4 r:4 |\nr:4 \\tuplet 3 13.1:8 15.1:8 18.1:8 18.1:2 |\n20.1:4 18.1:8. 15.1:16 13.1:4 15.1:4 |\n6.1:8. 8.1:16 10.1:4 13.1:4 r:4 |\n\\tuplet 3 10.1:8 13.1:8 15.1:8 15.1:2 r:4 |\n18.1:4 20.1:8. 18.1:16 15.1:4 13.1:4 |\n20.1:1{dy ff} |.\n```\n\nThe notes use string 1 for the upper register and fret numbers for pitch. The triplet and key-signature commands are the parts most likely to need adjusting if your alphaTab version expects different syntax, so check those in the alphaTab playground.",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 28.329,
+      "costUsd": 0.0031956000000000003,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 727,
+        "cacheRead": 0,
+        "output": 6100
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

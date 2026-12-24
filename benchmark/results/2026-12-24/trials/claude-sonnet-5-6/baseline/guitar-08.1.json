@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:08:20.760Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Porch Swing Morning\n\nThis is a bright tune in G at 112 BPM, in open position throughout, so it sits comfortably under the fingers. It opens with a single quarter-note D, followed by 8 full bars.\n\n| Bars | Chords | What happens |\n|---|---|---|\n| 1–4 | G, G, C, D | The opening phrase, which ends unresolved on D |\n| 5–8 | G, C, D7, G | The answering phrase, which ends on a full G strum |\n\n**Playing tips**\n- **Bass notes:** Pick them together with the melody note and let them ring. A thumbpick, or a flatpick with your fingers (hybrid picking), works well.\n- **Dotted rhythms:** Give the dotted eighth and sixteenth pairs a bouncy, skipping feel.\n- **Hammer-ons and slides:** Pick only the first note. The fretting hand sounds the second.\n\nTo see and hear the tab, paste the code below into an alphaTab editor such as the alphaTex playground.\n\n```alphatex\n\\title \"Porch Swing Morning\"\n\\subtitle \"Cheerful country tune in G\"\n\\tempo 112\n.\n\\track \"Acoustic Guitar\"\n\\instrument 25\n\\staff {tabs}\n\\ts 4 4 \\ks G \\ac\n3.2.4 |\n// Bar 1\n(3.6 3.1).8{d ch \"G\"} 3.1.16 0.1{h}.8 2.1.8 (0.4 3.1).4 0.1.8{d} 3.2.16 |\n// Bar 2\n(3.6 0.3{h}).8{ch \"G\"} 2.3.8 0.2.8{d} 0.2.16 (0.4 3.2{sl}).8 5.2.8 3.1.4 |\n// Bar 3\n(3.5 0.1).4{d ch \"C\"} 3.1.8 (2.4 0.1).8{d} 3.2.16 0.2{h}.8 1.2.8 |\n// Bar 4\n(0.4 2.1).4{ch \"D\"} 3.1.8{d} 2.1.16 (0.5 3.2).4 0.2{h}.8 3.2.8 |\n// Bar 5\n(3.6 2.1{sl}).8{ch \"G\"} 3.1.8 3.1.8{d} 3.1.16 (0.4 5.1).8{d} 3.1.16 0.1.8 3.2.8 |\n// Bar 6\n(3.5 0.1{h}).8{ch \"C\"} 3.1.8 0.1.4 (2.4 1.2).8{d} 0.1.16 1.2{sl}.8 3.2.8 |\n// Bar 7\n(0.4 2.1).8{d ch \"D7\"} 2.1.16 3.1.8 2.1.8 (0.5 1.2).4 0.3{h}.8 2.3.8 |\n// Bar 8\n(3.6 2.3{sl}).8{ch \"G\"} 4.3.8 0.3.4 (3.6 2.5 0.4 0.3 0.2 3.1).2{bd 60}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 25.823,
+      "costUsd": 0.040886,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 713,
+        "cacheRead": 0,
+        "output": 3803
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:57:12.029Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a bright boom-chick country tune in G, at 120 bpm in standard tuning. Bass notes alternate with small strummed chords, and the melody fills beats 3 and 4 of most bars.\n\n- **Chords:** G | G | C | G | G | C | D | G, one per full bar, after the pickup\n- **Hammer-ons:** the pickup and bars 2, 3, 7 and 8\n- **Slides:** bars 4, 5 and 8\n- **Dotted rhythms:** dotted eighth plus sixteenth in bars 1, 2, 5 and 6\n\nPick the bass notes firmly with the thumb or a flatpick, and keep the chord strums light and short. I haven't played it back in alphaTab.\n\n```alphatex\n\\title \"Front Porch Morning\"\n\\tempo 120\n\\track \"Acoustic Guitar\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 25\n.\n\\ts 4 4 \\ks G \\ac\n0.4{h}.8 2.4.8 |\n3.6.4{ch \"G\"} (0.3 0.2 3.1).4 0.3.8{d} 2.3.16 0.2.4 |\n0.4{h}.8 2.4.8 (0.3 0.2 3.1).4 0.2.8{d} 2.3.16 0.3.4 |\n3.5.4{ch \"C\"} (0.3 1.2 0.1).4 0.2{h}.8 1.2.8 0.1.4 |\n3.6.4{ch \"G\"} (0.3 0.2 3.1).4 2.3{sl}.8 4.3.8 0.2.4 |\n3.6.4 (0.3 0.2 3.1).4 1.2{sl}.8 3.2.8 0.1.8{d} 3.2.16 |\n3.5.4{ch \"C\"} (0.3 1.2 0.1).4 0.1.8{d} 1.2.16 2.3.4 |\n0.4.4{ch \"D\"} (2.3 3.2 2.1).4 0.3{h}.8 2.3.8 0.2{h}.8 1.2.8 |\n0.4{h}.8{ch \"G\"} 2.4.8 2.3{sl}.8 4.3.8 (3.6 2.5 0.4 0.3 0.2 3.1).2 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 19.845,
+      "costUsd": 0.0499,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 709,
+        "cacheRead": 0,
+        "output": 2211
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

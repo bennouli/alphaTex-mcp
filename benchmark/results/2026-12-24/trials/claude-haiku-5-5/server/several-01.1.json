@@ -1,0 +1,53 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:21:05.728Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The score is valid and renders as 8 bars of 4/4 at 120 BPM in A minor, with distorted guitar and bass in tab and drums in notation.\n\n- **Guitar:** a low-E and A-string riff with two bends: a full-tone bend on the G in bar 3 and a half-step bend in bar 5. Bar 6 is a power-chord figure, and bar 8 ends on an A5 chord.\n- **Bass:** follows the riff an octave lower, with the same rhythm and matching notes on the bass strings.\n- **Drums:** eighth-note hi-hat with kick and snare alternating, and a crash with a final kick and snare on bar 8.\n\n```alphatex\n\\title (\"Am Riff\")\n\\tempo (120)\n\\track (\"Distortion Guitar\") { instrument distortionguitar }\n\\staff {tabs}\n:8 0.6 0.6 3.6 0.6 0.6 3.6 5.6 3.6 |\n:8 0.6 0.6 3.6 0.6 0.6 3.6 2.5 0.5 |\n5.4{b (0 4)}.4 5.4.4 3.4.4 2.4.4 |\n0.6.4 r.4 3.6.8 0.6.8 3.6.8 0.6.8 |\n:8 5.5 5.5 7.5 5.5 8.5{b (0 2)} 7.5 5.5 3.5 |\n(5.6 7.5).2 r.4 (3.6 5.5).4 |\n:8 5.5 5.5 7.5 5.5 3.5 5.5 3.5 2.5 |\n(5.6 7.5).1 |\n\\track (\"Bass\") { instrument electricbassfinger }\n\\staff {tabs}\n:8 0.4 0.4 3.4 0.4 0.4 3.4 5.4 3.4 |\n:8 0.4 0.4 3.4 0.4 0.4 3.4 2.3 0.3 |\n5.2.4 5.2.4 3.2.4 2.2.4 |\n0.4.4 r.4 3.4.8 0.4.8 3.4.8 0.4.8 |\n:8 5.3 5.3 7.3 5.3 8.3 7.3 5.3 3.3 |\n(5.4 7.3).2 r.4 (3.4 5.3).4 |\n:8 5.3 5.3 7.3 5.3 3.3 5.3 3.3 2.3 |\n(5.4 7.3).1 |\n\\track (\"Drums\") { instrument percussion }\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:4 (36 49) 38 r.2 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 4,
+      "seconds": 51.614,
+      "costUsd": 0.010374599999999998,
+      "tokens": {
+        "input": 8,
+        "cacheWrite": 19252,
+        "cacheRead": 29940,
+        "output": 12448
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

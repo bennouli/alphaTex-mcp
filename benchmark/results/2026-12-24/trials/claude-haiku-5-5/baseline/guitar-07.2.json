@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-07",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:24:10.436Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a 4-bar E-minor shred lick: sixteenths throughout, a 16th-note quintuplet on beat 3 of each bar, hammer-ons and pull-offs, a slide from bar 1 into bar 2, and a bent half note to finish.\n\n```\n\\title \"Shred Lick\"\n\\tempo 180\n\\track \"Distorted Guitar\"\n\\ts 4 4\n\\staff {tabs}\n(12.6.16 14.6.16 15.6.16 14.6.16) (12.6.16{h} 13.6.16 15.6.16 13.6.16{p}) (17.5.16 15.5.16 14.5.16 15.5.16 17.5.16) (12.6.16 14.6.16 15.6.16 17.6.16{sl}) |\n(19.6.16 17.6.16 15.6.16 17.6.16) (14.5.16 15.5.16 17.5.16 15.5.16) (14.5.16 12.5.16 14.5.16 15.5.16 17.5.16) (19.5.16 17.5.16 15.5.16 14.5.16) |\n(12.6.16 14.6.16 12.6.16 15.6.16) (14.5.16 12.5.16 9.5.16 12.5.16) (14.5.16 15.5.16 17.5.16 15.5.16 14.5.16) (12.5.16{h} 14.5.16 12.5.16{p} 9.5.16) |\n(12.6.16 14.6.16 15.6.16 14.6.16) (17.6.16 15.6.16 14.6.16 15.6.16 12.6.16) 12.6.2{b (0 4)} |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 27.032,
+      "costUsd": 0.0031322,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 750,
+        "cacheRead": 0,
+        "output": 5964
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

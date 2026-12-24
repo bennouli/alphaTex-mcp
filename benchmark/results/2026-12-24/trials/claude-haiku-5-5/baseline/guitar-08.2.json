@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:24:59.018Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an upbeat G-major tune with a quarter-note pickup, eight full bars, hammer-ons in bars 1, 4, and 7, slides in bars 2 and 3, and dotted rhythms throughout. It's written for standard tuning at 118 BPM.\n\n```alphatex\n\\title \"Sunny Porch Stomp\"\n\\subtitle \"Cheerful Country Tune in G\"\n\\tempo 118\n\\track \"Acoustic Guitar\"\n\\instrument acousticguitarsteel\n\\staff {tabs}\n\\tuning standard\n\\ts 4 4\n3.2:4 | 3.2:8 5.2:8{h} 7.2:4 8.2:4. 7.2:8 | 5.2:4 7.2:8{sl} 10.2:8 8.2:4 7.2:4 | 5.1:8{sl} 7.1:4. 8.1:8 7.1:8 5.1:4 | 3.2:8 5.2:8{h} 7.2:4 5.2:8 3.2:8 0.2:4 | 10.1:4. 8.1:8 7.1:4 5.1:8 7.1:8 | 12.1:4 10.1:8 8.1:8 7.1:4 3.1:4 | 3.1:8 5.1:8{h} 7.1:8 8.1:8 10.1:4. 8.1:8 | 7.1:8 5.1:8 3.1:8 0.2:8 0.3:2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 39.728,
+      "costUsd": 0.0046628,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 733,
+        "cacheRead": 0,
+        "output": 9032
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

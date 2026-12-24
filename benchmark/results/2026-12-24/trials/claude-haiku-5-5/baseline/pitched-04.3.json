@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-04",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:06:34.265Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar solo flute sketch in D major, 4/4, around ♩=132. Bars 1, 2, 3, 5, and 7 use eighth-note triplets, bars 1 to 6 use sixteenth-note runs, several notes are staccato, and bar 8 is a whole-note trill on D6.\n\n```alphatex\n\\title \"Light Dance in D\"\n\\tempo 132\n\\track \"Flute\"\n\\tuning flute\n\\staff {score}\n\\ts 4 4\n\\tuplet 3 9.1.8 6.1.8 2.1.8 4.1.16 6.1.16 7.1.16 9.1.16 14.1.4{st} 9.1.4 |\n\\tuplet 3 9.1.8 11.1.8 14.1.8 16.1.16 14.1.16 11.1.16 9.1.16 7.1.4{st} 6.1.4 |\n\\tuplet 3 14.1.8 11.1.8 9.1.8 6.1.16 7.1.16 9.1.16 11.1.16 13.1.4 14.1.4 |\n18.1.16 16.1.16 14.1.16 13.1.16 11.1.16 9.1.16 7.1.16 6.1.16 4.1.4{st} 2.1.4 |\n\\tuplet 3 2.1.8 6.1.8 9.1.8 \\tuplet 3 11.1.8 9.1.8 6.1.8 7.1.4{st} 9.1.4 |\n9.1.16 11.1.16 13.1.16 14.1.16 16.1.16 14.1.16 13.1.16 11.1.16 14.1.2 |\n\\tuplet 3 13.1.8 11.1.8 9.1.8 \\tuplet 3 6.1.8 9.1.8 11.1.8 14.1.4{st} 16.1.4 |\n14.1.1{tr}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 26.868,
+      "costUsd": 0.0032632000000000004,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 725,
+        "cacheRead": 0,
+        "output": 6236
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

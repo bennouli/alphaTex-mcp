@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:40:52.415Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a 4-bar twin lead in E minor (4/4, 120 BPM). Guitar 2 follows Guitar 1 a diatonic third lower, bar 3 is a bar of eighth-note triplets, and the final note bends up a full step.\n\n```alphatex\n\\title \"Twin Lead in E Minor\"\n\\tempo 120\n\\ts 4 4\n\\track \"Lead Guitar 1\"\n\\staff {tabs}\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:4 1.12 1.10 1.7 1.5 | :4 1.7 1.8 1.10 1.12 | {tu 3} :8 1.12 {tu 3} 1.10 {tu 3} 1.7 {tu 3} 1.5 {tu 3} 1.3 {tu 3} 1.2 {tu 3} 1.0 {tu 3} 2.3 {tu 3} 2.0 {tu 3} 2.3 {tu 3} 2.5 {tu 3} 2.8 | :4 1.3 1.7 :2 1.12{b (0 4)}\n\\track \"Lead Guitar 2\"\n\\staff {tabs}\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:4 2.13 2.12 2.8 2.7 | :4 2.8 2.10 2.12 2.13 | {tu 3} :8 2.13 {tu 3} 2.12 {tu 3} 2.8 {tu 3} 2.7 {tu 3} 2.5 {tu 3} 2.3 {tu 3} 2.1 {tu 3} 2.0 {tu 3} 3.0 {tu 3} 2.0 {tu 3} 2.1 {tu 3} 2.5 | :4 2.5 2.8 :2 2.13\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 48.212,
+      "costUsd": 0.0058089,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 726,
+        "cacheRead": 0,
+        "output": 11327
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

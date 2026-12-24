@@ -1,0 +1,52 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:12:17.957Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is your 8-bar rock beat at 110 BPM. It passes validation with no errors or warnings.\n\n- **Groove:** closed hi-hat in eighths, snare on 2 and 4, and kick on 1, 3 and the \"and\" of 3.\n- **Crashes:** beat 1 of bars 1 and 5, in place of the hi-hat on that hit.\n- **Bar 4 fill:** two beats of sixteenths on beats 3 and 4, moving from the snare down to the toms.\n- **Bar 8 fill:** the whole bar. Sixteenths step down from the snare through the toms with accented kicks, then two accented kick-and-snare eighths finish it.\n\nI chose the tempo, since you didn't give one.\n\n```alphatex\n\\title (\"Straight Rock Beat\")\n\\tempo (110)\n\\track (\"Drums\") { instrument percussion }\n\\clef (neutral)\n// Bar 1: crash on beat 1\n:8 (36 49) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 4: two-beat fill\n:8 (36 42) 42 (38 42) 42 :16 (36 38) 38 38 38 (36 48) 48 45 45 |\n// Bar 5: crash on beat 1\n:8 (36 49) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 8: full-bar fill\n:16 (36 38{ac}) 38 38 38 (36 48{ac}) 48 47 47 (36 45{ac}) 45 43 43 :8 (36 38{ac}) (36 38{ac}) |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 4,
+      "seconds": 13.815,
+      "costUsd": 0.0646756,
+      "tokens": {
+        "input": 8,
+        "cacheWrite": 10749,
+        "cacheRead": 22036,
+        "output": 1946
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

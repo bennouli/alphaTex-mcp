@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:13:11.626Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "## Jazz Waltz Groove (8 bars, 3/4)\n\n- **Ride:** quarter notes on every beat, with the bell (53) on the final downbeat.\n- **Hi-hat:** foot (44) on beat 2 every bar.\n- **Kick:** light (36) on beat 1.\n- **Snare (38) by bar:**\n  1. none\n  2. \"and\" of 3\n  3. beat 2\n  4. beat 3\n  5. none\n  6. \"and\" of 3 with ride on 3\n  7. \"and\" of 2\n  8. none, bell ending\n\n```alphatex\n\\title \"Jazz Waltz Groove\"\n\\tempo 144\n\\track \"Drum Kit\" \"DK\"\n\\ts 3 4\n\\staff\n:4 (51.1 36.1) (51.1 44.1) 51.1 |\n:4 (51.1 36.1) (51.1 44.1) :8 (51.1 38.1) :8 38.1 |\n:4 (51.1 36.1) (51.1 38.1 44.1) 51.1 |\n:4 (51.1 36.1) (51.1 44.1) (51.1 38.1) |\n:4 (51.1 36.1) (51.1 44.1) 51.1 |\n:4 (51.1 36.1) (51.1 38.1 44.1) :8 (51.1 38.1) :8 51.1 |\n:4 (51.1 36.1) :8 (51.1 44.1) :8 38.1 :4 51.1 |\n:4 (53.1 36.1) (51.1 44.1 38.1) (51.1 38.1) |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 18.153,
+      "costUsd": 0.0021038000000000003,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 733,
+        "cacheRead": 0,
+        "output": 3914
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

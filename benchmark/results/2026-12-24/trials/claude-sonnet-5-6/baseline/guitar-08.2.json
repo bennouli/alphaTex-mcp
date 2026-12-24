@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:25:27.538Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**\"Front Porch Hop\"** is in G major, 4/4, at a bouncy 108 BPM, with a one-quarter pickup followed by 8 full bars. It's built in a simple country picking style, with bass notes under the melody on beats 1 and 3.\n\n| Bar | Chord | What happens |\n|---|---|---|\n| Pickup | | Open D string |\n| 1 | G | Hammer-on G to A, then a dotted figure |\n| 2 | G | Dotted bounce on the high string |\n| 3 | C | Dotted figure and a hammer-on B to C |\n| 4 | G | Slide A to B, ending the first half on a held D |\n| 5 | G | Opening idea again, with a slide D to E |\n| 6 | C | Dotted bounce and a hammer-on E to G |\n| 7 | D | Dotted figure and a hammer-on leading home |\n| 8 | G | Dotted hammer-on into a final full G chord |\n\n**Playing tips:** Hold each chord shape where you can and let the bass notes ring. Play the dotted eighth and sixteenth pairs with a skipping \"long-short\" feel.\n\n```alphatex\n\\title \"Front Porch Hop\"\n\\tempo 108\n\\instrument 25\n.\n\\ts 4 4 \\ks G \\ac\n0.4.4 |\n// Bar 1 (G)\n(3.6 0.2).4 0.3{h}.8 2.3.8 (0.4 0.2).4 3.2.8{d} 0.2.16 |\n// Bar 2 (G)\n(3.6 3.1).4 3.1.8{d} 0.1.16 (0.4 3.2).4 0.2.4 |\n// Bar 3 (C)\n(3.5 0.1).4 0.1.8{d} 3.1.16 (2.4 0.1).4 0.2{h}.8 1.2.8 |\n// Bar 4 (G)\n(3.6 2.3{sl}).8 4.3.8 0.2.8{d} 0.2.16 (0.4 3.2).2 |\n// Bar 5 (G)\n(3.6 0.2).4 0.3{h}.8 2.3.8 (0.4 0.2).4 3.2{sl}.8 5.2.8 |\n// Bar 6 (C)\n(3.5 3.1).4 3.1.8{d} 0.1.16 (2.4 1.2).4 0.1{h}.8 3.1.8 |\n// Bar 7 (D)\n(0.4 2.1).4 3.2.8{d} 2.1.16 (0.5 3.2).4 0.3{h}.8 2.3.8 |\n// Bar 8 (G)\n(3.6 0.3).4 0.4{h}.8{d} 2.4.16 (3.6 2.5 0.4 0.3 0.2 3.1).2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 21.648,
+      "costUsd": 0.03447199999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 712,
+        "cacheRead": 0,
+        "output": 3162
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:02:14.447Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar funk groove at 96 BPM. The hands are in voice 1 and the kick is in voice 2.\n\n- **Hands:** The right hand plays steady sixteenths on the hi-hat. The left hand plays accented backbeats on 2 and 4, with quiet ghost notes between them.\n- **Feet:** The kick is syncopated and leaves space around the backbeats.\n- **Open hi-hat:** It appears in bars 2, 4, 6 and 7, and each time the next hi-hat stroke closes it.\n- **Fill:** Bar 8 keeps the groove for two beats, then runs sixteenths from the snare down the toms on beats 3 and 4.\n\nI haven't rendered or played back the score here.\n\n```alphatex\n\\title \"Sixteenth Street Funk\"\n\\tempo 96\n.\n\\track \"Drums\" \"Dr.\"\n\\instrument percussion\n\\clef neutral\n\\articulation \"K\" 36\n\\articulation \"S\" 38\n\\articulation \"HH\" 42\n\\articulation \"OH\" 46\n\\articulation \"T1\" 48\n\\articulation \"T2\" 45\n\\articulation \"FT\" 43\n\\ts 4 4\n\n\\voice\n// Hands: hi-hat, snare, toms\n// Bar 1\n:16 \"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) |\n// Bar 2\n\"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) (\"HH\" \"S\"{ac}) \"HH\" \"OH\" \"HH\" |\n// Bar 3\n\"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) \"HH\" \"HH\" (\"HH\" \"S\"{ac}) (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) |\n// Bar 4\n\"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"OH\" \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) (\"HH\" \"S\"{ac}) \"HH\" \"OH\" \"HH\" |\n// Bar 5\n\"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) |\n// Bar 6\n\"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) (\"HH\" \"S\"{ac}) \"HH\" \"OH\" \"HH\" |\n// Bar 7\n\"HH\" \"HH\" \"OH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) \"HH\" (\"HH\" \"S\"{g}) \"HH\" \"HH\" (\"HH\" \"S\"{ac}) (\"HH\" \"S\"{g}) \"OH\" \"HH\" |\n// Bar 8: fill on beats 3 and 4\n\"HH\" \"HH\" \"HH\" \"HH\" (\"HH\" \"S\"{ac}) \"HH\" \"HH\" (\"HH\" \"S\"{g}) (\"S\"{ac}) \"S\" \"T1\" \"T1\" (\"T2\"{ac}) \"T2\" \"FT\" (\"FT\"{ac}) |\n\n\\voice\n// Feet: kick\n// Bar 1\n\"K\".8 \"K\".8 r.8{d} \"K\".16 r.8 \"K\".8 r.4 |\n// Bar 2\n\"K\".8 r.16 \"K\".16 r.4 r.16 \"K\".16 \"K\".8 r.8{d} \"K\".16 |\n// Bar 3\n\"K\".8 \"K\".8 r.8{d} \"K\".16 r.8 \"K\".8 r.16 \"K\".16 r.8 |\n// Bar 4\n\"K\".8 \"K\".8 r.8{d} \"K\".16 \"K\".16 r.16 \"K\".8 r.8 \"K\".8 |\n// Bar 5\n\"K\".8 \"K\".8 r.8{d} \"K\".16 r.8 \"K\".8 r.4 |\n// Bar 6\n\"K\".8 r.16 \"K\".16 r.4 r.16 \"K\".16 \"K\".8 r.8{d} \"K\".16 |\n// Bar 7\n\"K\".8 \"K\".8 r.8{d} \"K\".16 r.8 \"K\".8 r.8 \"K\".8 |\n// Bar 8\n\"K\".8 \"K\".8 r.4 \"K\".8 r.8 r.8 \"K\".8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 30.396,
+      "costUsd": 0.050592,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 727,
+        "cacheRead": 0,
+        "output": 4768
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

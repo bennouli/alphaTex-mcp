@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:08:47.011Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a bright, bouncy tune at 120 bpm in standard tuning. A single quarter-note D leads into 8 full bars over G, C and D7.\n\n- **Hammer-ons:** bars 3, 4 and 7 each have one. The closing G-run in bar 8 has two.\n- **Slides:** bars 2 and 5 slide from A to B on the 3rd string. Bar 6 slides from D to E on the 2nd string and then answers with the open high E.\n- **Dotted rhythms:** bars 1, 3, 5, 6 and 7 open with a dotted quarter and an eighth, which gives the tune its lilt.\n\nPick the bass notes with your thumb and the melody with your fingers, or use a flatpick with a finger for the two-note pinches. I haven't played it back or rendered it, so give it a quick listen in alphaTab.\n\n```alphatex\n\\title \"Front Porch Morning\"\n\\subtitle \"Country tune in G\"\n\\tempo 120\n\\track \"Acoustic Guitar\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 25\n\\ts 4 4\n\\ks G\n\\ac 0.4.4 |\n(3.6 0.3).4 {d ch \"G\"} 2.3.8 0.2.4 3.2.4 |\n0.1.8 3.2.8 0.2.4 2.3{sl}.8 4.3.8 3.2.4 |\n(3.5 0.1).4 {d ch \"C\"} 3.2.8 0.2{h}.8 1.2.8 3.2.4 |\n(3.6 0.2).4 {ch \"G\"} 0.3{h}.8 2.3.8 0.2.4 0.4.4 |\n(3.6 0.3).4 {d ch \"G\"} 2.3{sl}.8 4.3.4 3.2.8 0.1.8 |\n(3.5 3.1).4 {d ch \"C\"} 0.1.8 3.2{sl}.8 5.2.8 0.1.4 |\n(0.4 2.1).4 {d ch \"D7\"} 0.1.8 1.2{h}.8 3.2.8 2.3.4 |\n3.6.8 {ch \"G\"} 0.5{h}.8 2.5.8 0.4{h}.8 2.4.8 0.3.8 (3.6 2.5 0.4 0.3 0.2 3.1).4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 21.702,
+      "costUsd": 0.055360000000000006,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 709,
+        "cacheRead": 0,
+        "output": 2484
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

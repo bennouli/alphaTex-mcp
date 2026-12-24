@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-05",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:32:40.413Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar drum part at 132 bpm. The closed hi-hat lands on every eighth note, including through the fills and the 7/8 bars.\n\n- **Bars 1-4 (4/4):** a syncopated kick under a snare backbeat, with a short sixteenth-note fill in bar 4 leading into the 7/8.\n- **Bars 5-6 (7/8):** bar 5 is grouped 2+2+3. Bar 6 shifts to 3+4, with a snare build at the end.\n- **Bars 7-8 (4/4):** the groove returns, then a descending tom fill sits between the hi-hat strokes. The crash and kick hit together on the last eighth, the \"and\" of 4.\n\nIn the fills, the right hand stays on the hi-hat while the left plays the snare and toms. On the final hit, the left hand takes the crash.\n\nI haven't played this back in alphaTab.\n\n```alphatex\n\\title \"Seven Over the Edge\"\n\\subtitle \"Progressive rock drum part\"\n\\tempo 132\n.\n\\track \"Drum Kit\" \"Drums\"\n\\staff {score}\n\\instrument percussion\n\\clef percussion\n\\articulation Kick 36\n\\articulation Snare 38\n\\articulation HiHat 42\n\\articulation HighTom 48\n\\articulation MidTom 47\n\\articulation FloorTom 43\n\\articulation Crash 49\n\\ts 4 4\n\\section \"Groove\"\n:8 (Kick HiHat) HiHat (Snare HiHat) (Kick HiHat) HiHat (Kick HiHat) (Snare HiHat) HiHat |\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat :16 HiHat Kick :8 (Kick HiHat) (Snare HiHat) HiHat |\n:8 (Kick HiHat) HiHat (Snare HiHat) (Kick HiHat) HiHat (Kick HiHat) (Snare HiHat) (Kick HiHat) |\n:8 (Kick HiHat) HiHat (Snare HiHat) (Kick HiHat) :16 HiHat Snare{g} (Kick HiHat) Snare{g} HiHat Snare HiHat HighTom |\n\\ts 7 8\n\\section \"Seven\"\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) |\n:8 (Kick HiHat) HiHat (Snare HiHat) (Kick HiHat) HiHat :16 HiHat Snare HiHat Snare |\n\\ts 4 4\n\\section \"Return\"\n:8 (Kick HiHat) HiHat (Snare HiHat) (Kick HiHat) HiHat (Kick HiHat) (Snare HiHat) HiHat |\n:8 (Kick HiHat) (Kick HiHat) (Snare HiHat) (Kick HiHat) :16 HiHat HighTom HiHat MidTom HiHat FloorTom :8 (Kick HiHat Crash{ac})\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 24.075,
+      "costUsd": 0.061328,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 710,
+        "cacheRead": 0,
+        "output": 2782
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

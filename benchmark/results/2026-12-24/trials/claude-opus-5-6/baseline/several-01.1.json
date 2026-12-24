@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:21:48.271Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar riff at 126 BPM, with the guitar in standard tuning.\n\n- **Bars 1-4:** The main riff sits on a palm-muted open A string. Bar 1 (repeated in bar 3) has a quarter-tone bend on C, bar 2 a full bend from G to A, and bar 4 a full bend from D to E.\n- **Bars 5-8:** The chords move F5-G5, back to A5, then F5-E5. Bar 8 has a full bend, a bend and release, and a final A5 hit.\n- **Bass:** It follows the riff an octave below. Where the guitar makes a full bend, the bass plays the target note so the two lock together.\n- **Drums:** The groove is eighth-note hi-hats with the snare on 2 and 4. The kick follows the chord accents in bars 5 and 7, and a short fill leads into the last hit.\n\nI haven't rendered or played this back, so give it a quick listen in alphaTab.\n\n```alphatex\n\\title \"A Minor Rock Riff\"\n\\tempo 126\n.\n\\track \"Distortion Guitar\" \"Gtr\"\n\\staff {tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 30\n\\ts 4 4\n\\ks aminor\n:8 0.5{pm} 0.5{pm} (0.5 2.4) 0.5{pm} 3.5 0.5{pm} 3.5{b (0 1)} 0.5{pm} |\n:8 0.5{pm} 0.5{pm} (0.5 2.4) 0.5{pm} 5.4{b (0 4)}.4 5.4.8 2.4.8 |\n:8 0.5{pm} 0.5{pm} (0.5 2.4) 0.5{pm} 3.5 0.5{pm} 3.5{b (0 1)} 0.5{pm} |\n:8 0.5{pm} 0.5{pm} 7.3{b (0 4)}.4 7.3.8 5.3.8 7.4.4 |\n:8 (1.6 3.5 3.4) 1.6{pm} 1.6{pm} (1.6 3.5 3.4) (3.6 5.5 5.4) 3.6{pm} 3.6{pm} (3.6 5.5 5.4) |\n(0.5 2.4 2.3).4 0.5{pm}.8 0.5{pm}.8 3.5{b (0 1)}.8 0.5{pm}.8 3.6.8 0.5.8 |\n:8 (1.6 3.5 3.4) 1.6{pm} 1.6{pm} (1.6 3.5 3.4) (0.6 2.5 2.4) 0.6{pm} 0.6{pm} (0.6 2.5 2.4) |\n7.3{b (0 4)}.4 7.3{b (0 4 4 0)}.4 5.3.8 7.4.8 (0.5 2.4 2.3).4 |\n\\track \"Electric Bass\" \"Bass\"\n\\staff {tabs}\n\\tuning G2 D2 A1 E1\n\\instrument 34\n\\ks aminor\n:8 0.3 0.3 0.3 0.3 3.3 0.3 3.3 0.3 |\n:8 0.3 0.3 0.3 0.3 7.2.4 5.2.8 2.2.8 |\n:8 0.3 0.3 0.3 0.3 3.3 0.3 3.3 0.3 |\n:8 0.3 0.3 2.2.4 0.2.8 3.3.8 0.3.4 |\n:8 1.4 1.4 1.4 1.4 3.4 3.4 3.4 3.4 |\n0.3.4 0.3.8 0.3.8 3.3.8 0.3.8 3.4.8 0.3.8 |\n:8 1.4 1.4 1.4 1.4 0.4 0.4 0.4 0.4 |\n2.2.4 2.2.8 0.2.8 3.3.8 0.3.8 0.3.4 |\n\\track \"Drums\" \"Dr\"\n\\staff {score}\n\\instrument percussion\n\\clef neutral\n:8 (36 49) (42) (38 42) (42) (36 42) (36 42) (38 42) (42) |\n:8 (36 42) (42) (38 42) (42) (36 42) (42) (38 42) (36 42) |\n:8 (36 42) (42) (38 42) (42) (36 42) (36 42) (38 42) (42) |\n:8 (36 42) (36 42) (38 42) (42) (36 42) (42) (38 42) (46) |\n:8 (36 49) (42) (38 42) (36 42) (36 42) (42) (38 42) (36 42) |\n:8 (36 49) (42) (38 42) (42) (36 42) (36 42) (38 42) (42) |\n:8 (36 49) (42) (38 42) (36 42) (36 42) (42) (38 42) (36 42) |\n:8 (36 42) (42) (38 42) (36 42) :16 (38) (38) (47) (43) (36 49).4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 39.522,
+      "costUsd": 0.09768799999999998,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 700,
+        "cacheRead": 0,
+        "output": 4604
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

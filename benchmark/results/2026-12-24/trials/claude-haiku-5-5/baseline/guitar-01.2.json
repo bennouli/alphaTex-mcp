@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-23T23:31:58.975Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Heavy Em riff** (4/4, ~110 bpm, distorted guitar, low E string)\n\n```\nE|0-0-0-0-h30-0-0-|0-0-0-0-0-h10-0-|0-h30-0-0-0-0-0-|0-0-0-0-h10-1012|\nA|                                                       1214        |\n```\n\nPalm-mute every eighth. `h` marks a hammer-on from the previous 0 to the fret shown. Bar 4 ends with a slide from D5 (10/12) up to E5 (12/14), which is the final chord.\n\n```alphatex\n\\title \"Heavy Riff in E Minor\"\n\\tempo 110\n\\track \"Distorted Guitar\"\n\\ts 4 4\n.\n0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 3.6.8{h} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} | 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 1.6.8{h} 0.6.8{pm} 0.6.8{pm} | 0.6.8{pm} 3.6.8{h} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} | 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 0.6.8{pm} 1.6.8{h} 0.6.8{pm} (10.6 12.5).8{sl} (12.6 14.5).8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 62.692,
+      "costUsd": 0.0073072,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 730,
+        "cacheRead": 0,
+        "output": 14322
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

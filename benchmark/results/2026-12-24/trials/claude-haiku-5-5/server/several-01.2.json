@@ -1,0 +1,53 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:38:21.354Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The 8-bar score in A minor is valid and renders with three tracks: a distorted guitar riff with whole-tone bends in bars 3, 5 and 7, a bass that doubles the riff an octave lower, and a eighth-note rock beat with a crash on the last bar. Both guitar and bass are in tablature.\n\n```alphatex\n\\title (\"Riff in A\")\n\\tempo (110)\n\\track (\"Distorted Guitar\") { instrument distortionguitar }\n\\staff {tabs}\n:8 0.6 0.6 3.6 0.6 5.5 0.6 3.6 0.6 |\n:8 0.6 0.6 3.6 0.6 5.5 0.6 5.5 3.6 |\n7.4{b (0 4)}.4 5.4.4 3.4.4 2.4.4 |\n:8 0.6 0.6 3.6 0.6 5.5 5.5 3.6 2.6 |\n7.3{b (0 4)}.2 5.3.4 2.3.4 |\n:8 0.6 0.6 3.6 0.6 5.5 0.6 3.6 0.6 |\n7.4{b (0 4)}.4 5.4.4 3.4.4 0.6.4 |\n:2 0.6 5.6 |\n\\track (\"Bass\") { instrument electricbassfinger }\n\\staff {tabs}\n:8 0.4 0.4 3.4 0.4 0.2 0.4 3.4 0.4 |\n:8 0.4 0.4 3.4 0.4 0.2 0.4 0.2 3.4 |\n7.2.4 0.1.4 3.2.4 2.2.4 |\n:8 0.4 0.4 3.4 0.4 0.2 0.2 3.4 2.4 |\n12.2.2 0.1.4 7.2.4 |\n:8 0.4 0.4 3.4 0.4 0.2 0.4 3.4 0.4 |\n7.2.4 0.1.4 3.2.4 0.4.4 |\n:2 0.4 0.3 |\n\\track (\"Drums\") { instrument percussion }\n\\clef (neutral)\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:8 (36 42) 42 (38 42) 42 (36 42) 42 (38 42) 42 |\n:4 (36 49) 38 (36 42) 38 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 4,
+      "seconds": 50.752,
+      "costUsd": 0.01041565,
+      "tokens": {
+        "input": 8,
+        "cacheWrite": 19445,
+        "cacheRead": 30085,
+        "output": 12450
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

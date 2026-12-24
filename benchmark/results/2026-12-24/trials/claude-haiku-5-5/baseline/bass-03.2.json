@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:28:07.107Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is 8 bars of 6/8 in D minor, built from dotted quarters and eighths. It stays low and slow, with a repeat around the whole phrase so it plays twice.\n\n```alphatex\n\\title \"Dark Groove in D Minor\"\n\\tempo 60\n\\track \"Bass\"\n\\clef F4\n\\tuning G2 D2 A1 E1\n\\staff\n\\ts 6 8\n\\ro\n:4. 0.2 :4. 3.3 |\n:8 0.2 :8 0.2 :8 1.2 :4. 3.2 |\n:4. 0.2 :8 0.2 :8 1.2 :8 0.2 |\n:8 r :8 3.3 :8 r :4. 5.3 |\n:4. 0.4 :4. 0.2 |\n:8 3.3 :8 3.3 :8 0.3 :4. 0.2 |\n:4. 3.2 :8 1.2 :8 0.2 :8 r |\n:4. 0.2 :4. 0.2 \\rc=2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 24.429,
+      "costUsd": 0.002886,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 724,
+        "cacheRead": 0,
+        "output": 5482
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

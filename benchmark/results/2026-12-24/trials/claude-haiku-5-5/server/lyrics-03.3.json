@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:19:23.900Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The first verse is written and validates with no errors or warnings. It is in G major, 6/8, 8 bars, one voice (Choir Aahs), at 60 BPM. The song starts on beat one of a full bar. It uses dotted quarters throughout, with two ties: from bar 4 into bar 5, and from bar 7 into bar 8. The rendered score shows the melody, chord names above, and the lyrics under the notes.\n\n```alphatex\n\\title \"Evening Light\"\n\\subtitle \"Slow ballad, verse 1\"\n\\tempo (60)\n\\track (\"Voice\") { instrument 52 }\n\\staff {score}\n\\ts (6 8)\nG4.4{d ch \"G\" lyrics \"Soft\"} B4.4{d lyrics \"light\"} |\nE5.4{d ch \"Em7\" lyrics \"steals\"} D5.4{d lyrics \"a\"} |\nC5.4{d ch \"C\" lyrics \"cross\"} A4.4{d lyrics \"the\"} |\nF#4.4{d ch \"D\" lyrics \"qui\"} D5.4{d lyrics \"et\"} |\nD5{t}.4{d ch \"G\"} B4.4{d lyrics \"sea\"} |\nG4.4{d ch \"Em\" lyrics \"and\"} E4.4{d lyrics \"I\"} |\nC5.4{d ch \"C\" lyrics \"long\"} A4.4{d lyrics \"for\"} |\nA4{t}.4{d ch \"G\"} G4.4{d lyrics \"thee\"} |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 53.334,
+      "costUsd": 0.0100328,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 19524,
+        "cacheRead": 42200,
+        "output": 11410
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

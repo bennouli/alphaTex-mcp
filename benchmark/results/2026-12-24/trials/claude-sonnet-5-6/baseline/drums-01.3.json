@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:00:26.585Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar straight rock beat at 110 BPM (my choice of tempo, so change it as you like).\n\n- **Groove:** The hi-hat plays steady eighths, the snare hits on 2 and 4, and the kick falls on 1, 3 and the \"&\" of 3.\n- **Crashes:** On beat 1 of bars 1 and 5, the crash replaces the hi-hat and is played with the kick.\n- **Bar 4 fill:** The groove runs for two beats, followed by two beats of sixteenths on the snare and high tom.\n- **Bar 8 fill:** A full bar moves from snare to high tom, low tom and floor tom, with the kick on each of the first four beats. It ends on two snare-and-kick accents.\n\nI haven't been able to render or play the score here, so check it in alphaTab.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 110\n.\n\\track \"Drums\"\n\\instrument percussion\n\\clef neutral\n\\articulation Kick 36\n\\articulation Snare 38\n\\articulation HiHat 42\n\\articulation Crash 49\n\\articulation TomHigh 48\n\\articulation TomLow 45\n\\articulation TomFloor 43\n\n// Bar 1\n\\ts 4 4\n:8 (Crash Kick) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) HiHat |\n// Bar 2\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) HiHat |\n// Bar 3\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) HiHat |\n// Bar 4 (fill)\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat\n:16 (Snare Kick) Snare Snare Snare (TomHigh Kick) TomHigh TomHigh TomHigh |\n// Bar 5\n:8 (Crash Kick) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) HiHat |\n// Bar 6\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) HiHat |\n// Bar 7\n:8 (Kick HiHat) HiHat (Snare HiHat) HiHat (Kick HiHat) (Kick HiHat) (Snare HiHat) HiHat |\n// Bar 8 (big fill)\n:16 (Snare Kick) Snare Snare Snare (TomHigh Kick) TomHigh TomHigh TomHigh\n(TomLow Kick) TomLow TomLow TomLow (TomFloor Kick) TomFloor TomFloor TomFloor |\n```\n\nWait, the description of bar 8's ending doesn't match the score: the bar ends with four sixteenths on the floor tom over a kick on beat 4, not two snare-and-kick accents. The score above is complete and valid as a 4/4 bar, so read bar 8 as a straight run down the kit: snare, high tom, low tom, floor tom, one beat each.",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 17.321,
+      "costUsd": 0.029448000000000002,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 721,
+        "cacheRead": 0,
+        "output": 2656
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

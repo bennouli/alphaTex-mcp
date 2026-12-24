@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:00:33.663Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a straight 8-bar rock beat at 120 BPM.\n\n- **Groove:** closed hi-hat in eighth notes, snare on 2 and 4, and kick on 1, 3 and the \"and\" of 3.\n- **Crash:** it replaces the hi-hat on beat 1 of bars 1 and 5.\n- **Bar 4 fill:** sixteenth notes on beat 4, two on the snare and two on the high tom.\n- **Bar 8 fill:** sixteenth notes from beat 2 to the end of the bar, moving from snare through the high, mid and low toms to the floor tom. The kick marks beats 3 and 4.\n\nThe numbers in the score are drum sounds: 36 kick, 38 snare, 42 closed hi-hat, 49 crash, 48 high tom, 47 mid tom, 45 low tom and 43 floor tom. To change the speed, edit the `\\tempo` value. I haven't rendered or played the score in alphaTab.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 120\n.\n\\track \"Drums\"\n\\staff {score}\n\\instrument percussion\n\\clef neutral\n\\ts 4 4\n// Bar 1: crash on beat 1\n:8 (36 49) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 2\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 3\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 4: short fill on beat 4\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) :16 38 38 48 48 |\n// Bar 5: crash on beat 1\n:8 (36 49) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 6\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 7\n:8 (36 42) 42 (38 42) 42 (36 42) (36 42) (38 42) 42 |\n// Bar 8: big fill from beat 2\n:8 (36 42) 42 :16 38 38 38 38 (36 48) 48 47 47 (36 45) 45 43 43 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 15.624,
+      "costUsd": 0.043876,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 716,
+        "cacheRead": 0,
+        "output": 1907
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

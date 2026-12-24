@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:28:08.119Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Snail in the Garden\n\n> Snail in the garden, so slow on your way,\n> carry your house as you travel all day.\n\nThe tune moves in gentle, even crotchets and rests on a long note at the end of each line, like a snail stopping to look around. The first line ends on G, which sounds like a question, and the second comes home to C. The range is one octave, C4 to C5.\n\n```alphatex\n\\title \"Snail in the Garden\"\n\\tempo 100\n.\n\\track \"Voice\"\n\\staff {score}\n\\tuning piano\n\\lyrics \"Snail in the gar-den, so slow on your way, car-ry your house as you trav-el all day.\"\n\\ts 3 4\n\\ks C\nE4.4 G4.4 G4.4 |\nA4.4 G4.4 E4.4 |\nF4.4 E4.4 D4.4 |\nG4.2{d} |\nE4.4 G4.4 G4.4 |\nC5.4 A4.4 G4.4 |\nF4.4 E4.4 D4.4 |\nC4.2{d} |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 14.028,
+      "costUsd": 0.021552,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 682,
+        "cacheRead": 0,
+        "output": 1882
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

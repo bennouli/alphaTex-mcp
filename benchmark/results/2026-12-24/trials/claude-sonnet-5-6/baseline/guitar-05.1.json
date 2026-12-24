@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-05",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:05:07.304Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar strumming part at a relaxed 96 BPM, using open chords in standard tuning.\n\n| Bars | Chords (one per bar) | Played |\n|---|---|---|\n| 1–4 | G, D, Em, C | twice, between repeat signs |\n| 5–8 | Am, C, D, G | once |\n\n**Main rhythm (bars 1–7):** dotted quarter, dotted quarter, eighth, eighth\n\n```\nCount:   1  &  2  &  3  &  4  &\nStrum:   D  .  .  U  .  .  D  U\n```\n\nThe second strum lands on the \"and\" of 2 and rings across beat 3, which gives the groove its push. Keep your hand swinging in steady eighths and miss the strings on the dots.\n\n**Last bar:** dotted quarter, eighth, half note (down, up, down), so the part settles on G.\n\nOn the upstrokes, it's fine to catch only the top three or four strings.\n\n```alphatex\n\\title \"Open Road in G\"\n\\tempo 96\n\\track \"Acoustic Guitar\"\n\\staff {tabs}\n\\instrument 25\n\\tuning (E4 B3 G3 D3 A2 E2)\n.\n\\ts 4 4 \\ks G\n\\ro (3.6 2.5 0.4 0.3 0.2 3.1).4{d sd ch \"G\"} (3.6 2.5 0.4 0.3 0.2 3.1).4{d su} (3.6 2.5 0.4 0.3 0.2 3.1).8{sd} (3.6 2.5 0.4 0.3 0.2 3.1).8{su} |\n(0.4 2.3 3.2 2.1).4{d sd ch \"D\"} (0.4 2.3 3.2 2.1).4{d su} (0.4 2.3 3.2 2.1).8{sd} (0.4 2.3 3.2 2.1).8{su} |\n(0.6 2.5 2.4 0.3 0.2 0.1).4{d sd ch \"Em\"} (0.6 2.5 2.4 0.3 0.2 0.1).4{d su} (0.6 2.5 2.4 0.3 0.2 0.1).8{sd} (0.6 2.5 2.4 0.3 0.2 0.1).8{su} |\n\\rc 2 (3.5 2.4 0.3 1.2 0.1).4{d sd ch \"C\"} (3.5 2.4 0.3 1.2 0.1).4{d su} (3.5 2.4 0.3 1.2 0.1).8{sd} (3.5 2.4 0.3 1.2 0.1).8{su} |\n(0.5 2.4 2.3 1.2 0.1).4{d sd ch \"Am\"} (0.5 2.4 2.3 1.2 0.1).4{d su} (0.5 2.4 2.3 1.2 0.1).8{sd} (0.5 2.4 2.3 1.2 0.1).8{su} |\n(3.5 2.4 0.3 1.2 0.1).4{d sd ch \"C\"} (3.5 2.4 0.3 1.2 0.1).4{d su} (3.5 2.4 0.3 1.2 0.1).8{sd} (3.5 2.4 0.3 1.2 0.1).8{su} |\n(0.4 2.3 3.2 2.1).4{d sd ch \"D\"} (0.4 2.3 3.2 2.1).4{d su} (0.4 2.3 3.2 2.1).8{sd} (0.4 2.3 3.2 2.1).8{su} |\n(3.6 2.5 0.4 0.3 0.2 3.1).4{d sd ch \"G\"} (3.6 2.5 0.4 0.3 0.2 3.1).8{su} (3.6 2.5 0.4 0.3 0.2 3.1).2{sd}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 20.663,
+      "costUsd": 0.032918,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 726,
+        "cacheRead": 0,
+        "output": 3001
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

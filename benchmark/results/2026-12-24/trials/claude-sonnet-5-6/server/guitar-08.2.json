@@ -1,0 +1,53 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:25:39.163Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "I wrote \"Front Porch Morning\", a tune in G for one acoustic guitar at 112 bpm, shown in notation and tab. It has a one-quarter-note pickup and then 8 full bars. It passes validation with no errors or warnings.\n\n- **Hammer-ons:** they're in the pickup (D to E) and recur through the tune, including a walk-up into the final G chord.\n- **Slides:** there are two, one into the D note in bar 4 and one climbing up the high E string at the end of bar 6.\n- **Dotted rhythms:** most bars open with a dotted quarter and eighth, and several add a dotted-eighth and sixteenth skip.\n- **Harmony:** the chords run G, G, C, D, G, C, D, G, with a bass note under the melody to mark the changes.\n\n```alphatex\n\\title (\"Front Porch Morning\")\n\\tempo (112)\n\\track (\"Acoustic Guitar\") { instrument acousticguitarsteel }\n\\staff {score tabs}\n\\ks (G) \\ac 0.4{h}.8 2.4.8 |\n(3.6 0.2).4{d ch \"G\"} 0.2.8 0.3{h}.8 2.3.8 0.2.4 |\n(3.6 3.1).4{d} 0.1.8 3.2.8{d} 0.2.16 0.3.4 |\n(3.5 0.1).4{d ch \"C\"} 0.1.8 0.2{h}.8 1.2.8 0.1.4 |\n(0.4 2.2{sl}).8{ch \"D\"} 3.2.8 2.1.4 3.2.8{d} 2.3.16 (0.5 2.3).4 |\n(3.6 0.2).4{d ch \"G\"} 0.2.8 0.3{h}.8 2.3.8 0.2{h}.8 3.2.8 |\n(3.5 3.1).4{d ch \"C\"} 0.1.8 (2.4 1.2).8{d} 0.1.16 3.1{sl}.8 5.1.8 |\n(0.4 5.1).4{d ch \"D\"} 2.1.8 3.2.8{d} 2.3.16 0.4{h}.8 2.4.8 |\n(3.6 0.3).4{ch \"G\"} 0.5{h}.8 2.5.8 (3.6 2.5 0.4 0.3 0.2 3.1).2 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 4,
+      "seconds": 27.446,
+      "costUsd": 0.0863609,
+      "tokens": {
+        "input": 8,
+        "cacheWrite": 10774,
+        "cacheRead": 22089,
+        "output": 4104
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

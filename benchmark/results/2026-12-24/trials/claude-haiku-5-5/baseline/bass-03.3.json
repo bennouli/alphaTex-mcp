@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:59:26.138Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "A slow, dark D minor groove in 6/8 for 4-string electric bass (standard tuning), eight bars, with repeat signs around the whole piece so it plays twice. Each bar is two dotted quarters or a dotted quarter plus three eighths.\n\n```alphatex\n\\title \"Dark D Minor Groove\"\n\\subtitle \"Slow Bass Groove\"\n\\tempo 60\n\\track \"Electric Bass\"\n\\tuning E1 A1 D2 G2\n\\ts 6 8\n.\n\\ro :4. 0.2 :4. 3.2 | :4. 0.2 :8 3.2 :8 5.2 :8 3.2 | :4. 0.3 :4. 1.3 | :8 0.3 :8 0.3 :8 3.3 :4. 0.2 | :4. 3.4 :4. 1.2 | :4. 1.2 :4. 0.2 | :8 0.2 :8 0.2 :8 3.2 :8 0.2 :8 0.2 :8 3.2 | :4. 0.2 :4. 0.2 \\rc=2 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.462,
+      "costUsd": 0.0027488,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 723,
+        "cacheRead": 0,
+        "output": 5208
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

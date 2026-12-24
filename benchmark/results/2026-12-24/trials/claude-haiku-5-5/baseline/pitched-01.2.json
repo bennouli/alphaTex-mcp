@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:33:04.895Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The piece is called *Gentle Dawn*. The melody moves mostly in quarter and half notes, and the left hand repeats a simple C–Am–F–G–C progression in eighth-note broken chords at 66 BPM.\n\n```alphatex\n\\title \"Gentle Dawn\"\n\\subtitle \"for solo piano\"\n\\tempo 66\n\\track \"Piano\"\n.\n\\staff {score}\n\\clef G2\n:4 e4 g4 c5 g4 | :4 a4 c5 :2 e5 | :4 f5 e5 d5 c5 | :4 d5 b4 :2 g4 |\n:4 g4 c5 :2 e5 | :4 g4 a4 :2 c5 | :4 d5 f5 d5 b4 | :1 c5 |\n\\staff {score}\n\\clef F4\n:8 c3 g3 e3 g3 c3 g3 e3 g3 | :8 a2 e3 a3 e3 a2 e3 a3 e3 | :8 f2 c3 a3 c3 f2 c3 a3 c3 | :8 g2 d3 b3 d3 g2 d3 b3 d3 |\n:8 c3 g3 e3 g3 c3 g3 e3 g3 | :8 a2 e3 a3 e3 a2 e3 a3 e3 | :8 g2 d3 b3 d3 g2 d3 b3 d3 | :8 c2 g2 c3 e3 g3 e3 c3 g2 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 22.761,
+      "costUsd": 0.0026354,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 711,
+        "cacheRead": 0,
+        "output": 4986
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

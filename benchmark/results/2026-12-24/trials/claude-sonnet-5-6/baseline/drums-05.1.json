@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-05",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:15:17.571Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar part at 112 BPM. The closed hi-hat plays every eighth note from start to finish, leaving the other hand free for snare, toms and crash.\n\n| Bars | Meter | What happens |\n|---|---|---|\n| 1–3 | 4/4 | Syncopated groove with backbeat on 2 and 4, adding ghost notes as it goes |\n| 4 | 4/4 | Groove for two beats, then a tom fill into the meter change |\n| 5–6 | 7/8 | Felt as 2+2+3, with a short descending fill at the end of bar 6 |\n| 7 | 4/4 | Crash on the downbeat, then a half-time feel |\n| 8 | 4/4 | Full-bar fill, ending with crash and kick on the \"and\" of 4 |\n\nThe fills alternate between the free hand and the kick, so one drummer can play them without dropping the hi-hat. On the last hit, one hand takes the crash while the other stays on the hi-hat.\n\n```alphatex\n\\title \"Seven Against the Grain\"\n\\tempo 112\n.\n\\track \"Drums\"\n\\instrument percussion\n\\clef neutral\n\\articulation KK 36\n\\articulation SN 38\n\\articulation HH 42\n\\articulation T1 48\n\\articulation T2 45\n\\articulation FT 43\n\\articulation CR 49\n\n// Bar 1\n\\ts 4 4\n(HH KK).8 HH.8 (HH SN).8 HH.16 KK.16 HH.8 (HH KK).8 (HH SN).8 HH.8 |\n// Bar 2\n(HH KK).8 (HH KK).8 (HH SN).8 HH.16 SN{g}.16 HH.16 KK.16 (HH KK).8 (HH SN).8 HH.16 KK.16 |\n// Bar 3\n(HH KK).8 HH.16 KK.16 (HH SN).8 HH.16 SN{g}.16 HH.16 SN{g}.16 (HH KK).8 (HH SN).8 (HH KK).8 |\n// Bar 4\n(HH KK).8 (HH KK).8 (HH SN).8 HH.16 KK.16 (HH SN).16 SN.16 (HH T1).16 KK.16 (HH T2).16 T2.16 (HH FT).16 KK.16 |\n// Bar 5\n\\ts 7 8\n(HH KK).8 HH.8 (HH SN).8 HH.16 KK.16 (HH KK).8 HH.8 (HH SN).8 |\n// Bar 6\n(HH KK).8 HH.16 KK.16 (HH SN).8 HH.16 SN{g}.16 (HH SN).16 T1.16 (HH T2).16 KK.16 (HH FT).16 KK.16 |\n// Bar 7\n\\ts 4 4\n(CR HH KK).8 HH.8 HH.16 KK.16 HH.8 (HH SN).8 HH.8 (HH KK).8 HH.16 KK.16 |\n// Bar 8\n(HH KK).8 (HH SN).16 SN.16 (HH T1).16 KK.16 (HH T1).16 T2.16 (HH T2).16 KK.16 (HH FT).16 FT.16 (HH SN).16 KK.16 (CR HH KK).8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 26.005,
+      "costUsd": 0.043474000000000006,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 715,
+        "cacheRead": 0,
+        "output": 4061
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

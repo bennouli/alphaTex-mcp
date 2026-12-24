@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:03:21.248Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar groove: four bars of 4/4, two bars of 7/8 (grouped 2+2+3), then two bars of 4/4. The hi-hat plays eighth notes throughout, bar 4 ends in a tom fill, and the piece closes on a crash with the hi-hat.\n\n```alphatex\n\\title \"Prog Groove 4-7-4\"\n\\tempo 120\n\\track \"Drums\" \"Dr\"\n\\instrument percussion\n.\n\\ts 4 4\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) (36.1 42.1) 42.1 (38.1 42.1) |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (50.1 42.1) (45.1 42.1) |\n\\ts 7 8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) |\n(36.1 42.1) 42.1 (38.1 42.1) (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n\\ts 4 4 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) (38.1 42.1 49.1)\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 24.143,
+      "costUsd": 0.0030109000000000004,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 736,
+        "cacheRead": 0,
+        "output": 5727
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

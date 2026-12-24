@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:13:47.109Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's the groove in alphaTex. Hands (hi-hat in 16ths, snare on 2 and 4) are in voice 1, and feet (kick) are in voice 2. Bar 3 and bar 7 open the hi-hat on the \"and\" of 4, and bar 8 is the fill: snare 16ths into a tom run, with the kick answering on 1, the \"and\" of 3, and 4.\n\nThe drum numbers are General MIDI pitches: 36 kick, 38 snare, 42 closed hi-hat, 46 open hi-hat, 45/47/50 toms.\n\n```alphatex\n\\title \"Funk Groove\"\n\\tempo 96\n\\ts 4 4\n\\track \"Drum Kit\"\n.\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 46.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.2 42.1) 42.1 46.1 42.1 \\voice 36.1:16 r r r r r r 36.1 r r 36.1 r r r r r |\n42.1:16 42.1 42.1 42.1 (38.2 42.1) 42.1 42.1 42.1 38.2 38.2 38.2 38.2 50.2 47.2 45.2 38.2 \\voice 36.1:16 r r r r r r r 36.1 r 36.1 r 36.1 r r r\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 38.761,
+      "costUsd": 0.004624799999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 748,
+        "cacheRead": 0,
+        "output": 8950
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

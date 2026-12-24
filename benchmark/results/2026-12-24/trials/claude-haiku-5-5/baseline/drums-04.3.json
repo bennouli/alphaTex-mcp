@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:02:03.219Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This groove is in 4/4 at 96 BPM. Voice 1 carries the hands: closed hi-hat (42) on every sixteenth, with snare (38) on beats 2 and 4. Voice 2 carries the feet: kick (36) on beat 1, plus a syncopated kick on the \"and\" of 2 or 3 that changes between bars. Bars 2 and 6 open the hi-hat (46) on the \"and\" of 4. Bar 8 drops the hi-hat for a snare and tom fill that runs down from high tom to low tom and ends on the snare.\n\nI haven't rendered this, so check the percussion mapping and voice syntax in alphaTab before relying on it.\n\n```alphatex\n\\title \"Funk Groove\"\n\\subtitle \"8 bars, 4/4\"\n\\tempo 96\n\\ts 4 4\n\\track \"Drum Kit\" \"Dr.\"\n\\staff {score}\n.\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 \\voice :16 36.1 :8 r :16 r :4 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 46.1 42.1 \\voice :16 36.1 :8 r :16 r :8 r :16 36.1 :16 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 \\voice :16 36.1 :8 r :16 r :4 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 \\voice :16 36.1 :8 r :16 r :8 r :16 36.1 :16 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 \\voice :16 36.1 :8 r :16 r :4 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 46.1 42.1 \\voice :16 36.1 :8 r :16 r :8 r :16 36.1 :16 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 42.1 \\voice :16 36.1 :8 r :16 r :4 r :8 r :16 36.1 :16 r :4 r |\n:16 42.1 42.1 42.1 42.1 (38.1 42.1) 42.1 42.1 :16 50.1 50.1 47.1 47.1 45.1 45.1 38.1 38.1 \\voice :16 36.1 :8 r :16 r :4 r :16 36.1 :16 r :16 36.1 :16 r :16 36.1 :16 r :16 36.1 :16 r |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 38.871,
+      "costUsd": 0.004723,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 749,
+        "cacheRead": 0,
+        "output": 9146
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

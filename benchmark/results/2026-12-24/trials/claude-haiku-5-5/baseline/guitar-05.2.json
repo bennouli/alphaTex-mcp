@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:22:04.021Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Strumming pattern (G major, 4/4, 8 bars)**\n\nBars 1-4 (repeated) use I-vi-IV-V (G-Em-C-D). Bars 5-8 use vi-IV-V-I (Em-C-D-G).\n\nEvery bar uses the same strum rhythm: a dotted quarter, an eighth, and two quarters. In the grid below, D is a downstroke, U an upstroke, and `-` a sustained strum.\n\n```\nBeat:    1   .   &   2   &   3   .   &   4   .   &\n```\n\nEighth-note grid, one line per bar:\n\n```\n Bar  Chord  Strum (1 & 2 & 3 & 4 &)     Shape (6-1)\n  1    G     D - - U D - U -           3 2 0 0 0 3\n  2    Em    D - - U D - U -           0 2 2 0 0 0\n  3    C     D - - U D - U -           x 3 2 0 1 0\n  4    D     D - - U D - U -           x x 0 2 3 2\n  5    Em    D - - U D - U -           0 2 2 0 0 0\n  6    C     D - - U D - U -           x 3 2 0 1 0\n  7    D     D - - U D - U -           x x 0 2 3 2\n  8    G     D - - U D - U -           3 2 0 0 0 3\n```\n\nPlay bars 1-4 twice, then continue through bar 8.\n\n```alphaTex\n\\title \"Strum in G\"\n\\tempo 100\n\\tuning E2 A2 D3 G3 B3 E4\n\\ts 4 4\n.\n\\ro (3.6 2.5 0.4 0.3 0.2 3.1):4. (3.6 2.5 0.4 0.3 0.2 3.1):8 (3.6 2.5 0.4 0.3 0.2 3.1):4 (3.6 2.5 0.4 0.3 0.2 3.1):4 |\n(0.6 2.5 2.4 0.3 0.2 0.1):4. (0.6 2.5 2.4 0.3 0.2 0.1):8 (0.6 2.5 2.4 0.3 0.2 0.1):4 (0.6 2.5 2.4 0.3 0.2 0.1):4 |\n(3.5 2.4 0.3 1.2 0.1):4. (3.5 2.4 0.3 1.2 0.1):8 (3.5 2.4 0.3 1.2 0.1):4 (3.5 2.4 0.3 1.2 0.1):4 |\n(0.4 2.3 3.2 2.1):4. (0.4 2.3 3.2 2.1):8 (0.4 2.3 3.2 2.1):4 (0.4 2.3 3.2 2.1):4 \\rc=2 |\n(0.6 2.5 2.4 0.3 0.2 0.1):4. (0.6 2.5 2.4 0.3 0.2 0.1):8 (0.6 2.5 2.4 0.3 0.2 0.1):4 (0.6 2.5 2.4 0.3 0.2 0.1):4 |\n(3.5 2.4 0.3 1.2 0.1):4. (3.5 2.4 0.3 1.2 0.1):8 (3.5 2.4 0.3 1.2 0.1):4 (3.5 2.4 0.3 1.2 0.1):4 |\n(0.4 2.3 3.2 2.1):4. (0.4 2.3 3.2 2.1):8 (0.4 2.3 3.2 2.1):4 (0.4 2.3 3.2 2.1):4 |\n(3.6 2.5 0.4 0.3 0.2 3.1):4. (3.6 2.5 0.4 0.3 0.2 3.1):8 (3.6 2.5 0.4 0.3 0.2 3.1):4 (3.6 2.5 0.4 0.3 0.2 3.1):4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 31.637,
+      "costUsd": 0.0036518,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 748,
+        "cacheRead": 0,
+        "output": 7004
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

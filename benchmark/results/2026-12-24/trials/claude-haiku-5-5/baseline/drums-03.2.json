@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:30:07.099Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar jazz waltz in 3/4 at quarter = 150. Each bar is laid out on an eighth-note grid (beat 1, &, beat 2, &, beat 3, &):\n\n- **Ride** on every beat (1, 2, 3).\n- **Hi-hat foot** on beat 2.\n- **Kick** lightly on beat 1.\n- **Snare comments** on different eighth-note spots, changing from bar to bar:\n\n| Bar | Snare comments |\n|---|---|\n| 1 | \"and\" of 3 |\n| 2 | \"and\" of 2 |\n| 3 | beat 3 (with ride) |\n| 4 | \"and\" of 1, \"and\" of 3 |\n| 5 | \"and\" of 2, \"and\" of 3 |\n| 6 | \"and\" of 1 |\n| 7 | \"and\" of 1, \"and\" of 2 |\n| 8 | beat 3 (with ride), a closing hit |\n\nThe notation uses General MIDI drum numbers as note values: 36 kick, 38 snare, 44 pedal hi-hat, 51 ride. I haven't been able to render this in alphaTab, so check the percussion mapping and the track header against your version.\n\n```alphatex\n\\title \"Jazz Waltz Groove\"\n\\tempo 150\n\\track \"Drums\"\n\\staff {score}\n\\ts 3 4\n:8 (36.1 51.1) r (44.1 51.1) r 51.1 38.1 |\n(36.1 51.1) r (44.1 51.1) 38.1 51.1 r |\n(36.1 51.1) r (44.1 51.1) r (38.1 51.1) r |\n(36.1 51.1) 38.1 (44.1 51.1) r 51.1 38.1 |\n(36.1 51.1) r (44.1 51.1) 38.1 51.1 38.1 |\n(36.1 51.1) 38.1 (44.1 51.1) r 51.1 r |\n(36.1 51.1) 38.1 (44.1 51.1) 38.1 51.1 r |\n(36.1 51.1) r (44.1 51.1) r (38.1 51.1) r\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 29.22,
+      "costUsd": 0.0033361000000000003,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 732,
+        "cacheRead": 0,
+        "output": 6379
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

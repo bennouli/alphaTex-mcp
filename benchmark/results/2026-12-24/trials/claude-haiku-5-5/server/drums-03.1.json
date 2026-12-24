@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:13:12.522Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The 8-bar jazz waltz groove in 3/4 at 150 BPM validates and renders correctly.\n\n- **Ride (51):** on every beat, with the kick (36) on beat 1 and the foot hi-hat (44) on beat 2.\n- **Kick:** a plain 36 on beat 1, with no accent, so it stays light.\n- **Snare comments:** each bar varies. Bar 2 has a ghost snare on beat 3, bar 3 a full snare on beat 3, bar 4 a ghost on the \"and\" of 3, bar 6 a ghost on the \"and\" of 2, and bar 7 a full snare on beat 3. Bar 5 is the plain pattern.\n- **Ending:** bar 8 uses a crash (49) on beat 1 with an accented snare on beat 3.\n\n```alphatex\n\\title (\"Jazz Waltz Groove\")\n\\tempo (150)\n\\track (\"Drums\") { instrument percussion }\n\\clef (neutral)\n\\ts (3 4) :4 (36 51) (44 51) 51 |\n:4 (36 51) (44 51) (38{g} 51).4 |\n:8 (36 51) 51 (44 51) 51 :4 (38 51) |\n:4 (36 51) (44 51) :8 51 (38{g} 51) |\n:4 (36 51) (44 51) 51 |\n:4 (36 51) :8 (44 51) 38{g} :4 51 |\n:8 (36 51) 51 :4 (44 51) :4 (38 51) |\n:4 (36 49) (44 51) (38{ac} 49).4 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 21.146,
+      "costUsd": 0.005232779999999999,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 13533,
+        "cacheRead": 36368,
+        "output": 4323
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

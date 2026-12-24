@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:09:40.244Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here are 8 bars at 112 BPM. The riff sits on the open A string, with full-step bends, bend-and-releases and one slight blues bend on G.\n\n| Bars | Guitar | Bass and drums |\n|---|---|---|\n| 1–2 | Main palm-muted riff, answered by a chromatic drop | Bass doubles it low, over a straight backbeat |\n| 3–4 | Riff again, then G5 and C5 into a bend and release | Short snare and tom fill |\n| 5–6 | Riff with a higher bend (G to A) | Crash marks the second half |\n| 7–8 | F5 and G5 push, then a descending lick ending on A5 | Tom run into a final crash |\n\nWhere the guitar bends D up to E, the bass mostly plays D and then E as separate notes. This keeps the low end tight.\n\nThe score uses alphaTab's percussion articulation names, so use a recent version (1.6 or later). I haven't been able to render or play it here.\n\n```alphatex\n\\title \"Open A\"\n\\tempo 112\n\n\\track \"Distortion Guitar\" \"Gtr.\"\n\\staff {tabs}\n\\instrument 30\n\\tuning E4 B3 G3 D3 A2 E2\n\\ts 4 4\n// Bar 1\n0.5.8{pm} 0.5.8{pm} 3.5.8 0.5.8{pm} 5.5.8 0.5.8{pm} 7.3.4{b (0 4)} |\n// Bar 2\n0.5.8{pm} 0.5.8{pm} 3.5.8 0.5.8{pm} 6.5.16 5.5.16 3.5.8 5.4.4{b (0 1)} |\n// Bar 3\n0.5.8{pm} 0.5.8{pm} 3.5.8 0.5.8{pm} 5.5.8 0.5.8{pm} 7.3.4{b (0 4)} |\n// Bar 4\n(3.6 5.5).4 (3.5 5.4).4 7.3.2{b (0 4 0)} |\n// Bar 5\n0.5.8{pm} 0.5.8{pm} 3.5.8 0.5.8{pm} 5.5.8 0.5.8{pm} 8.2.4{b (0 4)} |\n// Bar 6\n0.5.8{pm} 0.5.8{pm} 3.5.8 0.5.8{pm} 5.3.8 7.3.4{b (0 4 0)} 5.3.8 |\n// Bar 7\n(1.6 3.5).4 (1.6 3.5).8 (3.6 5.5).8 (3.6 5.5).4 7.3.4{b (0 4)} |\n// Bar 8\n7.3.4{b (0 4 0)} 5.3.8 7.4.8 5.4.8 3.5.8 (0.5{v} 2.4{v}).4\n\n\\track \"Electric Bass\" \"Bass\"\n\\staff {tabs}\n\\instrument 33\n\\tuning G2 D2 A1 E1\n// Bar 1\n0.3.8 0.3.8 3.3.8 0.3.8 5.3.8 0.3.8 5.3.8 7.3.8 |\n// Bar 2\n0.3.8 0.3.8 3.3.8 0.3.8 6.3.16 5.3.16 3.3.8 3.4.4 |\n// Bar 3\n0.3.8 0.3.8 3.3.8 0.3.8 5.3.8 0.3.8 5.3.8 7.3.8 |\n// Bar 4\n3.4.4 3.3.4 5.3.8 7.3.4 5.3.8 |\n// Bar 5\n0.3.8 0.3.8 3.3.8 0.3.8 5.3.8 0.3.8 3.4.8 0.3.8 |\n// Bar 6\n0.3.8 0.3.8 3.3.8 0.3.8 3.3.8 5.3.8 7.3.8 3.3.8 |\n// Bar 7\n1.4.4 1.4.8 3.4.8 3.4.4 5.3.8 7.3.8 |\n// Bar 8\n5.3.8 7.3.8 3.3.8 0.3.8 3.4.8 3.3.8 0.3.4\n\n\\track \"Drum Kit\" \"Drums\"\n\\instrument percussion\n\\clef neutral\n\\articulation defaults\n// Bar 1\n(\"Kick (hit)\" \"Crash high (hit)\").8 \"Hi-Hat (closed)\".8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 |\n// Bar 2\n(\"Kick (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (open)\".8 |\n// Bar 3\n(\"Kick (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 |\n// Bar 4\n(\"Kick (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 \"Snare (hit)\".16 \"Snare (hit)\".16 \"Low Tom (hit)\".16 \"Very Low Tom (hit)\".16 |\n// Bar 5\n(\"Kick (hit)\" \"Crash high (hit)\").8 \"Hi-Hat (closed)\".8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 |\n// Bar 6\n(\"Kick (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (closed)\".8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Hi-Hat (open)\".8 |\n// Bar 7\n(\"Kick (hit)\" \"Crash high (hit)\").4 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Hi-Hat (closed)\").8 (\"Kick (hit)\" \"Crash high (hit)\").4 (\"Snare (hit)\" \"Hi-Hat (closed)\").8 \"Snare (hit)\".16 \"Snare (hit)\".16 |\n// Bar 8\n(\"Kick (hit)\" \"Crash high (hit)\").4 \"Snare (hit)\".16 \"Snare (hit)\".16 \"High Tom (hit)\".16 \"High Tom (hit)\".16 \"Low Tom (hit)\".16 \"Low Tom (hit)\".16 \"Very Low Tom (hit)\".16 \"Very Low Tom (hit)\".16 (\"Kick (hit)\" \"Crash high (hit)\").4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 44.435,
+      "costUsd": 0.07287,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 704,
+        "cacheRead": 0,
+        "output": 7005
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

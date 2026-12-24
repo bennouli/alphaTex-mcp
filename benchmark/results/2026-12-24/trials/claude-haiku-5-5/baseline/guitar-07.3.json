@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-07",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:55:24.658Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a 4-bar E-minor shred lick at 180 BPM. Each bar has three sixteenth-note beats and one quintuplet beat (5 notes in one quarter). It uses hammer-ons, pull-offs, and slides, and ends on a held bent note across beats 3-4 of bar 4.\n\n```alphatex\n\\title \"Shred Lick\"\n\\tempo 180\n\\track \"Dist Guitar\"\n.\n:16 12.2 15.2{h} 12.2{p} 15.2{h} 17.2{sl} 19.2 17.2{p} 15.2 14.2{tu 5} 15.2{h} 14.2{p} 12.2 10.2{p} 12.2 14.2{h} 12.2{p} 14.2{h} |\n17.1 19.1{h} 17.1{p} 15.1 12.1{sl} 15.1 14.1{p} 12.1 15.1{tu 5} 17.1 19.1{h} 17.1{p} 15.1 14.1 15.1{h} 14.1{p} 12.1 |\n14.2 17.2{h} 14.2{p} 12.2 15.2 17.2{h} 19.2{h} 17.2{p} 19.2{tu 5} 17.2{p} 15.2 17.2{h} 19.2{h} 19.2{sl} 22.2 19.2{p} 17.2 |\n17.1 19.1{h} 17.1{p} 15.1 14.1{tu 5} 15.1{h} 17.1 15.1{p} 14.1 :2 15.1{b (0 4)}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 40.142,
+      "costUsd": 0.0048201,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 752,
+        "cacheRead": 0,
+        "output": 9339
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

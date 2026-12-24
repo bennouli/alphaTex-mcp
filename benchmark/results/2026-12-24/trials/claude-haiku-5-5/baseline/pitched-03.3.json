@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:05:57.199Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar tune in G major, 3/4, with a one-quarter pickup on D and a half note on G to finish. I couldn't confirm alphaTex's tie and slur syntax, so the melody uses only quarter and eighth notes and has no ties or slurs.\n\n```alphatex\n\\title \"Folk Tune in G\"\n\\tempo 96\n\\tuning g3 d4 a4 e5\n\\time 3/4\n\\key G\n\\clef G2\n0.3:4 | 5.3:4 2.2:8 3.2:8 2.2:4 | 0.2:4 2.2:8 3.2:8 5.2:4 | 3.2:8 2.2:8 0.2:4 2.3:4 | 4.3:4 2.3:4 0.3:4 | 5.3:4 2.2:4 5.2:4 | 7.2:4 5.2:8 3.2:8 2.2:4 | 2.2:4 0.2:8 2.2:8 5.3:4 | 2.2:4 5.3:2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 29.526,
+      "costUsd": 0.0033547000000000004,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 725,
+        "cacheRead": 0,
+        "output": 6419
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

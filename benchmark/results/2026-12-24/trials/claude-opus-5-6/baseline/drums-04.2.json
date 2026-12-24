@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:31:30.022Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a funk groove at 96 bpm. I haven't rendered or played it back.\n\n- **Hands (voice 1):** Sixteenth-note hi-hat with accented snare backbeats on 2 and 4 and soft ghost notes in between.\n- **Feet (voice 2):** A syncopated kick that mostly alternates between two patterns. It gets busier in bars 5 and 7.\n- **Open hi-hat:** It lands on the \"&\" of 4 in bars 1, 3 and 5. It also opens on the \"&\" of 1 and 4 in bar 4, the \"&\" of 3 in bar 7, and just before the fill in bar 8. Close it on the next stroke each time.\n- **Form:** Bars 1–4 set up the groove, and a crash opens the second half at bar 5. In bar 8 the fill takes beats 3 and 4, moving from snare down the toms over quarter-note kicks. It leads back to bar 1 if you loop it.\n\n```alphatex\n\\title \"Funk Groove\"\n\\subtitle \"Drum kit, two voices\"\n\\tempo 96\n.\n// 42 closed hi-hat, 46 open hi-hat, 38 snare, 36 kick\n// 49 crash, 48 high tom, 47 mid tom, 43 floor tom\n\\track \"Drums\"\n\\staff {score}\n\\instrument percussion\n\\clef neutral\n\\voice\n// Hands\n\\ts 4 4\n\\section \"Groove\"\n:16 (42) {dy f} 42 42 42 (42 38{ac}) 42 42 (42 38{g}) 42 (42 38{g}) 42 42 (42 38{ac}) 42 46 42 |\n:16 42 42 42 42 (42 38{ac}) 42 42 42 42 (42 38{g}) 42 (42 38{g}) (42 38{ac}) 42 42 (42 38{g}) |\n:16 42 42 42 42 (42 38{ac}) 42 42 (42 38{g}) 42 (42 38{g}) 42 42 (42 38{ac}) 42 46 42 |\n:16 42 42 46 42 (42 38{ac}) 42 42 (42 38{g}) 42 (42 38{g}) 42 42 (42 38{ac}) 42 46 42 |\n\\section \"Variation\"\n(49).8 :16 42 42 (42 38{ac}) 42 42 42 42 42 42 (42 38{g}) (42 38{ac}) 42 46 42 |\n:16 42 42 42 42 (42 38{ac}) 42 42 42 42 (42 38{g}) 42 (42 38{g}) (42 38{ac}) 42 42 (42 38{g}) |\n:16 42 42 42 42 (42 38{ac}) 42 42 42 42 (42 38{g}) 46 42 (42 38{ac}) 42 42 (42 38{g}) |\n\\section \"Fill\"\n:16 42 42 42 42 (42 38{ac}) 42 46 42 38{ac} 38{g} 38{g} 38{ac} 48 47 43 43{ac}\n\\voice\n// Feet\n(36).8 {dy f} (36).8 r.4 r.8 (36).16 (36).16 r.4 |\n(36).8{d} (36).16 r.8{d} (36).16 r.8 (36).8 r.4 |\n(36).8 (36).8 r.4 r.8 (36).16 (36).16 r.4 |\n(36).8 (36).8 r.4 r.8 (36).16 (36).16 r.8{d} (36).16 |\n(36).8 (36).8 r.8{d} (36).16 r.16 (36).16 (36).8 r.4 |\n(36).8{d} (36).16 r.8{d} (36).16 r.8 (36).8 r.4 |\n(36).8 (36).8 r.8{d} (36).16 r.8 (36).8 r.4 |\n(36).8 (36).8 r.4 (36).4 (36).4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 43.654,
+      "costUsd": 0.10387199999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 723,
+        "cacheRead": 0,
+        "output": 4904
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

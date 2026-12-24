@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:19:12.409Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Harbor Light** (slow ballad, G major, 6/8, dotted quarter = 60, no pickup)\n\n| Bar | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Chord | G | Em | C | D | Em | C | D | G |\n| Lyric | Pale moon | drift free~ | ~dark | the sea | Your name | my guide~ | ~come | home~ |\n\nThe `~` marks a tie. I could not check this notation against alphaTab's parser, so the tie, chord, and lyric syntax may need small adjustments.\n\n```alphatex\n\\title \"Harbor Light\"\n\\subtitle \"Slow Ballad\"\n\\tempo 40\n\\ts 6 8\n\\ks G\n\\track \"Voice\"\n.\n:4. 3.1 {ch \"G\" txt \"Pale\"} 7.1 {txt \"moon\"} |\n7.1 {ch \"Em\" txt \"drift\"} 10.1 {txt \"free\" tie} |\n10.1 {ch \"C\" tie} 8.1 {txt \"dark\"} |\n5.1 {ch \"D\" txt \"the\"} 2.1 {txt \"sea\"} |\n7.1 {ch \"Em\" txt \"Your\"} 12.1 {txt \"name\"} |\n12.1 {ch \"C\" txt \"my\"} 8.1 {txt \"guide\" tie} |\n8.1 {ch \"D\" tie} 10.1 {txt \"come\"} |\n3.1 {ch \"G\" txt \"home\" tie} 3.1 {tie}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 107.822,
+      "costUsd": 0.0116627,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 735,
+        "cacheRead": 0,
+        "output": 23031
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

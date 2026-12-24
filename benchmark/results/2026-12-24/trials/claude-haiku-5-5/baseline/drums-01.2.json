@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:28:51.236Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar straight rock beat at 110 BPM. Kick (36) and snare (38) alternate on the beats with closed hi-hat (42) on every eighth note. Bar 4 ends with a sixteenth-note tom fill, bar 8 with a bigger sixteenth-note fill, and crashes (49) land on beat 1 of bars 1 and 5.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 110\n\\track \"Drums\" \"Dr\"\n\\staff {score}\n\\ts 4 4\n.\n:8 (36.1 42.1 49.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 :16 (36.1 38.1) 38.1 38.1 47.1 47.1 50.1 50.1 43.1 |\n:8 (36.1 42.1 49.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:16 (36.1 38.1) 38.1 38.1 38.1 47.1 47.1 47.1 47.1 50.1 50.1 50.1 50.1 43.1 43.1 43.1 (36.1 43.1) |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 21.157,
+      "costUsd": 0.0024861,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 742,
+        "cacheRead": 0,
+        "output": 4675
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

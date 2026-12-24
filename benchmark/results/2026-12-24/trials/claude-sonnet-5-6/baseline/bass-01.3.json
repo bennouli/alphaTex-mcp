@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:57:53.946Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Funk Bass in E (4 bars, ♩= 100)\n\nStandard 4-string tuning (E A D G). `x` = dead note, `r` = 16th rest, `/` = slide.\n\n```\nBar 1\n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a\nG|------------|------------|------------|------------|\nD|---------2--|------------|------2--x--|------------|\nA|------------|---------x--|5-----------|------------|\nE|0-----x-----|---0--------|------------|---3--4-----|\n      r         r     r        r         r        r\n\nBar 2\n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a\nG|------------|------------|------------|------------|\nD|---------2--|---x--5-----|---2--x-----|------------|\nA|------------|------------|---------5--|---7--5--2--|\nE|0-----x-----|------------|------------|------------|\n      r         r        r   r           r\n\nBar 3\n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a\nG|------------|------------|------------|------------|\nD|---------2--|------------|------2--x--|------------|\nA|------------|---------x--|5-----------|------------|\nE|0-----x-----|---0--------|------------|---5--6-----|\n      r         r     r        r         r        r\n\nBar 4\n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a\nG|------------|------------|0-----x-----|------------|\nD|---------2--|---5--x--2--|---------5--|------------|\nA|------------|------------|------------|---5/-7-----|\nE|0-----x-----|------------|------------|------------|\n      r         r              r         r\n```\n\n**Playing tips**\n- **The one:** Hit the open E hard on beat 1 of every bar.\n- **Rests:** Mute with both hands so the gaps are completely silent.\n- **Dead notes:** Rest your fretting fingers lightly on the string and pluck as usual.\n- **Final slide:** Pluck the D (5th fret) and slide up to E (7th fret) without plucking again. Let it ring for an 8th note, then loop back to bar 1.\n\n**alphaTex**\n\n```alphatex\n\\title \"Funk in E\"\n\\tempo 100\n.\n\\track \"Electric Bass\"\n\\instrument 33\n\\staff {tabs}\n\\tuning (G2 D2 A1 E1)\n\\clef F4\n\\ts (4 4)\n0.4.16 r.16 x.4.16 2.2.16 r.16 0.4.16 r.16 x.3.16 5.3.16 r.16 2.2.16 x.2.16 r.16 3.4.16 4.4.16 r.16 |\n0.4.16 r.16 x.4.16 2.2.16 r.16 x.2.16 5.2.16 r.16 r.16 2.2.16 x.2.16 5.3.16 r.16 7.3.16 5.3.16 2.3.16 |\n0.4.16 r.16 x.4.16 2.2.16 r.16 0.4.16 r.16 x.3.16 5.3.16 r.16 2.2.16 x.2.16 r.16 5.4.16 6.4.16 r.16 |\n0.4.16 r.16 x.4.16 2.2.16 r.16 5.2.16 x.2.16 2.2.16 0.1.16 r.16 x.1.16 5.2.16 r.16 5.3{sl}.16 7.3.8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.367,
+      "costUsd": 0.03818,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 699,
+        "cacheRead": 0,
+        "output": 3538
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

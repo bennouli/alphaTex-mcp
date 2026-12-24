@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:21:03.290Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Morning in C\n\n**3/4, ♩ = 84, standard tuning.** Pluck each bass note with your thumb on beat 1 and let it ring for the whole bar. Play the melody with your index, middle and ring fingers.\n\n```\n    C                  Am                 F                  G\n    1  &  2  &  3  &   1  &  2  &  3  &   1  &  2  &  3  &   1  &  2  &  3  &\ne |-0-----------3--0--|-0-----------0-----|-1-----------1-----|-------------------|\nB |-------1-----------|-------1-----------|-------1--------1--|-3-----0-----3-----|\nG |----0-----0--------|----2-----2-----2--|----2-----2--------|----0-----0-----0--|\nD |-------------------|-------------------|-3-----------------|-------------------|\nA |-3-----------------|-0-----------------|-------------------|-------------------|\nE |-------------------|-------------------|-------------------|-3-----------------|\n\n    C                  Dm                 G7                 C\n    1  &  2  &  3  &   1  &  2  &  3  &   1  &  2  &  3  &   1  &  2  &  3  &\ne |-3-----------0-----|-1-----------1-----|-1-----------------|-0-----------0-----|\nB |-------1-----------|-------3--------3--|-------0-----3--0--|-------1--------1--|\nG |----0-----0-----0--|----2-----2--------|----0-----0--------|----0-----0--------|\nD |-------------------|-0-----------------|-------------------|-------------------|\nA |-3-----------------|-------------------|-------------------|-3-----------------|\nE |-------------------|-------------------|-3-----------------|-------------------|\n```\n\n**Playing tips**\n- Hold each chord shape for the full bar so the bass and upper notes sustain.\n- In the F bar, lay your index finger flat across the top two strings at fret 1.\n- Bring out the first melody note of each bar a little, and slow down slightly in bars 7 and 8.\n\nIn the alphaTex below, the melody and bass are written as separate voices:\n\n```alphatex\n\\title \"Morning in C\"\n\\tempo 84\n.\n\\track \"Acoustic Guitar\"\n\\staff {score tabs}\n\\ts 3 4\n\n\\voice\n// Melody\n:8 0.1 0.3 1.2 0.3 3.1 0.1 |\n0.1 2.3 1.2 2.3 0.1 2.3 |\n1.1 2.3 1.2 2.3 1.1 1.2 |\n3.2 0.3 0.2 0.3 3.2 0.3 |\n3.1 0.3 1.2 0.3 0.1 0.3 |\n1.1 2.3 3.2 2.3 1.1 3.2 |\n1.1 0.3 0.2 0.3 3.2 0.2 |\n0.1 0.3 1.2 0.3 0.1 1.2\n\n\\voice\n// Bass\n:2 3.5{d} |\n0.5{d} |\n3.4{d} |\n3.6{d} |\n3.5{d} |\n0.4{d} |\n3.6{d} |\n3.5{d}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 19.935,
+      "costUsd": 0.033374,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 705,
+        "cacheRead": 0,
+        "output": 3055
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:24:11.304Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Twin lead in E minor**, 4/4 at 120 BPM. Guitar 2 follows Guitar 1 a diatonic third lower, with the same rhythm. In standard tuning, Guitar 1 stays on the high E string and Guitar 2 on the B string.\n\n```\nBars 1-2       1  &  2     &  3  &  4  &    1     &  2  &  3     4\nGtr 1  e|----|-12-14-15----14-12-10-7--|-8--------10-12----14----|\nGtr 2  B|----|-13-15-17----15-13-12-8--|-10-------12-13----15----|\n\nBars 3-4       1 trip let 2  trip let 3 trip let 4 trip let    1     2     3 (half note)\nGtr 1  e|----|-12-14-15-14-15-17-15-17-19-17-19-17-|-15----12----14b15~----|\nGtr 2  B|----|-13-15-17-15-17-19-17-19-20-19-20-19-|-17----13----15b17~----|\n```\n\nBar 3 is the eighth-note triplet run. For the final bend, Guitar 1 bends a **half step** (F♯ to G) while Guitar 2 bends a **whole step** (D to E). The different bend sizes keep the harmony in key and land it on E and G, so it resolves to E minor. Match the speed of the two bends and the vibrato closely.\n\n```alphatex\n\\title \"Twin Lead in E Minor\"\n\\tempo 120\n.\n\\track \"Guitar 1\"\n\\staff {tabs}\n\\instrument 30\n\\ks eminor\n\\ts 4 4\n12.1.8 14.1.8 15.1.4 14.1.8 12.1.8 10.1.8 7.1.8 |\n8.1.4{d} 10.1.8 12.1.4 14.1.4 |\n12.1.8{tu 3} 14.1.8{tu 3} 15.1.8{tu 3} 14.1.8{tu 3} 15.1.8{tu 3} 17.1.8{tu 3} 15.1.8{tu 3} 17.1.8{tu 3} 19.1.8{tu 3} 17.1.8{tu 3} 19.1.8{tu 3} 17.1.8{tu 3} |\n15.1.4 12.1.4 14.1.2{b (0 2) v}\n\n\\track \"Guitar 2\"\n\\staff {tabs}\n\\instrument 30\n\\ks eminor\n\\ts 4 4\n13.2.8 15.2.8 17.2.4 15.2.8 13.2.8 12.2.8 8.2.8 |\n10.2.4{d} 12.2.8 13.2.4 15.2.4 |\n13.2.8{tu 3} 15.2.8{tu 3} 17.2.8{tu 3} 15.2.8{tu 3} 17.2.8{tu 3} 19.2.8{tu 3} 17.2.8{tu 3} 19.2.8{tu 3} 20.2.8{tu 3} 19.2.8{tu 3} 20.2.8{tu 3} 19.2.8{tu 3} |\n17.2.4 13.2.4 15.2.2{b (0 4) v}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.975,
+      "costUsd": 0.03926999999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 704,
+        "cacheRead": 0,
+        "output": 3645
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

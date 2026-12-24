@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:45:11.711Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Slow Snail**\n\nLittle snail, little snail,\nYour home is on your back.\nOh, creep-ing through the grass,\nGood-night, slow snail, go home.\n\n```alphatex\n\\title \"Slow Snail\"\n\\subtitle \"A Children's Song\"\n\\tempo 90\n\\ts 3 4\n\\clef G2\n\\tuning piano\n\\track \"Voice\"\n\\lyrics \"Lit- tle snail, lit- tle snail, your home is on your back. Oh, creep- ing through the grass, good- night, slow snail, go home.\"\n.\nC4.4 E4.4 G4.4 | C5.4 G4.4 E4.4 | D4.4 F4.4 A4.4 | E4.4 D4.4 C4.4 |\nG4.4 A4.4 G4.4 | F4.4 E4.4 D4.4 | E4.4 F4.4 E4.4 | G4.4 E4.4 C4.4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 31.932,
+      "costUsd": 0.0035153,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 703,
+        "cacheRead": 0,
+        "output": 6749
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

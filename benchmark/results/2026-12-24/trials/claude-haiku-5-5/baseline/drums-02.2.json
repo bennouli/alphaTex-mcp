@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-02",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:29:28.799Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a 4-bar slow blues shuffle in 4/4 at 66 BPM. Each beat is a triplet of eighths with the ride on positions 1 and 3, the kick on beats 1 and 3, and the snare on beats 2 and 4. Bar 4 replaces the last beat's ride with a triplet tom-and-snare fill. Drums use General MIDI note numbers (kick 36, snare 38, low tom 45, mid tom 47, ride 51).\n\n```alphatex\n\\title \"Slow Blues Shuffle\"\n\\bpm 66\n\\ts 4 4\n\\track \"Drum Kit\"\n\\staff {score}\n{tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 |\n\\voice 2\n36.1:4 38.1:4 36.1:4 38.1:4 |\n{tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 |\n36.1:4 38.1:4 36.1:4 38.1:4 |\n{tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 |\n36.1:4 38.1:4 36.1:4 38.1:4 |\n{tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 51.1:8 r:8 51.1:8 {tu 3} 45.1:8 47.1:8 38.1:8 |\n36.1:4 38.1:4 36.1:4 r:4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 24.782,
+      "costUsd": 0.0028934,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 741,
+        "cacheRead": 0,
+        "output": 5490
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

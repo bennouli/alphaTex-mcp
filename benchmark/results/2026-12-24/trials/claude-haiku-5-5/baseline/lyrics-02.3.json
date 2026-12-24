@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:17:48.571Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Down to the Sea** (verse, D major, 4/4)\n\nPickup: *Oh the*\n\n1. riv-er runs\n2. down to the sea\n3. my love is\n4. far from me\n5. wait, my dear,\n6. one more year.\n7. I'll come home\n8. with the tide.\n\nThe guitar uses a steady eighth-note pattern on the open D shape (bass on the D string, then the upper strings), with no chord changes.\n\n```alphatex\n\\title \"Down to the Sea\"\n\\subtitle \"Verse\"\n\\tempo 88\n\\track \"Voice\"\n\\tuning D4\n\\ts 4 4\n\\lyrics \"Oh the riv er runs down to the sea my love is far from me wait my dear one more year I'll come home with the tide\"\n.\n3.1.8 7.1.8 |\n7.1.4 9.1.4 12.1.2 |\n14.1.4 12.1.4 9.1.4 7.1.4 |\n7.1.4 12.1.4 15.1.2 |\n14.1.4 12.1.4 9.1.2 |\n7.1.4 9.1.4 12.1.2 |\n15.1.4 14.1.4 12.1.2 |\n3.1.4 7.1.4 12.1.2 |\n7.1.4 3.1.4 0.1.2 |\n\\track \"Guitar\"\n\\tuning E2 A2 D3 G3 B3 E4\n\\ts 4 4\n.\n3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n0.4.8 2.3.8 3.2.8 2.1.8 0.4.8 2.3.8 3.2.8 2.1.8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 53.626,
+      "costUsd": 0.006123599999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 732,
+        "cacheRead": 0,
+        "output": 11954
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

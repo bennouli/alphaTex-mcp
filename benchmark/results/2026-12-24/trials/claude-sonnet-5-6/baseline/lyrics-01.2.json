@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:45:44.049Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Little Snail\n\nA gentle song in C major with a slow, swaying waltz feel. The first half asks the snail where it's going, and the second half coaxes it out after the rain.\n\n> Little snail, where do you go?\n> House on your back, creeping so slow.\n> Pit, pat, the rain, peep out again!\n> Show me your two little horns, hello!\n\nThe melody stays between middle C and the C above it, moving mostly by step or small skips. Bar 4 pauses on D, so it sounds like a question, and bar 8 comes home to C. There are 32 notes for 32 syllables.\n\n```alphatex\n\\title \"Little Snail\"\n\\tempo 96\n.\n\\track \"Voice\"\n\\staff {score}\n\\tuning piano\n\\instrument \"Choir Aahs\"\n\\lyrics \"Lit-tle snail, where do you go? House on your back, creep-ing so slow. Pit, pat, the rain, peep out a-gain! Show me your two lit-tle horns, hel-lo!\"\n\\ks C\n\\ts 3 4\nG4.4 E4.4 G4.4 |\nA4.4 G4.8 F4.8 E4.4 |\nF4.4 F4.8 E4.8 D4.4 |\nE4.4 F4.8 E4.8 D4.4 |\nG4.4 G4.8 A4.8 G4.4 |\nC5.4 B4.8 A4.8 G4.4 |\nA4.8 A4.8 G4.8 F4.8 E4.8 F4.8 |\nE4.4 D4.4 C4.4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 17.777,
+      "costUsd": 0.026054,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 680,
+        "cacheRead": 0,
+        "output": 2333
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

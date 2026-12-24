@@ -153,9 +153,22 @@ A huge score that passes the first three limits might still exhaust the memory. 
 
 ## Benchmark
 
-<!-- BENCHMARK RESULTS GO HERE: date, model ids, alphaTab version, share of valid scores with and without the server. -->
+Models write more valid scores with the server than without it. Each of 30 requests, such as "an 8-bar jazz waltz for drums", went to three models three times with the server and three times without any tools. A trial passes when the final score is valid and has the tracks, bars and time signatures that were asked for.
 
-No results yet. Whether models write more valid scores with this server than without it has not been measured.
+| Model | Passed without the server | Passed with it | Difference in points (95% interval) |
+| --- | --- | --- | --- |
+| Claude Haiku 5.5 | 12% | 100% | 87.8 (78.9 to 95.6) |
+| Claude Sonnet 5.6 | 88% | 99% | 11.1 (3.3 to 18.9) |
+| Claude Opus 5.6 | 89% | 100% | 11.1 (3.3 to 20.0) |
+
+540 trials on 23 and 24 December 2026, with alphaTab 1.9.0, through Claude Code without its built-in tools. What to keep in mind:
+
+- The server's own checker is the judge. By alphaTab's errors alone, the scores without the server are valid in 23%, 88% and 89% of trials.
+- A trial with the server costs more: 1.7 times as much with Haiku, 2.6 with Sonnet and 3.8 with Opus, by Claude Code's own count.
+- Only Claude models were tested, and nobody judged how the music sounds.
+- The one failure with the server was an answer that ended without the score.
+
+The requests, all answers and the full report are in [benchmark/](benchmark/README.md) and [its results](benchmark/results/2026-12-24/report.md).
 
 ## The alphaTab credit
 

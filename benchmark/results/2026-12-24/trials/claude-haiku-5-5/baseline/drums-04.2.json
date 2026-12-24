@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:30:47.449Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar funk groove at 96 BPM. The hands play closed hi-hat (42) in sixteenths with snare (38) on beats 2 and 4. The feet play kick (36) in two alternating patterns. Open hi-hat (46) appears on the last sixteenth of bars 3 and 7. Bar 8 drops the hi-hat for a snare-and-tom fill (50, 47, 43) over the final beats, with the kick on 1, 3, and the \"and\" of 4.\n\n```alphatex\n\\title \"Funk Groove\"\n\\tempo 96\n\\track \"Drums\"\n\\ts 4 4\n\\staff {score}\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 \\voice :16 36.1 r r 36.1 r r r r r r 36.1 r r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 \\voice :16 36.1 r r r r r 36.1 r 36.1 r r 36.1 r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 46.1 \\voice :16 36.1 r r 36.1 r r r r r r 36.1 r r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 \\voice :16 36.1 r r r r r 36.1 r 36.1 r r 36.1 r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 \\voice :16 36.1 r r 36.1 r r r r r r 36.1 r r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 \\voice :16 36.1 r r r r r 36.1 r 36.1 r r 36.1 r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 46.1 \\voice :16 36.1 r r 36.1 r r r r r r 36.1 r r r r r |\n:16 42.1 42.1 42.1 42.1 (42.1 38.1) 42.1 42.1 42.1 38.1 38.1 50.1 50.1 47.1 47.1 43.1 43.1 \\voice :16 36.1 r r r r r r r 36.1 r r r 36.1 r r r |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 36.838,
+      "costUsd": 0.0043548,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 748,
+        "cacheRead": 0,
+        "output": 8410
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

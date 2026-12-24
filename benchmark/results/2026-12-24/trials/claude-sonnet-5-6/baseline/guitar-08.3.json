@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:57:00.674Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is **\"Porch Step Shuffle\"**, a bright tune in G at 112 BPM, played with straight eighths. It has a one-quarter-note pickup followed by 8 full bars.\n\n| Bars | Chords | What happens |\n|---|---|---|\n| Pickup | none | A single D leads in |\n| 1–4 | G, G, C, D | The opening phrase ends unresolved on D |\n| 5–8 | G, C, D, G | The theme returns and lands on a full G chord |\n\n- **Hammer-ons** give the tune its twang, for example open E to G on the top string in bar 1.\n- **Slides** are in bar 3 (G to A on the top string) and bar 7 (A to B on the G string).\n- **Dotted rhythms** are dotted-eighth and sixteenth pairs, which give it a skipping feel.\n\nLet the bass notes ring under the melody wherever your fingers allow. You can paste the score below into the alphaTab playground to see and hear it.\n\n```alphatex\n\\title \"Porch Step Shuffle\"\n\\tempo 112\n.\n\\track \"Acoustic Guitar\"\n\\staff {tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 25\n\n// Pickup\n\\ac \\ks G \\ts 4 4\n3.2.4 |\n\n// Bar 1\n(3.6 0.2).4{ch \"G\"} 0.2.8{d} 3.2.16 (0.4 0.1{h}).8 3.1.8 3.1.4 |\n\n// Bar 2\n(3.6 3.1).8{d} 0.1.16 3.2.4 (0.4 0.3{h}).8 2.3.8 0.2.4 |\n\n// Bar 3\n(3.5 0.1).4{ch \"C\"} 0.1.8{d} 3.1.16 (2.4 3.1{sl}).8 5.1.8 3.1.4 |\n\n// Bar 4\n(0.4 2.1).4{ch \"D\"} 3.2.8{d} 2.1.16 (0.5 2.3).4 3.2.4 |\n\n// Bar 5\n(3.6 0.2).4{ch \"G\"} 0.2.8{d} 3.2.16 (0.4 0.1{h}).8 3.1.8 3.1.4 |\n\n// Bar 6\n(3.5 3.1).8{d ch \"C\"} 5.1.16 3.1.4 (2.4 0.1).4 1.2{h}.8 3.2.8 |\n\n// Bar 7\n(0.4 2.1).4{ch \"D\"} 3.2.8{d} 2.1.16 (0.5 3.2).4 2.3{sl}.8 4.3.8 |\n\n// Bar 8\n(3.6 0.3).8{d ch \"G\"} 0.2.16 3.1.4 (3.6 2.5 0.4 0.3 0.2 3.1).2{bd 60}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.633,
+      "costUsd": 0.036868,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 711,
+        "cacheRead": 0,
+        "output": 3402
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:17:08.320Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "I wrote \"The Little Snail\": one singing voice in C major, 8 bars of 3/4, with one syllable under each of the 24 quarter notes. It validates with no errors or warnings, and the render shows the lyrics lining up under the notes.\n\n```alphatex\n\\title (\"The Little Snail\")\n\\tempo (100)\n\\track (\"Voice\") { instrument voiceoohs }\n\\staff {score}\n\\ts (3 4)\n\\lyrics \"Lit- tle snail climb up high Round the gar- den slow slow Hap- py snail shell so bright way- ho way- ho good night\"\nC4.4 E4 G4 | E4 G4 C5 | G4 F4 E4 | D4 C4 B3 | G4 G4 A4 | E5 D5 C5 | G4 E4 G4 | E4 D4 C4 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 6,
+      "seconds": 31.066,
+      "costUsd": 0.00660111,
+      "tokens": {
+        "input": 12,
+        "cacheWrite": 14359,
+        "cacheRead": 51011,
+        "output": 6436
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

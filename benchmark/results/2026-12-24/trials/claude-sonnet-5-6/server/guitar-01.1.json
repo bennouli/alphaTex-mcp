@@ -1,0 +1,53 @@
+{
+  "key": {
+    "prompt": "guitar-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:01:36.762Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a 4-bar riff in E minor at 120 BPM, in standard tuning. It passes validation with no errors or warnings.\n\n- **Bar 1:** open-E chugs with a G to A hammer-on (frets 3 to 5), ending on a G5 stab.\n- **Bar 2:** the hammer-on moves to the A string (A to B), followed by a held A5.\n- **Bar 3:** the bar 1 idea again, climbing to C5 and then dropping to B5.\n- **Bar 4:** one last hammer-on, then a slide from D5 up into a ringing E5.\n\n**Playing it:** palm-mute the single notes and let the power chords open up. Pick only the first note of each hammer-on. For the last move, pick the D5 and slide up two frets without picking again. If you'd like to pick the E5 too, change both `{sl}` to `{ss}`.\n\n```alphatex\n\\title (\"E Minor Grinder\")\n\\tempo (120)\n\\track (\"Guitar\") { instrument distortionguitar }\n\\staff {tabs}\n\\tuning (E4 B3 G3 D3 A2 E2)\n:8 0.6{pm} 0.6{pm} 3.6{h pm} 5.6 0.6{pm} 0.6{pm} 0.6{pm} (3.6 5.5) |\n0.6{pm} 0.6{pm} 0.5{h pm} 2.5 0.6{pm} 0.6{pm} (5.6 7.5).4 |\n:8 0.6{pm} 0.6{pm} 3.6{h pm} 5.6 0.6{pm} 0.6{pm} (8.6 10.5) (7.6 9.5) |\n0.6{pm} 0.6{pm} 3.6{h pm} 5.6 (5.5{sl} 7.4{sl}) (7.5 9.4).4{d} |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 4,
+      "seconds": 17.117,
+      "costUsd": 0.0678663,
+      "tokens": {
+        "input": 8,
+        "cacheWrite": 10390,
+        "cacheRead": 19403,
+        "output": 2435
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

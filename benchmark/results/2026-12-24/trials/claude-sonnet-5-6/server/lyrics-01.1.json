@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:28:22.743Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is **\"Little Snail\"**, a song for one voice in C major, 8 bars in 3/4, with one syllable on each note. It passes validation with no errors or warnings.\n\n**Words**\n\n> Little snail, round and slow,\n> carry your house as you go.\n> Moon's in the sky, day says good-bye,\n> curl up in your shell.\n\nThe tune stays between middle C and the C above. The first half pauses on D, like a question. The second half climbs to the high C for the sky, then steps down to low C as the snail tucks in. The score shows a *forte* marking by default, but sing it gently, as a bedtime song.\n\n```alphatex\n\\title (\"Little Snail\")\n\\tempo (96)\n\\track (\"Voice\") { instrument choiraahs }\n\\staff {score}\n\\ts (3 4) \\ks (C) E4.4{lyrics \"Lit-\"} E4.4{lyrics \"tle\"} G4.4{lyrics \"snail,\"} |\nA4.4{lyrics \"round\"} A4.4{lyrics \"and\"} G4.4{lyrics \"slow,\"} |\nF4.4{lyrics \"car-\"} F4.4{lyrics \"ry\"} A4.4{lyrics \"your\"} |\nG4.4{lyrics \"house\"} F4.8{lyrics \"as\"} E4.8{lyrics \"you\"} D4.4{lyrics \"go.\"} |\nG4.4{lyrics \"Moon's\"} A4.8{lyrics \"in\"} B4.8{lyrics \"the\"} C5.4{lyrics \"sky,\"} |\nA4.4{lyrics \"day\"} G4.8{lyrics \"says\"} A4.8{lyrics \"good-\"} G4.4{lyrics \"bye,\"} |\nF4.4{lyrics \"curl\"} E4.4{lyrics \"up\"} D4.8{lyrics \"in\"} D4.8{lyrics \"your\"} |\nC4.2{d lyrics \"shell.\"} |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 26.037,
+      "costUsd": 0.082805,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 11063,
+        "cacheRead": 32230,
+        "output": 3531
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

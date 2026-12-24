@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:46:29.821Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Lyrics** (pickup: \"Oh my\")\n\n> Oh my / love has gone down the river,\n> where the willow trees grow low.\n> I'll be walking home by sundown,\n> hold me close, my dear.\n\n**Voice:** The melody stays within D4 to B4 and moves mostly by step, falling down at the end of each phrase. The pickup is two eighths on \"Oh my.\" Each bar carries one syllable per quarter note, and bar 8 ends on \"dear\" followed by a quarter rest.\n\n**Guitar:** Chords run D | G | D | Bm | G | A | D | D. Each bar is eight eighth notes picked in a repeating pattern: bass string, then 3, 2, 1, 2, 3, 2, 1. The bass note follows the chord root, so the pattern stays steady while the harmony moves.\n\n```alphatex\n\\title \"Down by the River\"\n\\subtitle \"Verse in D Major, 4/4\"\n\\tempo 84\n\\ts 4 4\n\\track \"Voice\" \"Vx\"\n\\staff {tabs}\n2.1:8 5.1:8 |\n5.1:4 2.1:4 3.2:2 |\n5.1:4 3.1:4 2.1:4 0.1:4 |\n3.2:4 0.1:4 2.1:4 3.1:4 |\n5.1:4 2.1:4 3.2:2 |\n5.1:4 7.1:4 5.1:4 2.1:4 |\n3.1:4 2.1:4 0.1:4 3.2:4 |\n5.1:4 7.1:4 5.1:2 |\n2.1:4 3.2:2 r:4 |\n\\track \"Guitar\" \"Gtr\"\n\\staff {tabs}\nr:8 r:8 |\n0.4:8 2.3:8 3.2:8 2.1:8 3.2:8 2.3:8 3.2:8 2.1:8 |\n0.4:8 0.3:8 0.2:8 3.1:8 0.2:8 0.3:8 0.2:8 3.1:8 |\n0.4:8 2.3:8 3.2:8 2.1:8 3.2:8 2.3:8 3.2:8 2.1:8 |\n4.4:8 4.3:8 3.2:8 2.1:8 3.2:8 4.3:8 3.2:8 2.1:8 |\n0.4:8 0.3:8 0.2:8 3.1:8 0.2:8 0.3:8 0.2:8 3.1:8 |\n2.4:8 2.3:8 2.2:8 0.1:8 2.2:8 2.3:8 2.2:8 0.1:8 |\n0.4:8 2.3:8 3.2:8 2.1:8 3.2:8 2.3:8 3.2:8 2.1:8 |\n0.4:8 2.3:8 3.2:8 2.1:8 3.2:8 2.3:8 3.2:8 2.1:8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 71.273,
+      "costUsd": 0.008073900000000002,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 731,
+        "cacheRead": 0,
+        "output": 15855
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

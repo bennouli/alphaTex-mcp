@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:01:28.745Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar jazz waltz at ♩ = 144, with swung eighths.\n\n**The groove**\n- **Ride:** beats 1, 2, the \"&\" of 2, and 3 (\"ding, ding-a ding\")\n- **Hi-hat (foot):** beat 2\n- **Kick:** beat 1, written as a ghost note so it stays feathered\n\n**Snare comments**\n\n| Bar | Snare on | Character |\n|---|---|---|\n| 1 | & of 2 | gentle opening push |\n| 2 | & of 3 | leads into the next bar |\n| 3 | & of 1 | early answer |\n| 4 | 3 | plain statement closing the first phrase |\n| 5 | & of 2, & of 3 | two offbeats, a bit busier |\n| 6 | & of 1, 3 | call and response |\n| 7 | & of 1, & of 2 | leans across the pulse |\n| 8 | & of 2, 3, & of 3 | small fill back to the top |\n\nPlay the snare comments softer than the ride, so they sound like conversation rather than backbeats. I haven't been able to render or play the alphaTex here.\n\n```alphatex\n\\title \"Jazz Waltz Groove\"\n\\tempo 144\n.\n\\track \"Drums\"\n\\instrument percussion\n\\clef neutral\n\\articulation Ride 51\n\\articulation Snare 38\n\\articulation Kick 36\n\\articulation HHFoot 44\n\\ts 3 4\n\\tf triplet8th\n\n// Bar 1\n(Ride Kick{g}).4 (Ride HHFoot).8 (Ride Snare).8 Ride.4 |\n// Bar 2\n(Ride Kick{g}).4 (Ride HHFoot).8 Ride.8 Ride.8 Snare.8 |\n// Bar 3\n(Ride Kick{g}).8 Snare.8 (Ride HHFoot).8 Ride.8 Ride.4 |\n// Bar 4\n(Ride Kick{g}).4 (Ride HHFoot).8 Ride.8 (Ride Snare).4 |\n// Bar 5\n(Ride Kick{g}).4 (Ride HHFoot).8 (Ride Snare).8 Ride.8 Snare.8 |\n// Bar 6\n(Ride Kick{g}).8 Snare.8 (Ride HHFoot).8 Ride.8 (Ride Snare).4 |\n// Bar 7\n(Ride Kick{g}).8 Snare.8 (Ride HHFoot).8 (Ride Snare).8 Ride.4 |\n// Bar 8\n(Ride Kick{g}).4 (Ride HHFoot).8 (Ride Snare).8 (Ride Snare).8 Snare.8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 18.874,
+      "costUsd": 0.031838000000000005,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 711,
+        "cacheRead": 0,
+        "output": 2899
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:47:41.525Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an eight-bar verse with a one-beat pickup, at an easy 92 bpm. I haven't rendered or played it back.\n\n- **Voice:** The melody runs from D4 to D5. It opens high, comes to rest on \"hill\" over the A chord, then climbs again and settles on the low D at \"still\".\n- **Guitar:** It plays steady eighth notes in standard tuning, with the thumb alternating between two bass strings and the fingers on the top three. It rests during the pickup and ends on a held D chord.\n- **Chords, one per bar:** D, G, D, A, Bm, G, A, D\n\n> When the frost lay white on the miller's lane,\n> and the crows flew over the hill,\n> I could hear your step on the garden stones,\n> and my heart could never be still.\n\n```alphatex\n\\title \"The Miller's Lane\"\n\\subtitle \"Folk song verse\"\n\\tempo 92\n.\n\\track \"Voice\" \"Vo.\"\n\\staff {score}\n\\tuning piano\n\\instrument 53\n\\clef g2\n\\ks d\n\\ts 4 4\n\\ac\nA4.8{lyrics \"When\"} A4.8{lyrics \"the\"} |\nD5.4{lyrics \"frost\"} A4.4{lyrics \"lay\"} F#4.4{lyrics \"white\"} G4.8{lyrics \"on\"} A4.8{lyrics \"the\"} |\nB4.4{d lyrics \"mill-\"} A4.8{lyrics \"er's\"} G4.4{lyrics \"lane,\"} G4.8{lyrics \"and\"} A4.8{lyrics \"the\"} |\nA4.4{lyrics \"crows\"} F#4.4{lyrics \"flew\"} D4.8{lyrics \"o-\"} E4.8{lyrics \"ver\"} F#4.4{lyrics \"the\"} |\nE4.2{lyrics \"hill,\"} r.4 E4.8{lyrics \"I\"} F#4.8{lyrics \"could\"} |\nF#4.4{lyrics \"hear\"} B4.4{lyrics \"your\"} D5.4{lyrics \"step\"} C#5.8{lyrics \"on\"} B4.8{lyrics \"the\"} |\nB4.4{d lyrics \"gar-\"} A4.8{lyrics \"den\"} G4.4{lyrics \"stones,\"} G4.8{lyrics \"and\"} A4.8{lyrics \"my\"} |\nC#5.4{lyrics \"heart\"} A4.4{lyrics \"could\"} G4.8{lyrics \"nev-\"} F#4.8{lyrics \"er\"} E4.4{lyrics \"be\"} |\nD4.2{d lyrics \"still.\"} r.4 |\n\\track \"Acoustic Guitar\" \"Gtr.\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 25\n\\chord \"D\" 2 3 2 0 x x\n\\chord \"G\" 3 0 0 0 2 3\n\\chord \"A\" 0 2 2 2 0 x\n\\chord \"Bm\" 2 3 4 4 2 x\n\\clef g2\n\\ks d\nr.4 |\n0.4{lr}.8{ch \"D\"} 2.3{lr}.8 3.2{lr}.8 2.3{lr}.8 0.5{lr}.8 2.3{lr}.8 2.1{lr}.8 3.2{lr}.8 |\n3.6{lr}.8{ch \"G\"} 0.3{lr}.8 0.2{lr}.8 0.3{lr}.8 0.4{lr}.8 0.3{lr}.8 3.1{lr}.8 0.2{lr}.8 |\n0.4{lr}.8{ch \"D\"} 2.3{lr}.8 3.2{lr}.8 2.3{lr}.8 0.5{lr}.8 2.3{lr}.8 2.1{lr}.8 3.2{lr}.8 |\n0.5{lr}.8{ch \"A\"} 2.3{lr}.8 2.2{lr}.8 2.3{lr}.8 2.4{lr}.8 2.3{lr}.8 0.1{lr}.8 2.2{lr}.8 |\n2.5{lr}.8{ch \"Bm\"} 4.3{lr}.8 3.2{lr}.8 4.3{lr}.8 4.4{lr}.8 4.3{lr}.8 2.1{lr}.8 3.2{lr}.8 |\n3.6{lr}.8{ch \"G\"} 0.3{lr}.8 0.2{lr}.8 0.3{lr}.8 0.4{lr}.8 0.3{lr}.8 3.1{lr}.8 0.2{lr}.8 |\n0.5{lr}.8{ch \"A\"} 2.3{lr}.8 2.2{lr}.8 2.3{lr}.8 2.4{lr}.8 2.3{lr}.8 0.1{lr}.8 2.2{lr}.8 |\n0.4{lr}.8{ch \"D\"} 2.3{lr}.8 3.2{lr}.8 2.3{lr}.8 (0.4 2.3 3.2 2.1).2 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 41.729,
+      "costUsd": 0.10370800000000001,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 705,
+        "cacheRead": 0,
+        "output": 4903
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

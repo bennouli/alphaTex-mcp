@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:21:12.947Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here are 8 bars in A minor at 116 BPM.\n\n| Bars | Section | Content |\n|---|---|---|\n| 1–4 | Main riff | Palm-muted open A with a full-step bend from A to B. Bar 2 adds a chromatic E♭ passing note, and bar 4 ends with a higher bend and a tom fill. |\n| 5–6 | Lift | F5 and G5 chords, each answered by a bend up to the chord's major third. The drums move to open hi-hat. |\n| 7–8 | Return and ending | The main riff comes back, then E5 stabs, a last bend and a held A5. |\n\nThe bass doubles the riff an octave lower. It plays the bent notes unbent, so the guitar's bends stand out against it.\n\n```alphatex\n\\title \"Low Voltage in A Minor\"\n\\tempo 116\n.\n\\track \"Distortion Guitar\" \"Gtr.\"\n\\staff {tabs}\n\\instrument distortionguitar\n\\tuning E4 B3 G3 D3 A2 E2\n\\ts 4 4\n// 1\n0.5{pm}.8 0.5{pm}.8 3.5.8 0.5{pm}.8 7.4{b (0 4)}.4 5.4.8 5.5.8 |\n// 2\n0.5{pm}.8 0.5{pm}.8 3.5.8 0.5{pm}.8 5.5.8 6.5.8 5.5.8 3.5.8 |\n// 3\n0.5{pm}.8 0.5{pm}.8 3.5.8 0.5{pm}.8 7.4{b (0 4)}.4 5.4.8 5.5.8 |\n// 4\n7.3{b (0 4)}.4 5.3.8 7.4.8 5.4{v}.4 5.5.8 3.5.8 |\n// 5\n(1.6 3.5).4 (1.6{pm} 3.5{pm}).8 (1.6{pm} 3.5{pm}).8 5.4{b (0 4)}.4 3.4.8 3.5.8 |\n// 6\n(3.6 5.5).4 (3.6{pm} 5.5{pm}).8 (3.6{pm} 5.5{pm}).8 7.4{b (0 4)}.4 5.4.8 5.5.8 |\n// 7\n0.5{pm}.8 0.5{pm}.8 3.5.8 0.5{pm}.8 7.4{b (0 4)}.4 5.4.8 5.5.8 |\n// 8\n(0.6 2.5).8 (0.6 2.5).8 5.3{b (0 4)}.4 7.4.8 5.4.8 (0.5{v} 2.4{v}).4\n\n\\track \"Electric Bass\" \"Bass\"\n\\staff {tabs}\n\\instrument electricbassfinger\n\\tuning G2 D2 A1 E1\n\\ts 4 4\n// 1\n0.3.8 0.3.8 3.3.8 0.3.8 7.2.4 5.2.8 5.3.8 |\n// 2\n0.3.8 0.3.8 3.3.8 0.3.8 5.3.8 6.3.8 5.3.8 3.3.8 |\n// 3\n0.3.8 0.3.8 3.3.8 0.3.8 7.2.4 5.2.8 5.3.8 |\n// 4\n7.1.4 5.1.8 7.2.8 5.2{v}.4 5.3.8 3.3.8 |\n// 5\n1.4.4 1.4.8 1.4.8 5.2.4 3.2.8 3.3.8 |\n// 6\n3.4.4 3.4.8 3.4.8 7.2.4 5.2.8 5.3.8 |\n// 7\n0.3.8 0.3.8 3.3.8 0.3.8 7.2.4 5.2.8 5.3.8 |\n// 8\n0.4.8 0.4.8 5.1.4 7.2.8 5.2.8 0.3{v}.4\n\n\\track \"Drum Kit\" \"Drums\"\n\\instrument percussion\n\\articulation Kick 36\n\\articulation Snare 38\n\\articulation HatC 42\n\\articulation HatO 46\n\\articulation Crash 49\n\\articulation TomH 48\n\\articulation TomL 45\n\\articulation TomF 43\n\\ts 4 4\n// 1\n(Kick Crash).8 (Kick HatC).8 (Snare HatC).8 HatC.8 (Kick HatC).8 HatC.8 (Snare HatC).8 (Kick HatC).8 |\n// 2\n(Kick HatC).8 (Kick HatC).8 (Snare HatC).8 HatC.8 (Kick HatC).8 HatC.8 (Snare HatC).8 (Kick HatC).8 |\n// 3\n(Kick HatC).8 (Kick HatC).8 (Snare HatC).8 HatC.8 (Kick HatC).8 HatC.8 (Snare HatC).8 (Kick HatC).8 |\n// 4\n(Kick HatC).8 HatC.8 (Snare HatC).8 HatC.8 Snare.16 Snare.16 TomH.16 TomH.16 TomL.16 TomL.16 TomF.16 TomF.16 |\n// 5\n(Kick Crash).8 HatO.8 (Snare HatO).8 (Kick HatO).8 (Kick HatO).8 HatO.8 (Snare HatO).8 (Kick HatO).8 |\n// 6\n(Kick HatO).8 HatO.8 (Snare HatO).8 (Kick HatO).8 (Kick HatO).8 HatO.8 (Snare HatO).8 (Kick HatO).8 |\n// 7\n(Kick Crash).8 (Kick HatC).8 (Snare HatC).8 HatC.8 (Kick HatC).8 HatC.8 (Snare HatC).8 (Kick HatC).8 |\n// 8\n(Kick Snare).8 (Kick Snare).8 (Kick Crash).4 Snare.8 Snare.8 (Kick Crash).4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 34.943,
+      "costUsd": 0.05771,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 704,
+        "cacheRead": 0,
+        "output": 5489
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

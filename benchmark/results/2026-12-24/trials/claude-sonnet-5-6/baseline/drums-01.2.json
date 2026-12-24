@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:29:11.891Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is the 8-bar beat, set at 100 BPM:\n\n| Bars | Content |\n|---|---|\n| 1 | Crash and kick on beat 1, then the basic groove |\n| 2–3 | Basic groove: hi-hat in eighths, snare on 2 and 4, kick on 1, 3 and the \"and\" of 3 |\n| 4 | Small fill in sixteenths on beat 4 (snare, snare, mid tom, floor tom) |\n| 5 | Crash and kick on beat 1, then the groove |\n| 6–7 | Basic groove |\n| 8 | Full-bar sixteenth-note fill moving from snare down the toms, with kick on each beat |\n\nThe crash replaces the hi-hat on beat 1 of bars 1 and 5. The hi-hat also drops out during the fills so your hands are free. I haven't been able to render or play the score here.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 100\n.\n\\track \"Drums\"\n\\instrument percussion\n\\clef neutral\n\\articulation Kick 36\n\\articulation Snare 38\n\\articulation HiHat 42\n\\articulation Crash 49\n\\articulation HighTom 48\n\\articulation MidTom 47\n\\articulation FloorTom 43\n\n// Bar 1\n\\ts 4 4\n(Kick Crash).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 (Snare HiHat).8 HiHat.8 |\n// Bar 2\n(Kick HiHat).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 (Snare HiHat).8 HiHat.8 |\n// Bar 3\n(Kick HiHat).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 (Snare HiHat).8 HiHat.8 |\n// Bar 4: small fill\n(Kick HiHat).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 Snare.16 Snare.16 MidTom.16 FloorTom.16 |\n// Bar 5\n(Kick Crash).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 (Snare HiHat).8 HiHat.8 |\n// Bar 6\n(Kick HiHat).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 (Snare HiHat).8 HiHat.8 |\n// Bar 7\n(Kick HiHat).8 HiHat.8 (Snare HiHat).8 HiHat.8 (Kick HiHat).8 (Kick HiHat).8 (Snare HiHat).8 HiHat.8 |\n// Bar 8: big fill\n(Kick Snare).16 Snare.16 Snare.16 Snare.16 (Kick HighTom).16 HighTom.16 HighTom.16 HighTom.16 (Kick MidTom).16 MidTom.16 MidTom.16 MidTom.16 (Kick FloorTom).16 FloorTom.16 FloorTom.16 FloorTom.16 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 16.582,
+      "costUsd": 0.029542,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 722,
+        "cacheRead": 0,
+        "output": 2665
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

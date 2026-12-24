@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:14:53.397Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's the 8-bar groove. The hi-hat (GM 42, closed) plays steady eighth notes throughout. Kick (36) and snare (38) lock in with it, bars 4 and 5 add a tom fill, the 7/8 bars are grouped 2+2+3, and the piece ends on a crash (49) with the kick and snare.\n\n```alphatex\n\\title \"Progressive Drum Groove\"\n\\tempo 120\n\\track \"Drum Kit\" \"Dr\"\n\\staff {score}\n\\ts 4 4\n.\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) (36.1 42.1) (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) (36.1 42.1) 42.1 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (48.1 42.1) (47.1 42.1) (45.1 42.1) (41.1 42.1) |\n\\ts 7 8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) (38.1 42.1) 42.1 |\n\\ts 4 4 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n(36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 :4 (49.1 38.1 36.1 42.1)\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 28.677,
+      "costUsd": 0.0035259,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 736,
+        "cacheRead": 0,
+        "output": 6757
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "key": {
+    "prompt": "several-03",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:23:50.413Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The score is valid and renders as expected: two distortion guitars in tab, 4/4, 120 BPM, with the second guitar a diatonic third below the first throughout. Bar 2 is twelve eighth-note triplets, and bar 4 ends with a full-tone bend on the D (string 2, fret 3).\n\nThe triplet bar and the bar after it each need their own duration tag. Without `:4` at the start of bar 3, the triplet setting carries over and bar 3 comes out two-thirds long.\n\n```alphatex\n\\title (\"Twin Lead in E minor\")\n\\tempo (120)\n\\track (\"Lead Guitar 1\") { instrument distortionguitar }\n\\staff {tabs}\n:4 0.2.4 3.2.4 5.2.4 3.2.4 | :8{tu 3} 0.2 3.2 5.2 7.2 5.2 3.2 0.2 3.2 5.2 8.2 7.2 5.2 | :4 5.2 3.2 0.2.2 | 3.2.4 0.2.4 3.2{b (0 4)}.2 |\n\\track (\"Lead Guitar 2\") { instrument distortionguitar }\n\\staff {tabs}\n:4 0.3.4 0.2.4 1.2.4 0.2.4 | :8{tu 3} 0.3 0.2 1.2 3.2 1.2 0.2 0.3 0.2 1.2 5.2 3.2 1.2 | :4 1.2 0.2 0.3.2 | 0.2.4 0.3.4 0.2{b (0 4)}.2 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 38.434,
+      "costUsd": 0.007959770000000001,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 16521,
+        "cacheRead": 44257,
+        "output": 8424
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

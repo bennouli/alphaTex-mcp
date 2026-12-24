@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:29:18.620Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is a straight rock beat at 120 BPM (my choice, so adjust `\\tempo` to taste). The kick is on 1, 3 and the \"and\" of 3, with the snare on 2 and 4 and closed hi-hat in eighths.\n\n- **Bars 1 and 5:** a crash replaces the hi-hat on beat 1.\n- **Bar 4:** a short sixteenth-note fill on beat 4, moving from snare to high tom.\n- **Bar 8:** a bigger fill over beats 2 to 4, moving from snare through the high and mid toms to the floor tom. The kick marks each beat of the fill.\n\nWhen looping, the crash in bar 1 resolves the bar 8 fill. I haven't rendered or played the score in alphaTab.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 120\n.\n\\track \"Drums\"\n\\staff {score}\n\\instrument percussion\n\\clef neutral\n\\articulation \"Kick\" 36\n\\articulation \"Snare\" 38\n\\articulation \"Hat\" 42\n\\articulation \"Crash\" 49\n\\articulation \"HighTom\" 48\n\\articulation \"MidTom\" 47\n\\articulation \"FloorTom\" 43\n\\ts 4 4\n:8 (\"Crash\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") (\"Hat\" \"Snare\") \"Hat\" |\n:8 (\"Hat\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") (\"Hat\" \"Snare\") \"Hat\" |\n:8 (\"Hat\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") (\"Hat\" \"Snare\") \"Hat\" |\n:8 (\"Hat\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") :16 \"Snare\" \"Snare\" \"HighTom\" \"HighTom\" |\n:8 (\"Crash\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") (\"Hat\" \"Snare\") \"Hat\" |\n:8 (\"Hat\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") (\"Hat\" \"Snare\") \"Hat\" |\n:8 (\"Hat\" \"Kick\") \"Hat\" (\"Hat\" \"Snare\") \"Hat\" (\"Hat\" \"Kick\") (\"Hat\" \"Kick\") (\"Hat\" \"Snare\") \"Hat\" |\n:8 (\"Hat\" \"Kick\") \"Hat\" :16 (\"Snare\" \"Kick\") \"Snare\" \"Snare\" \"Snare\" (\"HighTom\" \"Kick\") \"HighTom\" \"MidTom\" \"MidTom\" (\"FloorTom\" \"Kick\") \"FloorTom\" \"FloorTom\" \"FloorTom\" |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 17.204,
+      "costUsd": 0.04832399999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 717,
+        "cacheRead": 0,
+        "output": 2129
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

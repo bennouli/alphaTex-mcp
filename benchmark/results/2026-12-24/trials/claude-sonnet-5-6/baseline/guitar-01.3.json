@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:50:20.624Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**E minor riff**, standard tuning, about 100 BPM, played with all downstrokes.\n\n```\n   Bar 1                     Bar 2\n   PM----------------------| PM----------------------|\ne|-------------------------|-------------------------|\nB|-------------------------|-------------------------|\nG|-------------------------|-------------------------|\nD|-------------------------|-------------------------|\nA|-------------------------|-------------------------|\nE|-0--0--0h-3--0--0--6--5--|-0--0--3h-5--0--0--3--2--|\n\n   Bar 3                     Bar 4\n   PM----------------------| PM---------|\ne|-------------------------|-------------------------|\nB|-------------------------|-------------------------|\nG|-------------------------|-------------------------|\nD|-------------------------|-------------7/----9-----|\nA|-------------------------|-------------5/----7-----|\nE|-0--0--0h-3--0--0--8--7--|-0--0--0h-3--------------|\n```\n\n`h` = hammer-on, `/` = slide up (pick the E5 again as you arrive), `PM` = palm mute\n\nBars 1–3 are straight eighths. Bar 4 has four eighths, then two quarter-note power chords (D5 sliding into E5). Lift your palm for those and let the E5 ring.\n\n```alphatex\n\\title \"E Minor Heavy Riff\"\n\\tempo 100\n.\n\\track \"Distorted Guitar\"\n\\instrument 30\n\\tuning E4 B3 G3 D3 A2 E2\n\\ts 4 4\n\\ks Eminor\n:8 0.6{pm} 0.6{pm} 0.6{h pm} 3.6{pm} 0.6{pm} 0.6{pm} 6.6{pm} 5.6{pm} |\n0.6{pm} 0.6{pm} 3.6{h pm} 5.6{pm} 0.6{pm} 0.6{pm} 3.6{pm} 2.6{pm} |\n0.6{pm} 0.6{pm} 0.6{h pm} 3.6{pm} 0.6{pm} 0.6{pm} 8.6{pm} 7.6{pm} |\n0.6{pm} 0.6{pm} 0.6{h pm} 3.6{pm} (5.5{ss} 7.4{ss}).4 (7.5 9.4).4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 18.042,
+      "costUsd": 0.027918000000000002,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 711,
+        "cacheRead": 0,
+        "output": 2507
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-05",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:05:28.359Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar strumming part in G major at 96 bpm, in standard tuning with no capo. I haven't played it back or rendered it.\n\n- **Bars 1-4 (repeated, played twice):** G, Cadd9, Em7, D. The rhythm is dotted quarter, eighth, quarter, two eighths, counted **1, 2&, 3, 4, 4&** and strummed down, up, down, down, up. Keep your ring and little fingers on the 3rd fret of the B and high E strings through the first three chords.\n- **Bars 5-8 (played once):** Am7, C, D, G. The rhythm changes to two dotted quarters and two eighths, counted **1, 2&, 4, 4&** and strummed down, up, down, up. The last bar ends on a held G.\n\nUpstrokes are written on the top three strings only, which keeps them lighter than the full downstrokes.\n\n```alphatex\n\\title \"Strumming in G\"\n\\tempo 96\n\\track \"Acoustic Guitar\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 25\n\\chord (\"G\" 3 3 0 0 2 3)\n\\chord (\"Cadd9\" 3 3 0 2 3 x)\n\\chord (\"Em7\" 3 3 0 2 2 0)\n\\chord (\"D\" 2 3 2 0 x x)\n\\chord (\"Am7\" 0 1 0 2 0 x)\n\\chord (\"C\" 0 1 0 2 3 x)\n.\n\\ts 4 4\n\\ks G\n\\ro\n\\section \"A\"\n(3.6 2.5 0.4 0.3 3.2 3.1).4{d ch \"G\" sd} (0.3 3.2 3.1).8{su} (3.6 2.5 0.4 0.3 3.2 3.1).4{sd} (3.6 2.5 0.4 0.3 3.2 3.1).8{sd} (0.3 3.2 3.1).8{su} |\n(3.5 2.4 0.3 3.2 3.1).4{d ch \"Cadd9\" sd} (0.3 3.2 3.1).8{su} (3.5 2.4 0.3 3.2 3.1).4{sd} (3.5 2.4 0.3 3.2 3.1).8{sd} (0.3 3.2 3.1).8{su} |\n(0.6 2.5 2.4 0.3 3.2 3.1).4{d ch \"Em7\" sd} (0.3 3.2 3.1).8{su} (0.6 2.5 2.4 0.3 3.2 3.1).4{sd} (0.6 2.5 2.4 0.3 3.2 3.1).8{sd} (0.3 3.2 3.1).8{su} |\n\\rc 2\n(0.4 2.3 3.2 2.1).4{d ch \"D\" sd} (2.3 3.2 2.1).8{su} (0.4 2.3 3.2 2.1).4{sd} (0.4 2.3 3.2 2.1).8{sd} (2.3 3.2 2.1).8{su} |\n\\section \"B\"\n(0.5 2.4 0.3 1.2 0.1).4{d ch \"Am7\" sd} (0.3 1.2 0.1).4{d su} (0.5 2.4 0.3 1.2 0.1).8{sd} (0.3 1.2 0.1).8{su} |\n(3.5 2.4 0.3 1.2 0.1).4{d ch \"C\" sd} (0.3 1.2 0.1).4{d su} (3.5 2.4 0.3 1.2 0.1).8{sd} (0.3 1.2 0.1).8{su} |\n(0.4 2.3 3.2 2.1).4{d ch \"D\" sd} (2.3 3.2 2.1).4{d su} (0.4 2.3 3.2 2.1).8{sd} (2.3 3.2 2.1).8{su} |\n(3.6 2.5 0.4 0.3 3.2 3.1).4{d ch \"G\" sd} (0.3 3.2 3.1).8{su} (3.6 2.5 0.4 0.3 3.2 3.1).2{sd} |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 21.756,
+      "costUsd": 0.059364,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 722,
+        "cacheRead": 0,
+        "output": 2679
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

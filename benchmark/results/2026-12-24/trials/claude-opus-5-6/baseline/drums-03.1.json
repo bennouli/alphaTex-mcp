@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:13:33.718Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar jazz waltz at 150 bpm with swung eighths. I haven't run it through alphaTab, so check that it renders and plays as expected.\n\n- **Ride:** the pattern is \"1, 2-and, 3\" in every bar until the bar 8 fill.\n- **Feet:** a soft kick (`p`) on 1 and pedal hi-hat on 2. They have their own voice, so the kick stays light under the ride.\n- **Snare comments:**\n\n| Bar | Comment |\n|---|---|\n| 1 | None, just the groove |\n| 2 | Ghost note on the \"and\" of 3 |\n| 3 | Snare on the \"and\" of 1 |\n| 4 | Snare with the ride on the \"and\" of 2, ghost on the \"and\" of 3 |\n| 5 | Cross-stick on 3 |\n| 6 | Ghost on the \"and\" of 1, snare on 3 |\n| 7 | Snare on the \"and\" of 1 and the \"and\" of 2 |\n| 8 | Triplet fill on 2, accented snare on the \"and\" of 3 to lead back to the top |\n\nKeep the snare conversational and below the ride. The ghost notes should be barely audible, and only the last accent should really speak.\n\n```alphatex\n\\title \"Jazz Waltz Groove\"\n\\tempo 150\n\\track \"Drums\"\n\\staff {score}\n\\instrument percussion\n\\articulation Ride 51\n\\articulation Snare 38\n\\articulation Stick 37\n\\articulation Kick 36\n\\articulation Pedal 44\n\\voice\n\\clef neutral\n\\ts 3 4\n\\tf triplet8th\nRide.4 {dy mf} Ride.8 Ride.8 Ride.4 |\nRide.4 Ride.8 Ride.8 Ride.8 Snare{g}.8 {dy mp} |\nRide.8 {dy mf} Snare.8 {dy mp} Ride.8 {dy mf} Ride.8 Ride.4 |\nRide.4 Ride.8 (Ride Snare).8 Ride.8 Snare{g}.8 {dy mp} |\nRide.4 {dy mf} Ride.8 Ride.8 (Ride Stick).4 |\nRide.8 Snare{g}.8 {dy mp} Ride.8 {dy mf} Ride.8 (Ride Snare).4 |\nRide.8 Snare.8 {dy mp} Ride.8 {dy mf} (Ride Snare).8 Ride.4 |\nRide.4 Snare{g}.8 {tu 3 dy mp} Snare{g}.8 {tu 3} Snare.8 {tu 3 dy mf} Ride.8 Snare{ac}.8\n\\voice\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4 |\nKick.4 {dy p} Pedal.4 {dy mp} r.4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 27.399,
+      "costUsd": 0.07174399999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 707,
+        "cacheRead": 0,
+        "output": 3304
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

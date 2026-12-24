@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:26:07.113Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Funk bass in E, 4 bars, 4/4** (4-string bass, E1 A1 D2 G2). The line lives on the E and A strings, with muted sixteenth \"x\" hits for the percussive funk feel. The slide is the D-to-E move on the A string at the end of bar 4.\n\n```\nE|0--0x-0---0-x-0-|0-0-----0-x-0-0-|x-0--0-0-0--x-0-|0-x-0--x-0-------|\nA|-------3--------|------5------x--|----3--------2--|------------57--|\n```\n\nEach character is one sixteenth note. Bar 4 starts with a slide up from D (5) to E (7) on the A string.\n\n```alphatex\n\\title \"Funk Bass in E\"\n\\tempo 100\n\\track \"Bass\" \\tuning E1 A1 D2 G2\n\\time 4/4\n:16 0.4 r r 0.4 x.4 r 0.4 3.3 r r 0.4 r x.4 r 0.4 r |\n0.4 r 0.4 r r r 5.3 r 0.4 r x.4 r 0.4 x.3 0.4 r |\nx.4 r 0.4 r 3.3 0.4 r 0.4 r 0.4 r r x.4 2.3 0.4 r |\n0.4 r x.4 r 0.4 r r x.4 r 0.4 r r 5.3{sl} 7.3 r r\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 43.068,
+      "costUsd": 0.0049748,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 718,
+        "cacheRead": 0,
+        "output": 9662
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

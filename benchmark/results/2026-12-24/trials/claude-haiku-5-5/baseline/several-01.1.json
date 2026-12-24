@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:20:52.902Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar riff in A minor (Am, G, F, E, two bars each) at 120 BPM, in straight eighth notes. The guitar has bends in bars 2, 4, and 6. The bass doubles the guitar an octave lower, and the drums play a basic rock beat with kick and snare on beats 1–4 and eighth-note hi-hats.\n\n```alphatex\n\\title \"Am Riff\"\n\\tempo 120\n\\ts 4 4\n\\track \"Distorted Guitar\" \"Gtr\"\n\\instrument distortionguitar\n\\staff {tabs}\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.6 5.6 5.6 5.6 8.5 5.6 5.6 5.6 |\n:8 5.6 5.6 5.6 5.6 7.6{b (0 4)} 5.6 5.6 5.6 |\n:8 3.6 3.6 3.6 3.6 3.6 3.6 5.5 3.6 |\n:8 3.6 3.6 3.6 3.6 3.6 3.6 5.5{b (0 4)} 5.5 |\n:8 1.6 1.6 1.6 1.6 1.6 1.6 3.5 1.6 |\n:8 1.6 1.6 1.6 1.6 3.5{b (0 4)} 3.5 1.6 1.6 |\n:8 0.6 0.6 0.6 0.6 0.6 0.6 2.5 0.6 |\n:8 0.6 0.6 0.6 0.6 0.6 0.6 0.6 0.6\n\\track \"Electric Bass\" \"Bass\"\n\\instrument electricbass\n\\staff {tabs}\n\\tuning g2 d2 a1 e1\n.\n:8 4.5 4.5 4.5 4.5 4.1 4.5 4.5 4.5 |\n:8 4.5 4.5 4.5 4.5 4.7 4.5 4.5 4.5 |\n:8 4.3 4.3 4.3 4.3 4.3 4.3 4.10 4.3 |\n:8 4.3 4.3 4.3 4.3 4.3 4.3 4.10 4.10 |\n:8 4.1 4.1 4.1 4.1 4.1 4.1 4.8 4.1 |\n:8 4.1 4.1 4.1 4.1 4.8 4.8 4.1 4.1 |\n:8 4.0 4.0 4.0 4.0 4.0 4.0 4.7 4.0 |\n:8 4.0 4.0 4.0 4.0 4.0 4.0 4.0 4.0\n\\track \"Drum Kit\" \"Dr\"\n\\staff {score}\n.\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4 |\n:8 (f3 g4) g4 (c4 g4) g4 (f3 g4) g4 (c4 g4) g4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 44.773,
+      "costUsd": 0.005523899999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 726,
+        "cacheRead": 0,
+        "output": 10757
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

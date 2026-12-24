@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:27:43.300Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Little Snail**\n\nBar by bar, one syllable per note (quarter notes throughout):\n\n| Bar | Notes | Lyric |\n|---|---|---|\n| 1 | C E G | Lit - tle snail |\n| 2 | A G E | slow and slow |\n| 3 | D F A | up the wall |\n| 4 | G F E | shi - ny trail |\n| 5 | E G C' | home's your shell |\n| 6 | B A G | round and snug |\n| 7 | G F E | rest a while |\n| 8 | E D C | sweet dreams, snail |\n\n```alphatex\n\\title \"Little Snail\"\n\\tempo 96\n\\ts 3 4\n\\staff {score}\n:4 C4 E4 G4 | A4 G4 E4 | D4 F4 A4 | G4 F4 E4 | E4 G4 C5 | B4 A4 G4 | G4 F4 E4 | E4 D4 C4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 22.914,
+      "costUsd": 0.0026166,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 702,
+        "cacheRead": 0,
+        "output": 4952
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

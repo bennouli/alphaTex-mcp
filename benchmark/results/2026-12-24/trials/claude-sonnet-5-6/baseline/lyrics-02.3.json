@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:17:56.013Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**\"The House That Waits\"** is an original verse in D major, at a gentle 88 bpm.\n\n> When the morning lights the river\n> and the mist is on the hill,\n> I will walk the road that brought me\n> to the house that waits there still.\n\n| Bar | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| Chord | D | G | D | A7 | Bm | G | D, A7 | D |\n\n- **Voice:** The range is C♯4 to D5. The melody reaches its highest note on \"walk\" in bar 5 and settles on the low D at the end.\n- **Guitar:** It rests during the pickup, then picks steady eighth notes, alternating the bass on beats 1 and 3. Let the strings ring. The verse ends on a held D chord.\n\n```alphatex\n\\title \"The House That Waits\"\n\\tempo 88\n.\n\\track \"Voice\" \"Vo.\"\n\\staff {score}\n\\tuning voice\n\\instrument \"Choir Aahs\"\n\\lyrics \"When the morn-ing lights the riv-er and the mist is on the hill, I will walk the road that brought me to the house that waits there still.\"\n\\ts 4 4\n\\ks D\n\\ac A3.8 D4.8 |\nF#4.4 E4.4 F#4.4 A4.4 |\nB4.4 A4.4 r.4 F#4.8 G4.8 |\nA4.4 F#4.4 E4.4 D4.4 |\nE4.2 r.4 A4.8 B4.8 |\nD5.4 C#5.4 B4.4 A4.4 |\nB4.4 G4.4 r.4 E4.8 F#4.8 |\nA4.4 F#4.4 E4.4 C#4.4 |\nD4.2 r.2\n\n\\track \"Acoustic Guitar\" \"Gtr.\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument \"Acoustic Guitar Steel\"\n\\ts 4 4\n\\ks D\n\\ac r.4 |\n:8 0.4{ch \"D\"} 2.3 3.2 2.3 0.5 2.3 3.2 2.3 |\n:8 3.6{ch \"G\"} 0.3 0.2 0.3 0.4 0.3 0.2 0.3 |\n:8 0.4{ch \"D\"} 2.3 3.2 2.3 0.5 2.3 3.2 2.3 |\n:8 0.5{ch \"A7\"} 0.3 2.2 0.3 2.4 0.3 2.2 0.3 |\n:8 2.5{ch \"Bm\"} 4.3 3.2 4.3 4.4 4.3 3.2 4.3 |\n:8 3.6{ch \"G\"} 0.3 0.2 0.3 0.4 0.3 0.2 0.3 |\n:8 0.4{ch \"D\"} 2.3 3.2 2.3 0.5{ch \"A7\"} 0.3 2.2 0.3 |\n:8 0.4{ch \"D\"} 2.3 3.2 2.3 (0.4 2.3 3.2 2.1).2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 29.68,
+      "costUsd": 0.045924,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 710,
+        "cacheRead": 0,
+        "output": 4308
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

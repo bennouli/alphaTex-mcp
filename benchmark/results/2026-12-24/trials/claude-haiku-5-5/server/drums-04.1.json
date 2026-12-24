@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-haiku-5-5",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:13:58.728Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The groove is 8 bars of 4/4 at 96 bpm, validated with no errors and rendered. The hands are in voice 1: closed hi-hat on every sixteenth, snare on beats 2 and 4, a ghost snare in bars 3 and 7, and open hi-hat on the \"and\" of 4 in bars 2, 4 and 6. The feet are in voice 2: a kick pattern that alternates between odd and even bars. Bar 8 has the fill: the hi-hat drops out in beats 3 and 4 and the hands move through snare and toms (48, 47, 45) in sixteenths, while the kick plays on beats 1, 3 and 4.\n\n```alphatex\n\\title (\"Funk Groove\")\n\\tempo (96)\n\\track (\"Drums\") { instrument percussion }\n\\clef (neutral)\n\\voice\n:16 42 42 42 42 (38 42) 42 42 42 42 42 42 42 (38 42) 42 42 42 |\n42 42 42 42 (38 42) 42 42 42 42 42 42 42 (38 42) 42 46 42 |\n42 42 42 42 (38 42) 42 42 42 42 42 (38{g} 42) 42 (38 42) 42 42 42 |\n42 42 42 42 (38 42) 42 42 42 42 42 42 42 (38 42) 42 46 42 |\n42 42 42 42 (38 42) 42 42 42 42 42 42 42 (38 42) 42 42 42 |\n42 42 42 42 (38 42) 42 42 42 42 42 42 42 (38 42) 42 46 42 |\n42 42 42 42 (38 42) 42 42 42 42 42 (38{g} 42) 42 (38 42) 42 42 42 |\n42 42 42 42 (38 42) 42 42 42 38 38 48 48 47 47 45 45 |\n\\voice\n:16 36 r r r r r r 36 r r 36 r r r r r |\n36 r r r r r 36 r r r 36 r r r r r |\n36 r r r r r r 36 r r 36 r r r r r |\n36 r r r r r 36 r r r 36 r r r r r |\n36 r r r r r r 36 r r 36 r r r r r |\n36 r r r r r 36 r r r 36 r r r r r |\n36 r r r r r r 36 r r 36 r r r r r |\n36 r r r r r r r 36 r r r 36 r r r |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 39.251,
+      "costUsd": 0.008902930000000002,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 19506,
+        "cacheRead": 41373,
+        "output": 9174
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

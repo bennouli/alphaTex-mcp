@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:31:02.757Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "# Low Burns the Lamp\n\nA slow, quiet winter song, at about 48 dotted-quarter beats per minute.\n\n| Bars | Chords | Lyrics |\n|---|---|---|\n| 1–2 | G, Em | *Evening falls, the town grows still,* |\n| 3–4 | C, D | *Low burns the lamp at my door.* |\n| 5–6 | G, C | *Softly the snow coming down* |\n| 7–8 | Am, D, G | *Hiding your footprints once more.* |\n\nThe ties fall on \"lamp\" (across the barline from bar 3 to bar 4), \"Soft-\" (bar 5) and the final \"more\" (bar 8). The melody stays between E4 and E5.\n\n```alphatex\n\\title \"Low Burns the Lamp\"\n\\tempo 72\n.\n\\track \"Voice\"\n\\instrument \"choiraahs\"\n\\staff {score}\n\\tuning piano\n\\clef G2\n\\ks G\n\\ts 6 8\n\n// Bar 1\nb4.4{ch \"G\" lyrics \"Eve-\"} a4.8{lyrics \"ning\"} g4.4{lyrics \"falls,\"} a4.8{lyrics \"the\"} |\n// Bar 2\nb4.4{ch \"Em\" lyrics \"town\"} a4.8{lyrics \"grows\"} g4.4{d lyrics \"still,\"} |\n// Bar 3\ne4.4{d ch \"C\" lyrics \"Low\"} g4.8{lyrics \"burns\"} a4.8{lyrics \"the\"} b4.8{lyrics \"lamp\"} |\n// Bar 4\nb4{t}.8{ch \"D\"} g4.8{lyrics \"at\"} f#4.8{lyrics \"my\"} a4.4{d lyrics \"door.\"} |\n// Bar 5\nd5.4{d ch \"G\" lyrics \"Soft-\"} d5{t}.8 c5.8{lyrics \"ly\"} b4.8{lyrics \"the\"} |\n// Bar 6\ne5.8{ch \"C\" lyrics \"snow\"} d5.8{lyrics \"com-\"} c5.8{lyrics \"ing\"} e5.4{d lyrics \"down\"} |\n// Bar 7\nc5.8{ch \"Am\" lyrics \"Hid-\"} b4.8{lyrics \"ing\"} a4.8{lyrics \"your\"} a4.8{ch \"D\" lyrics \"foot-\"} f#4.8{lyrics \"prints\"} a4.8{lyrics \"once\"} |\n// Bar 8\ng4.4{d ch \"G\" lyrics \"more.\"} g4{t}.4{d} |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 55.866,
+      "costUsd": 0.076706,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 713,
+        "cacheRead": 0,
+        "output": 7385
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

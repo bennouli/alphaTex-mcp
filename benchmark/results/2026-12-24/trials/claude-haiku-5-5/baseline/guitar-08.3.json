@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:56:27.027Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a 4/4 bouncy G-major tune in first position: a quarter-note pickup on D, then eight full bars. It uses hammer-ons (`{h}`), slides (`{sl}`), and dotted quarters.\n\n```alphatex\n\\title \"Barn Dance Bounce\"\n\\tempo 120\n.\n:4 2.3 |\n:8 3.0 :8 3.2{h} :8 2.3 :8 3.0 :4 2.3 :4 3.0 |\n:4. 3.2 :8 3.4 :4 2.3 :4 3.0 |\n:8 2.3 :8 2.5{h} :4 2.7 :4. 2.5{sl} :8 2.3 |\n:4 3.0 :8 3.2 :8 3.4 :4 3.2 :4 3.0 |\n:8 3.5 :8 3.5 :4. 2.1 :8 2.3 :4 2.1 |\n:4 3.0 :8 2.3 :8 2.1 :4 3.2 :4 3.0 |\n:4. 2.5 :8 2.3 :4 2.1 :4 3.0 |\n:4 3.4 :8 3.2 :8 3.0 :2 3.0\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 33.096,
+      "costUsd": 0.0038785,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 734,
+        "cacheRead": 0,
+        "output": 7463
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

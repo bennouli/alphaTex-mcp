@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-03",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:49:12.812Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is \"Harbour Light\", a slow verse in G major with a range from D4 to D5. \"In\" and \"lit\" are each tied over the barline, so the second and fourth lines enter gently off the beat. Each line ends with a dotted quarter. The tempo is quarter = 66, which is dotted quarter = 44.\n\n> Evening folds the harbour in,\n> and the lanterns line the bay;\n> still I keep a candle lit\n> for the one who sailed away.\n\nI haven't rendered or played the score in alphaTab.\n\n```alphatex\n\\title \"Harbour Light\"\n\\subtitle \"Verse 1\"\n\\tempo 66\n.\n\\track \"Voice\" \"Vo.\"\n\\staff {score}\n\\tuning piano\n\\instrument 52\n\\clef g2\n\\ks g\n\\ts 6 8\nd4.4{ch \"G\" lyrics \"Eve-\"} e4.8{lyrics \"ning\"} g4.4{lyrics \"folds\"} a4.8{lyrics \"the\"} |\nb4.4{ch \"Em\" lyrics \"har-\"} a4.8{lyrics \"bour\"} g4.4{d lyrics \"in,\"} |\ng4{t}.8{ch \"C\"} e4.8{lyrics \"and\"} g4.8{lyrics \"the\"} c5.4{lyrics \"lan-\"} b4.8{lyrics \"terns\"} |\na4.4{ch \"D\" lyrics \"line\"} g4.8{lyrics \"the\"} a4.4{d lyrics \"bay;\"} |\nb4.4{ch \"G\" lyrics \"still\"} b4.8{lyrics \"I\"} d5.4{lyrics \"keep\"} b4.8{lyrics \"a\"} |\nc5.4{ch \"C\" lyrics \"can-\"} b4.8{lyrics \"dle\"} g4.4{d lyrics \"lit\"} |\ng4{t}.8{ch \"Am7\"} e4.8{lyrics \"for\"} f#4.8{lyrics \"the\"} a4.4{ch \"D7\" lyrics \"one\"} c5.8{lyrics \"who\"} |\nb4.4{ch \"G\" lyrics \"sailed\"} a4.8{lyrics \"a-\"} g4.4{d lyrics \"way.\"}\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 32.939,
+      "costUsd": 0.07591999999999999,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 709,
+        "cacheRead": 0,
+        "output": 3512
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

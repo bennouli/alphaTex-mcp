@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:13:12.710Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an 8-bar jazz waltz at 150 bpm, with swung eighths.\n\n**The constant groove**\n- **Ride:** beats 1, 2, \"&\" of 2 and 3 (*ding, ding-a, ding*)\n- **Hi-hat (foot):** beat 2\n- **Kick:** beat 1, feathered (written as a ghost note, in parentheses)\n\n**Snare comments**\n\n| Bar | Snare on | Character |\n|---|---|---|\n| 1 | \"&\" of 3 | a small push into bar 2 |\n| 2 | \"&\" of 1 | an early reply |\n| 3 | \"&\" of 2 | doubles the ride skip |\n| 4 | \"&\" of 1, \"&\" of 3 | closes the first phrase |\n| 5 | 3 | a plain, settled accent |\n| 6 | \"&\" of 2, \"&\" of 3 | two offbeats |\n| 7 | \"&\" of 1, 3 | a wider question |\n| 8 | \"&\" of 2, 3, \"&\" of 3 | a short fill to turn around |\n\nPlay the snare lightly, under the ride, and lean in a little more on bar 8.\n\n```alphatex\n\\title \"Jazz Waltz Groove\"\n\\tempo 150\n.\n\\track \"Drums\"\n\\instrument percussion\n\\clef neutral\n\\articulation defaults\n\\ts 3 4\n\\tf triplet-8th\n\n// Bar 1: snare on 3&\n(\"Ride (middle)\" \"Kick (hit)\"{g}).4 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 \"Ride (middle)\".8 \"Ride (middle)\".8 \"Snare (hit)\".8 |\n\n// Bar 2: snare on 1&\n(\"Ride (middle)\" \"Kick (hit)\"{g}).8 \"Snare (hit)\".8 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 \"Ride (middle)\".8 \"Ride (middle)\".4 |\n\n// Bar 3: snare on 2&\n(\"Ride (middle)\" \"Kick (hit)\"{g}).4 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 (\"Ride (middle)\" \"Snare (hit)\").8 \"Ride (middle)\".4 |\n\n// Bar 4: snare on 1& and 3&\n(\"Ride (middle)\" \"Kick (hit)\"{g}).8 \"Snare (hit)\".8 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 \"Ride (middle)\".8 \"Ride (middle)\".8 \"Snare (hit)\".8 |\n\n// Bar 5: snare on 3\n(\"Ride (middle)\" \"Kick (hit)\"{g}).4 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 \"Ride (middle)\".8 (\"Ride (middle)\" \"Snare (hit)\").4 |\n\n// Bar 6: snare on 2& and 3&\n(\"Ride (middle)\" \"Kick (hit)\"{g}).4 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 (\"Ride (middle)\" \"Snare (hit)\").8 \"Ride (middle)\".8 \"Snare (hit)\".8 |\n\n// Bar 7: snare on 1& and 3\n(\"Ride (middle)\" \"Kick (hit)\"{g}).8 \"Snare (hit)\".8 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 \"Ride (middle)\".8 (\"Ride (middle)\" \"Snare (hit)\").4 |\n\n// Bar 8: turnaround on 2&, 3, 3&\n(\"Ride (middle)\" \"Kick (hit)\"{g}).4 (\"Ride (middle)\" \"Pedal Hi-Hat (hit)\").8 (\"Ride (middle)\" \"Snare (hit)\").8 (\"Ride (middle)\" \"Snare (hit)\").8 \"Snare (hit)\".8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 20.653,
+      "costUsd": 0.035637999999999996,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 711,
+        "cacheRead": 0,
+        "output": 3279
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

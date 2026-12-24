@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "several-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:38:56.026Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "I wrote \"A Minor Drive\", 8 bars of 4/4 at 116 BPM. It passes validation with no errors or warnings, and it renders with guitar and bass as tab.\n\n- **Bars 1–3:** The guitar plays a palm-muted riff on the low A. It has a whole-step bend (D to E) in bars 1 and 3 and a quarter-tone blues bend on C in bar 2.\n- **Bar 4:** F5 and G5 power chords lead into a held whole-step bend with vibrato (G to A), over a drum fill.\n- **Bars 5–7:** The riff returns, and bar 7 ends on a bend and release.\n- **Bar 8:** F and G hits land on a final A5 chord.\n\nThe bass doubles the riff an octave lower. Where the guitar bends D up to E, the bass plays D then E. Under the long bend in bar 4 it holds eighth notes on G.\n\n```alphatex\n\\title (\"A Minor Drive\")\n\\tempo (116)\n\\track (\"Guitar\") { instrument distortionguitar }\n\\staff {tabs}\n\\tuning (E4 B3 G3 D3 A2 E2)\n\\section (\"Riff\") :8 5.6{pm} 5.6{pm} 8.6 5.6{pm} 5.5 5.6{pm} 7.3{b (0 4)}.4 |\n:8 5.6{pm} 5.6{pm} 8.6 5.6{pm} 5.3{b (0 1)}.4 7.4.8 5.4.8 |\n:8 5.6{pm} 5.6{pm} 8.6 5.6{pm} 5.5 5.6{pm} 7.3{b (0 4)}.4 |\n(1.6 3.5).4 (3.6 5.5).4 8.2{b (0 4) v}.2 |\n\\section (\"Riff again\") :8 5.6{pm} 5.6{pm} 8.6 5.6{pm} 5.5 5.6{pm} 7.3{b (0 4)}.4 |\n:8 5.6{pm} 5.6{pm} 8.6 5.6{pm} 5.3{b (0 1)}.4 7.4.8 5.4.8 |\n:8 5.6{pm} 5.6{pm} 8.6 5.6{pm} 5.5 5.6{pm} 7.3{b (0 4 0)}.4 |\n:8 (1.6 3.5) (1.6 3.5) (3.6 5.5) (3.6 5.5) (5.6 7.5 7.4).2 |\n\n\\track (\"Bass\") { instrument electricbassfinger }\n\\staff {tabs}\n\\tuning (G2 D2 A1 E1)\n:8 5.4 5.4 3.3 5.4 5.3 5.4 5.3 7.3 |\n:8 5.4 5.4 3.3 5.4 3.3.4 5.4.8 3.4.8 |\n:8 5.4 5.4 3.3 5.4 5.3 5.4 5.3 7.3 |\n:8 1.4 1.4 3.4 3.4 3.4 3.4 3.4 3.4 |\n:8 5.4 5.4 3.3 5.4 5.3 5.4 5.3 7.3 |\n:8 5.4 5.4 3.3 5.4 3.3.4 5.4.8 3.4.8 |\n:8 5.4 5.4 3.3 5.4 5.3 5.4 5.3 7.3 |\n:8 1.4 1.4 3.4 3.4 5.4.2 |\n\n\\track (\"Drums\") { instrument percussion }\n\\clef (neutral)\n:8 (36 49) (36 42) (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 42) (36 42) (38 42) 42 (36 42) 42 (38 42) (36 46) |\n:8 (36 42) (36 42) (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 49) 42 (36 49) 42 :16 38 38 48 48 47 47 43 43 |\n:8 (36 49) (36 42) (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 42) (36 42) (38 42) 42 (36 42) 42 (38 42) (36 46) |\n:8 (36 42) (36 42) (38 42) 42 (36 42) (36 42) (38 42) 42 |\n:8 (36 49) (38 42) (36 49) (38 42) (36 49).2 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 37.008,
+      "costUsd": 0.12842559999999997,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 15833,
+        "cacheRead": 37036,
+        "output": 6137
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

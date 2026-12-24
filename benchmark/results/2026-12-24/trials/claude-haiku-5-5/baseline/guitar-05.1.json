@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:04:56.596Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Progression:** Section A (bars 1–4, repeated): G | Em | C | D. Section B (bars 5–8): Em | Bm | C | D.\n\n**Strum pattern (every bar):** Down-strum on beat 1, held as a dotted quarter. Up-strum on the \"and\" of 2 (eighth). Down on 3, up on 4.\n\n```\nBar:    1 . . 2 . . 3 . . 4 . .   (count in quarters)\nStrum:  D-----  U   D     U\n```\n\n```alphatex\n\\title \"Strum in G\"\n\\tempo 100\n\\ts 4 4\n\\track \"Steel-String Acoustic\"\n\\staff{tabs}\n.\n\\ro (3.6 2.5 0.4 0.3 0.2 3.1) :4. (3.6 2.5 0.4 0.3 0.2 3.1) :8 (3.6 2.5 0.4 0.3 0.2 3.1) :4 (3.6 2.5 0.4 0.3 0.2 3.1) :4 |\n(0.6 2.5 2.4 0.3 0.2 0.1) :4. (0.6 2.5 2.4 0.3 0.2 0.1) :8 (0.6 2.5 2.4 0.3 0.2 0.1) :4 (0.6 2.5 2.4 0.3 0.2 0.1) :4 |\n(3.5 2.4 0.3 1.2 0.1) :4. (3.5 2.4 0.3 1.2 0.1) :8 (3.5 2.4 0.3 1.2 0.1) :4 (3.5 2.4 0.3 1.2 0.1) :4 |\n(0.4 2.3 3.2 2.1) :4. (0.4 2.3 3.2 2.1) :8 (0.4 2.3 3.2 2.1) :4 (0.4 2.3 3.2 2.1) :4 \\rc=2 |\n(0.6 2.5 2.4 0.3 0.2 0.1) :4. (0.6 2.5 2.4 0.3 0.2 0.1) :8 (0.6 2.5 2.4 0.3 0.2 0.1) :4 (0.6 2.5 2.4 0.3 0.2 0.1) :4 |\n(2.5 4.4 4.3 3.2 2.1) :4. (2.5 4.4 4.3 3.2 2.1) :8 (2.5 4.4 4.3 3.2 2.1) :4 (2.5 4.4 4.3 3.2 2.1) :4 |\n(3.5 2.4 0.3 1.2 0.1) :4. (3.5 2.4 0.3 1.2 0.1) :8 (3.5 2.4 0.3 1.2 0.1) :4 (3.5 2.4 0.3 1.2 0.1) :4 |\n(0.4 2.3 3.2 2.1) :4. (0.4 2.3 3.2 2.1) :8 (0.4 2.3 3.2 2.1) :4 (0.4 2.3 3.2 2.1) :4 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 22.514,
+      "costUsd": 0.0028014,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 746,
+        "cacheRead": 0,
+        "output": 5304
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:00:06.923Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This 8-bar beat uses kick on beats 1 and 3, snare on 2 and 4, and closed hi-hat on every eighth. Bar 1 and bar 5 have a crash on beat 1. Bar 4 fills beat 4 with sixteenths on snare and toms, and bar 8 fills beats 3 and 4 with sixteenths on snare and toms. Drum sounds use General MIDI percussion numbers: 36 kick, 38 snare, 42 closed hi-hat, 49 crash, and 43 to 50 for the toms.\n\n```alphatex\n\\title \"Straight Rock Beat\"\n\\tempo 110\n\\track \"Drum Kit\"\n\\instrument percussion\n.\n:8 (49.1 36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 :16 38.1 47.1 45.1 43.1 |\n:8 (49.1 36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 (36.1 42.1) 42.1 (38.1 42.1) 42.1 |\n:8 (36.1 42.1) 42.1 (38.1 42.1) 42.1 :16 38.1 38.1 47.1 45.1 50.1 47.1 45.1 43.1\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 26.383,
+      "costUsd": 0.0031773,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 743,
+        "cacheRead": 0,
+        "output": 6057
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

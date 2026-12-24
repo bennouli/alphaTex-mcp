@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:29:04.254Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is an original verse, **\"Over Meadow and Hill\"**, in D major at a gentle 88 bpm.\n\n> *When the morning comes soft over meadow and hill,*\n> *I will walk by the river that's winding there still,*\n> *And the lark in the barley sings clear as a bell*\n> *Of the home in the valley I love so well.*\n\n**Harmony** (one chord per full bar): D | G | D | A | D | G | A | D\n\n- **Voice:** The range runs from A3 to D5, with one syllable per note. The highest note falls on \"lark\" at the start of the third line.\n- **Guitar:** The picking is in steady eighth notes, alternating between two bass notes, and rests during the pickup. Hold each chord shape so the strings ring. The last bar settles on a full D chord.\n\nI couldn't render or play the score here, so it hasn't been checked in alphaTab.\n\n```alphatex\n\\title \"Over Meadow and Hill\"\n\\subtitle \"Verse\"\n\\tempo 88\n.\n\\track \"Voice\" \"Vo.\"\n\\staff {score}\n\\tuning voice\n\\lyrics \"When the morn-ing comes soft o-ver mead-ow and hill, I will walk by the riv-er that's wind-ing there still, And the lark in the bar-ley sings clear as a bell Of the home in the val-ley I love so well.\"\n\\ks D\n\\ts 4 4\n\\ac a3.8 b3.8 |\nf#4.4 e4.8 d4.8 a4.4 f#4.8 a4.8 |\nb4.4 a4.8 g4.8 b4.4 a4.8 g4.8 |\nf#4.4 a4.8 f#4.8 d4.4 e4.8 f#4.8 |\ne4.4 f#4.8 e4.8 e4.4 a4.8 a4.8 |\nd5.4 c#5.8 b4.8 a4.4 f#4.8 a4.8 |\nb4.4 a4.8 g4.8 b4.4 a4.8 g4.8 |\ne4.4 f#4.8 g4.8 a4.4 g4.8 e4.8 |\nf#4.4 e4.4 d4.2 |\n\n\\track \"Acoustic Guitar\" \"Gtr.\"\n\\staff {score tabs}\n\\instrument acousticguitarsteel\n\\tuning e4 b3 g3 d3 a2 e2\n\\ks D\n\\ac r.4 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.3.8 0.5.8 2.3.8 3.2.8 2.3.8 |\n3.6.8{ch \"G\"} 0.3.8 0.2.8 0.3.8 0.4.8 0.3.8 0.2.8 0.3.8 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.3.8 0.5.8 2.3.8 3.2.8 2.3.8 |\n0.5.8{ch \"A\"} 2.3.8 2.2.8 2.3.8 2.4.8 2.3.8 2.2.8 2.3.8 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.3.8 0.5.8 2.3.8 3.2.8 2.3.8 |\n3.6.8{ch \"G\"} 0.3.8 0.2.8 0.3.8 0.4.8 0.3.8 0.2.8 0.3.8 |\n0.5.8{ch \"A\"} 2.3.8 2.2.8 2.3.8 2.4.8 2.3.8 2.2.8 2.3.8 |\n0.4.8{ch \"D\"} 2.3.8 3.2.8 2.3.8 (0.4 2.3 3.2 2.1).2 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 30.697,
+      "costUsd": 0.04853,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 709,
+        "cacheRead": 0,
+        "output": 4569
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

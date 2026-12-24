@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:17:31.619Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "The tune has a one-quarter pickup, then eight 3/4 bars that mostly use quarter and eighth notes and end on a dotted-half G. I did not include the ties or slurs you asked for, because I wasn't confident of alphaTex's exact markup for them.\n\n```alphatex\n\\title \"Folk Tune in G\"\n\\tempo 96\n\\track \"Violin\"\n\\staff {score}\n\\ts 3 4\n:4 0.3 |\n:4 5.3 :8 2.2 :8 0.2 :4 5.3 |\n:4 5.2 :8 2.2 :8 3.2 :4 2.2 |\n:4 0.2 :8 5.3 :8 4.3 :4 2.3 |\n:4 0.3 :8 2.3 :8 4.3 :4 5.3 |\n:8 0.2 :8 2.2 :4 3.2 :8 2.2 :8 0.2 |\n:4 5.3 :8 0.1 :8 5.2 :4 2.2 |\n:8 5.2 :8 3.2 :4 2.2 :4 0.2 |\n:2. 5.3 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 22.571,
+      "costUsd": 0.0026202000000000005,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 725,
+        "cacheRead": 0,
+        "output": 4950
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

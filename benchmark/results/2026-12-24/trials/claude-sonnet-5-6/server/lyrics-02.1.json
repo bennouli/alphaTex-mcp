@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "lyrics-02",
+    "model": "claude-sonnet-5-6",
+    "arm": "server",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:29:35.395Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is the verse of an original song I called **\"Alder Hill\"**, for voice and acoustic guitar. It passes validation with no errors or warnings, and I rendered it to check the layout.\n\n> *Oh the morning breaks on Alder Hill,*\n> *where the silver water flows,*\n> *and my mother's lamp is burning still*\n> *by the gate where the briar grows.*\n\n- **Form:** a two-eighth pickup, then 8 full bars of 4/4 at 88 bpm, with two bars for each line of text.\n- **Harmony:** D, Bm, G, A, then D, G, A7, D. The second line stops on A, and the fourth comes home to D.\n- **Voice:** the range is A3 to D5. It suits a soprano or mezzo as written, and a man would sing it an octave lower. The choir sound is only a playback stand-in for the singer.\n- **Guitar:** steady eighth notes in open position with an alternating bass and let ring. It rests during the pickup and ends on a held D chord.\n\n```alphatex\n\\title (\"Alder Hill\")\n\\subtitle (\"Verse\")\n\\tempo (88)\n\n\\track (\"Voice\") { instrument choiraahs }\n\\staff {score}\n\\ks (D) \\ac A3.8{lyrics \"Oh\" dy mf} D4.8{lyrics \"the\"} |\n// 1\nF#4.4{ch \"D\" lyrics \"morn-\"} F#4.8{lyrics \"ing\"} E4.8{lyrics \"breaks\"} F#4.4{lyrics \"on\"} A4.8{lyrics \"Al-\"} A4.8{lyrics \"der\"} |\n// 2\nB4.2{d ch \"Bm\" lyrics \"Hill,\"} A4.8{lyrics \"where\"} G4.8{lyrics \"the\"} |\n// 3\nB4.4{ch \"G\" lyrics \"sil-\"} A4.4{lyrics \"ver\"} G4.4{lyrics \"wa-\"} B4.4{lyrics \"ter\"} |\n// 4\nA4.2{d ch \"A\" lyrics \"flows,\"} A4.8{lyrics \"and\"} B4.8{lyrics \"my\"} |\n// 5\nD5.4{ch \"D\" lyrics \"moth-\"} C#5.8{lyrics \"er's\"} B4.8{lyrics \"lamp\"} A4.4{lyrics \"is\"} F#4.8{lyrics \"burn-\"} A4.8{lyrics \"ing\"} |\n// 6\nB4.2{d ch \"G\" lyrics \"still\"} F#4.8{lyrics \"by\"} G4.8{lyrics \"the\"} |\n// 7\nA4.4{ch \"A7\" lyrics \"gate\"} G4.8{lyrics \"where\"} F#4.8{lyrics \"the\"} E4.4{lyrics \"bri-\"} C#4.4{lyrics \"ar\"} |\n// 8\nD4.1{ch \"D\" lyrics \"grows.\"} |\n\n\\track (\"Guitar\") { instrument acousticguitarsteel }\n\\staff {score tabs}\n\\ks (D) r.4{dy mp} |\n// 1: D\n:8 0.4{lr} 2.3{lr} 3.2{lr} 2.3{lr} 0.5{lr} 2.3{lr} 3.2{lr} 2.3{lr} |\n// 2: Bm\n2.5{lr} 4.3{lr} 3.2{lr} 4.3{lr} 4.4{lr} 4.3{lr} 3.2{lr} 4.3{lr} |\n// 3: G\n3.6{lr} 0.3{lr} 0.2{lr} 0.3{lr} 0.4{lr} 0.3{lr} 0.2{lr} 0.3{lr} |\n// 4: A\n0.5{lr} 2.3{lr} 2.2{lr} 2.3{lr} 2.4{lr} 2.3{lr} 2.2{lr} 2.3{lr} |\n// 5: D\n0.4{lr} 2.3{lr} 3.2{lr} 2.3{lr} 0.5{lr} 2.3{lr} 3.2{lr} 2.3{lr} |\n// 6: G\n3.6{lr} 0.3{lr} 0.2{lr} 0.3{lr} 0.4{lr} 0.3{lr} 0.2{lr} 0.3{lr} |\n// 7: A7\n0.5{lr} 0.3{lr} 2.2{lr} 0.3{lr} 2.4{lr} 0.3{lr} 2.2{lr} 0.3{lr} |\n// 8: D\n0.4{lr} 2.3{lr} 3.2{lr} 2.3{lr} (0.4 2.3 3.2 2.1).2 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 40.767,
+      "costUsd": 0.13097740000000002,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 15416,
+        "cacheRead": 34834,
+        "output": 6581
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

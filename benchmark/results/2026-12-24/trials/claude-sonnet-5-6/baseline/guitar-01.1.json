@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-01",
+    "model": "claude-sonnet-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:01:20.440Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**E minor riff**, standard tuning, about 110 BPM. Count it in straight eighths.\n\n```\n   1 & 2 & 3 & 4 &\n   PM-----------------------------|\nG|--------------------------------|\nD|--------------------------------|\nA|--------------------------------|\nE|-0---0---3h--5---0---0---6---5--|\n\n   PM---------------------|\nG|--------------------------------|\nD|--------------------------------|\nA|-------------------------5---3--|\nE|-0---0---0h--3---0---0---3---1--|\n\n   PM-----------------------------|\nG|--------------------------------|\nD|--------------------------------|\nA|--------------------------------|\nE|-0---0---3h--5---0---0---7---6--|\n\n   PM-------------|\nG|--------------------------------|\nD|-----------------7/------9------|\nA|-----------------5/------7------|\nE|-0---0---0h--2------------------|\n```\n\n**Playing it**\n- **Picking:** Downpick everything you pick, and keep the muting tight near the bridge.\n- **Bar 2:** Lift your palm for the G5 and F5 stabs so they punch out. The F natural gives a darker, Phrygian bite that steps outside E natural minor.\n- **Bar 4:** Strike the D5 chord, then slide up to E5 without picking again, and let it ring. These last two chords are quarter notes.\n\n```alphatex\n\\title \"E Minor Heavy Riff\"\n\\tempo 110\n\\instrument \"Distortion Guitar\"\n.\n\\ts 4 4\n\\ks eminor\n:8 0.6{pm} 0.6{pm} 3.6{pm h} 5.6{pm} 0.6{pm} 0.6{pm} 6.6{pm} 5.6{pm} |\n0.6{pm} 0.6{pm} 0.6{pm h} 3.6{pm} 0.6{pm} 0.6{pm} (3.6 5.5) (1.6 3.5) |\n0.6{pm} 0.6{pm} 3.6{pm h} 5.6{pm} 0.6{pm} 0.6{pm} 7.6{pm} 6.6{pm} |\n0.6{pm} 0.6{pm} 0.6{pm h} 2.6{pm} (5.5{sl} 7.4{sl}).4 (7.5 9.4).4\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 15.787,
+      "costUsd": 0.025464,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 710,
+        "cacheRead": 0,
+        "output": 2262
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:01:18.422Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Jazz waltz groove, 8 bars of 3/4**\n\n- **Ride:** quarter on beat 1, a \"ding-ding-a-ding\" figure on beats 2 and 3 (downbeat and \"and\" of 2, then a quarter on 3).\n- **Hi-hat foot (pedal):** on beat 2.\n- **Kick:** light, on beat 1 only.\n- **Snare:** a different comment in each bar: beat 3 (bar 2), \"and\" of 2 (bar 4), beat 2 with the hi-hat foot (bar 6), beat 3 with a crash on the ending (bar 8).\n\nDrum sounds use General MIDI numbers (36 kick, 38 snare, 44 pedal hi-hat, 49 crash, 51 ride). I haven't rendered this in alphaTab, so check the percussion mapping if the sounds come out wrong.\n\n```alphaTex\n\\title \"Jazz Waltz Groove\"\n\\tempo 150\n\\track \"Drum Kit\" \"DK\"\n\\instrument percussion\n\\ts 3 4\n:4 (36.1 51.1) :8 (44.1 51.1) 51.1 :4 51.1 |\n:4 (36.1 51.1) :8 (44.1 51.1) 51.1 :4 (38.1 51.1) |\n:4 (36.1 51.1) :8 (44.1 51.1) 51.1 :4 51.1 |\n:4 (36.1 51.1) :8 (44.1 51.1) (38.1 51.1) :4 51.1 |\n:4 (36.1 51.1) :8 (44.1 51.1) 51.1 :4 51.1 |\n:4 (36.1 51.1) :8 (38.1 44.1 51.1) 51.1 :4 51.1 |\n:4 (36.1 51.1) :8 (44.1 51.1) 51.1 :4 (38.1 51.1) |\n:4 (36.1 51.1) :8 (44.1 51.1) 51.1 :4 (38.1 49.1)\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 22.891,
+      "costUsd": 0.0025556000000000003,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 732,
+        "cacheRead": 0,
+        "output": 4818
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

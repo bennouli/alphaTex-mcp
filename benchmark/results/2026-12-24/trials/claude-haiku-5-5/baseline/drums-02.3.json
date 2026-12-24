@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-02",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:00:44.260Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's a 4-bar slow blues shuffle at 66 BPM. Each beat is an eighth-note triplet with the ride on the 1st and 3rd notes. The kick sits on beats 1 and 3, the snare on 2 and 4, and bar 4 ends with a triplet fill on the toms and snare.\n\nDrum mapping used: kick 36, snare 38, low tom 45, floor tom 43, ride 51. The tuplet marker `\\tu 3` may need adjusting depending on your alphaTab version.\n\n```alphatex\n\\title \"Slow Blues Shuffle\"\n\\tempo 66\n\\track \"Drums\" \\instrument percussion\n.\n\\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 \\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 |\n\\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 \\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 |\n\\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 \\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 |\n\\tu 3 (36.1 51.1):8 r:8 51.1:8 \\tu 3 (38.1 51.1):8 r:8 51.1:8 \\tu 3 (36.1 51.1):8 38.1:8 38.1:8 \\tu 3 45.1:8 43.1:8 38.1:8 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 21.642,
+      "costUsd": 0.0025951,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 742,
+        "cacheRead": 0,
+        "output": 4893
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

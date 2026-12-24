@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "guitar-08",
+    "model": "claude-opus-5-6",
+    "arm": "server",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:57:24.693Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "\"Front Porch Morning\" is a fingerstyle tune in G, in open position and standard tuning. It has a quarter-note pickup on the open D string and then 8 full bars, at 116 bpm. The score validates with no errors or warnings.\n\n- **Chords:** G, C, G, D, then G, C, G–D, G. The last bar walks up D–E into a full G chord.\n- **Hammer-ons:** there is one in bars 1, 2, 4, 5, 6 and 8, mostly from an open string.\n- **Slides:** bar 3 goes from A up to B on the 3rd string. Bar 7 goes from E up to F♯ on the 4th string and leads back to G.\n- **Dotted rhythms:** most bars open with a dotted quarter and an eighth. Bars 3 and 7 use the bouncier dotted eighth and sixteenth.\n\nPlay the bass notes with your thumb and let them ring under the melody. If the tempo feels fast, start around 85 bpm.\n\n```alphatex\n\\title (\"Front Porch Morning\")\n\\tempo (116)\n\\track (\"Acoustic Guitar\") { instrument acousticguitarsteel }\n\\staff {tabs}\n\\tuning (E4 B3 G3 D3 A2 E2)\n\\ks (G) \\ts (4 4) \\ac 0.4.4 |\n(3.6 0.3).4{d ch \"G\"} 0.3{h}.8 2.3.8 0.2.8 3.2.4 |\n(3.5 0.1).4{d ch \"C\"} 3.2.8 1.2{h}.8 3.2.8 1.2.4 |\n(3.6 0.2).8{d ch \"G\"} 3.2.16 0.2.4 2.3{sl}.8 4.3.8 0.3.4 |\n(0.4 2.3).4{d ch \"D\"} 0.3{h}.8 2.3.4 0.4.4 |\n(3.6 0.3).4{d ch \"G\"} 0.3{h}.8 2.3.8 0.2.8 3.2.4 |\n(3.5 0.1).4{d ch \"C\"} 0.1{h}.8 3.1.8 0.1.8 3.2.4 |\n(3.6 0.2).8{d ch \"G\"} 3.2.16 0.2.4 (0.4 2.3).8{d ch \"D\"} 0.2.16 2.4{sl}.8 4.4.8 |\n(3.6 0.3).4{ch \"G\"} 0.4{h}.8 2.4.8 (3.6 2.5 0.4 0.3 0.2 3.1).2 |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 28.705,
+      "costUsd": 0.20041780000000003,
+      "tokens": {
+        "input": 6,
+        "cacheWrite": 15500,
+        "cacheRead": 17669,
+        "output": 3643
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T07:53:40.920Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Progression:** Bars 1–4 (repeated): G | C | G | D. Bars 5–8: Em | Bm | C | D.\n\n**Strumming:** Bars 1–4 use a dotted quarter, eighth, quarter, quarter pattern. Bars 5–8 use dotted quarter, eighth, dotted quarter, eighth. Each strum is a full chord played on all strings shown in the tab.\n\n```alphatex\n\\title \"Strumming Study in G\"\n\\tempo 100\n\\track \"Steel-String Acoustic\"\n\\staff {tabs}\n\\ts 4 4\n\\ro\n:4. (6.3 5.2 4.0 3.0 2.0 1.3) :8 (6.3 5.2 4.0 3.0 2.0 1.3) :4 (6.3 5.2 4.0 3.0 2.0 1.3) :4 (6.3 5.2 4.0 3.0 2.0 1.3) |\n:4. (5.3 4.2 3.0 2.1 1.0) :8 (5.3 4.2 3.0 2.1 1.0) :4 (5.3 4.2 3.0 2.1 1.0) :4 (5.3 4.2 3.0 2.1 1.0) |\n:4. (6.3 5.2 4.0 3.0 2.0 1.3) :8 (6.3 5.2 4.0 3.0 2.0 1.3) :4 (6.3 5.2 4.0 3.0 2.0 1.3) :4 (6.3 5.2 4.0 3.0 2.0 1.3) |\n:4. (4.0 3.2 2.3 1.2) :8 (4.0 3.2 2.3 1.2) :4 (4.0 3.2 2.3 1.2) :4 (4.0 3.2 2.3 1.2) \\rc=2 |\n:4. (6.0 5.2 4.2 3.0 2.0 1.0) :8 (6.0 5.2 4.2 3.0 2.0 1.0) :4. (6.0 5.2 4.2 3.0 2.0 1.0) :8 (6.0 5.2 4.2 3.0 2.0 1.0) |\n:4. (5.2 4.4 3.4 2.3 1.2) :8 (5.2 4.4 3.4 2.3 1.2) :4. (5.2 4.4 3.4 2.3 1.2) :8 (5.2 4.4 3.4 2.3 1.2) |\n:4. (5.3 4.2 3.0 2.1 1.0) :8 (5.3 4.2 3.0 2.1 1.0) :4. (5.3 4.2 3.0 2.1 1.0) :8 (5.3 4.2 3.0 2.1 1.0) |\n:4. (4.0 3.2 2.3 1.2) :8 (4.0 3.2 2.3 1.2) :4. (4.0 3.2 2.3 1.2) :8 (4.0 3.2 2.3 1.2) |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.551,
+      "costUsd": 0.0027349,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 746,
+        "cacheRead": 0,
+        "output": 5171
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "guitar-04",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:04:40.838Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is eight bars of 6/8 in standard tuning, using open Am, C and G shapes and a barre F.\n\n- **Bars 1-4:** bass note, then strings 3-2-1-2-3, so the pattern rises and falls evenly.\n- **Bars 5-8:** bass note, then strings 4-3-1-2-3. It starts lower and skips up to the high E on the fourth eighth, the second main beat of the bar.\n\nHold each chord shape for the whole bar so the notes ring together. The tempo is set to 90 quarter notes per minute (60 dotted quarters), which you can change in the `\\tempo` line. I haven't run the score through alphaTab.\n\n```alphatex\n\\title \"Broken Chords in 6/8\"\n\\tempo 90\n.\n\\track \"Clean Electric Guitar\"\n\\staff {score tabs}\n\\tuning E4 B3 G3 D3 A2 E2\n\\instrument 27\n\\chord \"Am\" 0 1 2 2 0 x\n\\chord \"F\" 1 1 2 3 3 1\n\\chord \"C\" 0 1 0 2 3 x\n\\chord \"G\" 3 0 0 0 2 3\n\\ts 6 8\n0.5{lr}.8{ch \"Am\"} 2.3{lr}.8 1.2{lr}.8 0.1{lr}.8 1.2{lr}.8 2.3{lr}.8 |\n1.6{lr}.8{ch \"F\"} 2.3{lr}.8 1.2{lr}.8 1.1{lr}.8 1.2{lr}.8 2.3{lr}.8 |\n3.5{lr}.8{ch \"C\"} 0.3{lr}.8 1.2{lr}.8 0.1{lr}.8 1.2{lr}.8 0.3{lr}.8 |\n3.6{lr}.8{ch \"G\"} 0.3{lr}.8 0.2{lr}.8 3.1{lr}.8 0.2{lr}.8 0.3{lr}.8 |\n0.5{lr}.8{ch \"Am\"} 2.4{lr}.8 2.3{lr}.8 0.1{lr}.8 1.2{lr}.8 2.3{lr}.8 |\n1.6{lr}.8{ch \"F\"} 3.4{lr}.8 2.3{lr}.8 1.1{lr}.8 1.2{lr}.8 2.3{lr}.8 |\n3.5{lr}.8{ch \"C\"} 2.4{lr}.8 0.3{lr}.8 0.1{lr}.8 1.2{lr}.8 0.3{lr}.8 |\n3.6{lr}.8{ch \"G\"} 0.4{lr}.8 0.3{lr}.8 3.1{lr}.8 0.2{lr}.8 0.3{lr}.8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 15.153,
+      "costUsd": 0.0437,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 709,
+        "cacheRead": 0,
+        "output": 1901
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

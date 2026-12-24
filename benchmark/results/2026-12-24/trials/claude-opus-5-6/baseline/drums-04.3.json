@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "drums-04",
+    "model": "claude-opus-5-6",
+    "arm": "baseline",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:02:45.228Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "This is an 8-bar funk groove at 96 bpm. The hands play sixteenth-note hi-hats with accented backbeats on 2 and 4 and soft ghost notes in between, while the kick syncopates underneath in its own voice.\n\n- **Bars 1–4:** the main groove, starting with a crash. The hi-hat opens on the \"and\" of 4 in bar 2, and on the \"and\" of 2 and of 4 in bar 4.\n- **Bars 5–7:** a second crash and a busier kick. The open hi-hat returns on the \"and\" of 4 in bars 6 and 7.\n- **Bar 8:** two beats of groove, then a fill from the snare down the toms over a steady kick. It leads back to bar 1 if you loop it.\n\nClose each open hi-hat on the very next sixteenth, and keep the ghost notes (in parentheses) much quieter than the backbeats. I haven't played the score back or rendered it.\n\n```alphatex\n\\title \"Funk Groove\"\n\\subtitle \"Drum Kit\"\n\\tempo 96\n.\n\\track \"Drums\"\n\\staff{score}\n\\instrument percussion\n\\articulation Kick 36\n\\articulation Snare 38\n\\articulation Hat 42\n\\articulation Open 46\n\\articulation Crash 49\n\\articulation TomHi 48\n\\articulation TomMid 47\n\\articulation TomLow 43\n\\voice\n\\ts 4 4\n\\clef neutral\n\\section \"Groove\"\n:16 Crash Hat Hat Hat (Hat Snare{ac}) Hat Hat (Hat Snare{g}) Hat (Hat Snare{g}) Hat Hat (Hat Snare{ac}) Hat Hat Hat |\n:16 Hat Hat Hat Hat (Hat Snare{ac}) Hat Hat Hat Hat Hat Hat (Hat Snare{g}) (Hat Snare{ac}) Hat Open Hat |\n:16 Hat Hat Hat Hat (Hat Snare{ac}) Hat Hat (Hat Snare{g}) Hat (Hat Snare{g}) Hat Hat (Hat Snare{ac}) Hat Hat Hat |\n:16 Hat Hat Hat Hat (Hat Snare{ac}) Hat Open Hat Hat (Hat Snare{g}) Hat (Hat Snare{g}) (Hat Snare{ac}) Hat Open Hat |\n\\section \"Variation\"\n:16 Crash Hat Hat Hat (Hat Snare{ac}) Hat Hat (Hat Snare{g}) Hat (Hat Snare{g}) Hat Hat (Hat Snare{ac}) Hat Hat Hat |\n:16 Hat Hat Hat Hat (Hat Snare{ac}) Hat Hat Hat Hat Hat Hat (Hat Snare{g}) (Hat Snare{ac}) Hat Open Hat |\n:16 Hat Hat Hat Hat (Hat Snare{ac}) Hat Hat (Hat Snare{g}) Hat (Hat Snare{g}) Hat Hat (Hat Snare{ac}) Hat Open Hat |\n\\section \"Fill\"\n:16 Hat Hat Hat Hat (Hat Snare{ac}) Hat Hat (Hat Snare{g}) Snare{ac} Snare{g} TomHi TomHi TomMid TomMid TomLow TomLow{ac}\n\\voice\nKick.8{d} Kick.16 r.4 r.8 Kick.8 r.4 |\nKick.8{d} Kick.16 r.8{d} Kick.16 r.16 Kick.16 Kick.8 r.8 Kick.8 |\nKick.8{d} Kick.16 r.4 r.8 Kick.8 r.4 |\nKick.8{d} Kick.16 r.8 Kick.8 r.8 Kick.8 r.8 Kick.8 |\nKick.8 Kick.16 Kick.16 r.4 r.8 Kick.16 Kick.16 r.4 |\nKick.8{d} Kick.16 r.8{d} Kick.16 r.16 Kick.16 Kick.8 r.8 Kick.8 |\nKick.8 Kick.16 Kick.16 r.4 r.8 Kick.16 Kick.16 r.4 |\nKick.8{d} Kick.16 r.4 Kick.4 Kick.8 Kick.8\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 35.628,
+      "costUsd": 0.09095199999999998,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 723,
+        "cacheRead": 0,
+        "output": 4258
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-05",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 2
+  },
+  "startedAt": "2026-12-24T07:36:23.468Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar fanfare in B-flat major, written in concert pitch. Bar 2 is a rest, bar 5 opens with a rest, and bar 8 is a whole-note B♭5 at the end.\n\nThe score uses a single-string tuning on Bb3, so each fret number is the semitone count above Bb3. For example, fret 12 is Bb4 and fret 24 is Bb5. I haven't rendered it, so check it in alphaTab.\n\n```alphatex\n\\title \"Fanfare in B-flat\"\n\\tempo 120\n\\track \"Trumpet\" \"Tpt.\"\n\\instrument trumpet\n\\tuning Bb3\n\\ts 4 4\n.\n{mf} :8. 7.1 :16 9.1 :8. 12.1 :16 9.1 :2 7.1 |\n:1 r |\n:4 (12.1 14.1 16.1){tu 3} :2 19.1 |\n:8. 19.1 :16 16.1 :8. 14.1 :16 12.1 :2 9.1 |\n{f} :4 r :8. 12.1 :16 14.1 :8. 16.1 :16 19.1 :4 24.1 |\n:8 (19.1 16.1 14.1){tu 3} :8. 12.1 :16 9.1 :2 7.1 |\n:8. 9.1 :16 12.1 :8. 14.1 :16 16.1 :2 19.1 |\n{ff} :1 24.1 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 29.455,
+      "costUsd": 0.0032410000000000004,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 729,
+        "cacheRead": 0,
+        "output": 6190
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

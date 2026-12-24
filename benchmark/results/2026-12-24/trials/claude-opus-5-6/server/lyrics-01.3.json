@@ -1,0 +1,57 @@
+{
+  "key": {
+    "prompt": "lyrics-01",
+    "model": "claude-opus-5-6",
+    "arm": "server",
+    "trial": 3
+  },
+  "startedAt": "2026-12-24T08:17:39.897Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here is \"The Little Snail\", for one voice in C major, 8 bars of 3/4:\n\n> Slowly the little snail climbs up the wall,\n> carrying house and home, curtains and all!\n\nThe tune climbs step by step to G on \"climbs up the wall\", then walks back down to C at the end. It spans only C to A, which is comfortable for small voices. Each syllable has its own note, and the score passed validation without errors or warnings.\n\n```alphatex\n\\title (\"The Little Snail\")\n\\tempo (96)\n\\track (\"Voice\") { instrument choiraahs }\n\\staff {score}\n\\lyrics (\"Slow-ly the lit-tle snail climbs up the wall, car-ry-ing house and home, cur-tains and all!\")\n\\clef (G2)\n\\ks (C)\n\\ts (3 4)\nC4.4 D4 E4 | G4.4 G4 E4 | D4.4 E4 F4 | G4.2{d} |\nA4.4 F4 A4 | G4.4 G4 E4 | F4.4 E4 D4 | C4.2{d} |\n```",
+    "calls": [
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_reference",
+        "failed": false
+      },
+      {
+        "tool": "alphatex_validate",
+        "failed": false,
+        "valid": true
+      },
+      {
+        "tool": "alphatex_render",
+        "failed": false
+      }
+    ],
+    "usage": {
+      "turns": 5,
+      "seconds": 15.598,
+      "costUsd": 0.11570580000000001,
+      "tokens": {
+        "input": 6,
+        "cacheWrite": 9980,
+        "cacheRead": 13809,
+        "output": 1654
+      }
+    },
+    "session": {
+      "client": "2.1.358",
+      "tools": [
+        "alphatex_reference",
+        "alphatex_render",
+        "alphatex_validate"
+      ],
+      "servers": [
+        "alphatex (connected)"
+      ],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

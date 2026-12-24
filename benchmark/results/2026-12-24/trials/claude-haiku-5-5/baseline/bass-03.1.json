@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "bass-03",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:10:58.542Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "Here's an 8-bar groove in D minor, 6/8, slow tempo at 60 BPM. It uses dotted quarters and eighths, with rests for space, and a repeat over the whole piece. The line moves from D down toward Eb and C, then climbs back to D3 before settling on the final D2.\n\n```alphatex\n\\title \"Dark Groove in D Minor\"\n\\tempo 60\n\\track \"Bass\" \"Bass\"\n\\instrument ElectricBassFinger\n\\ts 6 8\n.\n\\ro :4. 0.2 :8 1.2 0.2 3.2 |\n:4. 3.2 :8 r r 0.2 |\n:4. 5.3 :8 3.3 0.3 r |\n:4. 5.2 :8 3.2 1.2 0.2 |\n:4. 3.1 :8 5.1 3.1 0.2 |\n:4. 7.1 :8 5.1 3.1 0.2 |\n:4. 0.2 :8 1.2 0.2 r |\n:2. 0.2 \\rc 2\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 23.484,
+      "costUsd": 0.002739,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 724,
+        "cacheRead": 0,
+        "output": 5188
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "key": {
+    "prompt": "pitched-01",
+    "model": "claude-haiku-5-5",
+    "arm": "baseline",
+    "trial": 1
+  },
+  "startedAt": "2026-12-23T23:15:44.718Z",
+  "answer": {
+    "kind": "answer",
+    "ended": "completed",
+    "text": "**Gentle Morning**: 8 bars, C major, 4/4, marked *Andante dolce* at about 66 BPM. The right hand carries a stepwise melody that rises and settles. The left hand plays eighth-note broken chords (root, fifth, third, fifth) that change with the harmony: C, Am, F, G, C, Am, G, C.\n\n```alphatex\n\\title \"Gentle Morning\"\n\\subtitle \"Piano\"\n\\tempo 66\n\\track \"Piano\" \"Pno.\"\n\\staff {clef g2 instrument acousticgrandpiano}\n\\ts 4 4\n:4 E5 :4 D5 :2 C5 | :4 A4 :4 C5 :2 E5 | :2 F5 :4 E5 :4 D5 | :4 G4 :4 B4 :2 D5 | :2 G5 :4 E5 :4 C5 | :4 A4 :4 B4 :2 C5 | :4 G4 :4 B4 :4 D5 :4 C5 | :2 E5 :2 C5 |\n\\staff {clef f4}\n:8 C3 :8 G3 :8 E4 :8 G3 :8 C3 :8 G3 :8 E4 :8 G3 | :8 A2 :8 E3 :8 C4 :8 E3 :8 A2 :8 E3 :8 C4 :8 E3 | :8 F2 :8 C3 :8 A3 :8 C3 :8 F2 :8 C3 :8 A3 :8 C3 | :8 G2 :8 D3 :8 B3 :8 D3 :8 G2 :8 D3 :8 B3 :8 D3 | :8 C3 :8 G3 :8 E4 :8 G3 :8 C3 :8 G3 :8 E4 :8 G3 | :8 A2 :8 E3 :8 C4 :8 E3 :8 A2 :8 E3 :8 C4 :8 E3 | :8 G2 :8 D3 :8 B3 :8 D3 :8 G2 :8 D3 :8 B3 :8 D3 | :8 C3 :8 G3 :8 E4 :8 G3 :8 C3 :8 G3 :8 E4 :8 G3 |\n```",
+    "calls": [],
+    "usage": {
+      "turns": 1,
+      "seconds": 21.521,
+      "costUsd": 0.0025431,
+      "tokens": {
+        "input": 2,
+        "cacheWrite": 712,
+        "cacheRead": 0,
+        "output": 4801
+      }
+    },
+    "session": {
+      "client": "2.1.357",
+      "tools": [],
+      "servers": [],
+      "plugins": [],
+      "skills": []
+    }
+  }
+}
